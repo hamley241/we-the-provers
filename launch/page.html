@@ -59,6 +59,28 @@ nav .links{display:flex;overflow-x:auto;scrollbar-width:none;flex:0 1 auto}
 .theme{min-width:44px;min-height:44px;border:1px solid var(--rule);border-radius:999px;background:none;cursor:pointer;display:grid;place-items:center;margin-left:6px}
 .theme svg{width:18px;height:18px}
 
+/* hook */
+.hook{padding-top:clamp(28px,4vw,56px);border-bottom:1px solid var(--rule)}
+.hook h1{max-width:20ch}
+.hook .sub{font-size:18px;color:var(--soft);margin:0 0 22px;max-width:56ch}
+.qs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.qz{border-top:2px solid var(--ink);padding-top:14px}
+.qz .qn{font:500 13px var(--mono);color:var(--red);margin:0 0 6px}
+.qz h2{font-size:clamp(21px,2vw,25px);line-height:1.2;margin:0 0 12px;max-width:none}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:999px;background:none;cursor:pointer;font-weight:600}
+.opts button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.opts button:disabled{cursor:default}
+.opts button.right{border-color:var(--red);box-shadow:inset 0 0 0 2px var(--red)}
+.reveal{margin-top:12px}
+.reveal .verdict{font:600 17px/1.4 var(--sans);padding:10px 12px;background:var(--pale);border-left:3px solid var(--red);margin:0 0 8px}
+.reveal p{font-size:15.5px}
+.reveal .proof{font-size:13.5px;color:var(--soft)}
+.why{margin-top:28px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px;align-items:start}
+.why .lede{font-family:var(--serif);font-size:clamp(20px,2vw,24px);line-height:1.35;margin:0}
+.score{font:600 16px var(--sans);margin:18px 0 0;min-height:1.4em}
+@media(max-width:900px){.qs,.why{grid-template-columns:minmax(0,1fr)}}
+
 /* hero */
 .hero{position:relative;overflow:hidden;padding-top:clamp(28px,4vw,56px)}
 .ghost{position:absolute;z-index:-1;left:50%;top:58%;transform:translate(-50%,-50%);font:500 52cqw/.8 var(--serif);letter-spacing:-.04em;color:var(--ghost);pointer-events:none;user-select:none;white-space:nowrap}
@@ -308,12 +330,39 @@ footer .credit{font:400 22px/1.4 var(--serif);color:var(--ink);max-width:40ch}
   <button class="theme" id="theme" type="button" aria-label="Color theme: automatic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
 </div></nav>
 
-<header class="band hero" id="top">
+<section class="band hook" id="top" aria-labelledby="hook-title"><div class="in">
+  <p class="name">We the Provers · an independent project</p>
+  <h1 id="hook-title">Three questions about the US Constitution. Guess first.</h1>
+  <p class="sub">Make your picks. Then see the words, the reading of the words, and the machine-checked proof behind each answer.</p>
+  <ol class="qs">
+    <li class="qz" data-q="0"><p class="qn">01</p><h2>How many years can one person be President?</h2>
+      <div class="opts" role="group" aria-label="Your guess"><button type="button">8</button><button type="button" data-right>10</button><button type="button">No limit</button></div>
+      <div class="reveal" hidden aria-live="polite"><p class="verdict">10 years, on the path by election.</p>
+      <p>Serve or act as President for two years or less of another person’s term, then win two elections: 2 + 8 = 10. At two years and one day, only one election is left: 6 years and 1 day. The 22nd Amendment limits election, not service. Whether a person elected twice can reach the office another way, the text does not say, and writers disagree.</p>
+      <p class="proof">Lean proofs: <code>ten_years_possible</code>, <code>tenure_le_ten_years</code>, for the path by election only. <a href="../site/index.html">See it in the explorer</a></p></div></li>
+    <li class="qz" data-q="1"><p class="qn">02</p><h2>To veto a bill, the President has “ten Days (Sundays excepted)”. How many calendar days is that?</h2>
+      <div class="opts" role="group" aria-label="Your guess"><button type="button">10</button><button type="button" data-right>11 or 12</button><button type="button">14</button></div>
+      <div class="reveal" hidden aria-live="polite"><p class="verdict">11 or 12 in our reading. Never exactly 10.</p>
+      <p id="hook-ten"></p>
+      <p class="proof">In Lean, <code>tenDayDeadline</code> gives 11 or 12 for every weekday; <code>ten_day_deadline_boundary</code> checks that the count reaches ten there, and <code>maximum_calendar_deadline</code> proves that 12 is the maximum. Whole days; only Sundays are excepted, not holidays. <a href="#ten-days">Try the calendar</a></p></div></li>
+    <li class="qz" data-q="2"><p class="qn">03</p><h2>Do the official printed copies of the Constitution all have the same words?</h2>
+      <div class="opts" role="group" aria-label="Your guess"><button type="button">Yes</button><button type="button" data-right>No</button></div>
+      <div class="reveal" hidden aria-live="polite"><p class="verdict">No.</p>
+      <p>The Constitution printed in the House Manual, an official reference of the House of Representatives, leaves out <span id="hook-n3">three</span> words that are in the enrolled Constitution and the enrolled Twelfth Amendment: <span id="hook-words"></span>. It is a difference in the text; we do not know how it started.</p>
+      <p class="proof">Found by a word-by-word comparison of <span id="hook-nw"></span> copies. <a href="#findings">See the words</a></p></div></li>
+  </ol>
+  <p class="score" id="score" aria-live="polite"></p>
+  <div class="why">
+    <p class="lede">The Constitution has rules that you can count: deadlines, majorities, terms of office. People still argue about what they add up to. We wrote these rules as code, so that a computer checks every answer, and each answer shows which reading of the words it depends on.</p>
+    <p class="small">Not an official text and not legal advice. The code is in Lean, a proof language, and anyone can run every check again. A companion to <a href="https://leanvidhan.kuber.studio/">Leanvidhan</a>, which did this first for India.</p>
+  </div>
+</div></section>
+
+<header class="band hero" id="ten-days-top">
   <div class="in" id="ten-days">
     <div class="head">
-      <p class="name">We the Provers</p>
-      <h1>We turned the US Constitution into code that a computer can check. Here is what we found.</h1>
-      <p class="how">The code is in Lean, a proof language: a computer checks each quoted clause the models use, and every proof. A companion to <a href="https://leanvidhan.kuber.studio/">Leanvidhan</a>, which did this first for India.</p>
+      <p class="label">Question 02, in detail</p>
+      <h2>The veto clock: try every weekday.</h2>
       <div class="stakes">
         <p>When Congress presents a bill, the Constitution gives the President <b>“ten Days (Sundays excepted)”</b> to sign it or to return it, with objections, to the House where it started. If the President does neither in time, the bill becomes law as if signed, unless an adjournment of Congress prevents the return. Then the bill does not become law: the “pocket veto”.</p>
         <p class="ask">So is that 10 days? <em>It depends on the weekday.</em></p>
@@ -757,6 +806,28 @@ show(0);
 $('s50').textContent=D.sample.read;$('s4').textContent=D.sample.inexact;
 $('ctests').textContent=D.charter;
 $('n3').textContent=words[D.hman.length];$('nw').textContent=words[D.witnesses]||D.witnesses;$('d27').textContent=fmt(D.days.find(d=>d.n===27).d);
+
+// hook: guess first, then the answer
+(function(){
+  const fmtList=a=>a.map(w=>'“'+w+'”').join(', ').replace(/, ([^,]*)$/,' and $1');
+  $('hook-ten').textContent=D.ten.answer.replace(' Never exactly 10.','')+' The day the bill arrives is not counted, and each Sunday adds a day.';
+  $('hook-n3').textContent=words[D.hman.length];
+  $('hook-words').textContent=fmtList(D.hman.map(h=>h.word));
+  $('hook-nw').textContent=(words[D.witnesses+1]||D.witnesses+1);
+  let done=0,right=0;
+  document.querySelectorAll('.qz').forEach(q=>{
+    const bs=[...q.querySelectorAll('.opts button')];
+    bs.forEach(b=>b.setAttribute('aria-pressed','false'));
+    bs.forEach(b=>b.addEventListener('click',()=>{
+      if(q.dataset.done)return; q.dataset.done='1';
+      b.setAttribute('aria-pressed','true');
+      bs.forEach(x=>{x.disabled=true;if(x.hasAttribute('data-right'))x.classList.add('right')});
+      q.querySelector('.reveal').hidden=false;
+      done++; if(b.hasAttribute('data-right'))right++;
+      if(done===3)$('score').textContent=`You got ${right} of 3. The rest of the page shows how we know, and where the answer depends on a reading of the words.`;
+    }));
+  });
+})();
 $('bfig').textContent=D.brackets;$('bn').textContent=D.brackets;
 
 const p=D.proofs;
