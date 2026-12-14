@@ -1,0 +1,61 @@
+{
+ "prov": "am23",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "District of Columbia",
+   "what": "appoint electors of President and Vice President",
+   "q": "The District constituting the seat of Government of the United States shall appoint"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "District of Columbia",
+   "what": "direct the manner in which the District appoints",
+   "q": "in such manner as the Congress may direct"
+  },
+  {
+   "k": "limit",
+   "who": "District of Columbia",
+   "what": "appoint electors equal to its Senators and Representatives if it were a State",
+   "q": "A number of electors of President and Vice President equal to the whole number of Senators and Representatives in Congress to which the District would be entitled if it were a State"
+  },
+  {
+   "k": "limit",
+   "who": "District of Columbia",
+   "what": "appoint no more electors than the least populous State has",
+   "q": "but in no event more than the least populous State"
+  },
+  {
+   "k": "effect",
+   "who": "Electors",
+   "what": "the District electors are in addition to those the States appoint",
+   "q": "they shall be in addition to those appointed by the States"
+  },
+  {
+   "k": "effect",
+   "who": "Electors",
+   "what": "the District electors count as electors appointed by a State",
+   "q": "they shall be considered, for the purposes of the election of President and Vice President, to be electors appointed by a State"
+  },
+  {
+   "k": "duty",
+   "who": "Electors",
+   "what": "meet in the District",
+   "q": "they shall meet in the District"
+  },
+  {
+   "k": "duty",
+   "who": "Electors",
+   "what": "perform the duties that the twelfth article of amendment provides",
+   "q": "perform such duties as provided by the twelfth article of amendment"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "enforce this article by appropriate legislation",
+   "q": "The Congress shall have power to enforce this article by appropriate legislation"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,27 @@
+{
+ "prov": "am8",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "United States",
+   "to": "The accused",
+   "what": "require excessive bail",
+   "q": "Excessive bail shall not be required"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "to": "Persons",
+   "what": "impose excessive fines",
+   "q": "nor excessive fines imposed"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "to": "Persons",
+   "what": "inflict cruel and unusual punishments",
+   "q": "nor cruel and unusual punishments inflicted"
+  }
+ ],
+ "doubts": []
+}

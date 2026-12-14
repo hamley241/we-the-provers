@@ -1,0 +1,495 @@
+{
+ "note": "The quotations that the Lean models and cases use (USC/Model/*.lean, USC/Cases/*.lean). Written by `python3 tools/cases.py --write` from the Lean files. Each must be in the operative text of the provision `in` on the day `day` (engine: tools/check.py run_edits). `file` is the Lean file; the Lean name is in the namespace of that file.",
+ "cites": [
+  {
+   "name": "amending_power",
+   "in": "a5",
+   "day": 17880621,
+   "says": "shall be valid to all Intents and Purposes, as Part of this Constitution, when ratified by the Legislatures of three fourths of the several States",
+   "file": "USC/Model/Entrenchment.lean"
+  },
+  {
+   "name": "proviso_1808",
+   "in": "a5",
+   "day": 17880621,
+   "says": "Provided that no Amendment which may be made prior to the Year One thousand eight hundred and eight shall in any Manner affect the first and fourth Clauses in the Ninth Section of the first Article",
+   "file": "USC/Model/Entrenchment.lean"
+  },
+  {
+   "name": "proviso_suffrage",
+   "in": "a5",
+   "day": 17880621,
+   "says": "and that no State, without its Consent, shall be deprived of its equal Suffrage in the Senate",
+   "file": "USC/Model/Entrenchment.lean"
+  },
+  {
+   "name": "first_clause",
+   "in": "a1_s9",
+   "day": 17880621,
+   "says": "The Migration or Importation of such Persons as any of the States now existing shall think proper to admit, shall not be prohibited by the Congress prior to the Year one thousand eight hundred and eight",
+   "file": "USC/Model/Entrenchment.lean"
+  },
+  {
+   "name": "fourth_clause",
+   "in": "a1_s9",
+   "day": 17880621,
+   "says": "No Capitation, or other direct, Tax shall be laid, unless in Proportion to the Census or enumeration herein before directed to be taken.",
+   "file": "USC/Model/Entrenchment.lean"
+  },
+  {
+   "name": "equal_suffrage_itself",
+   "in": "a1_s3",
+   "day": 17880621,
+   "says": "The Senate of the United States shall be composed of two Senators from each State",
+   "file": "USC/Model/Entrenchment.lean"
+  },
+  {
+   "name": "effective_date",
+   "in": "am20",
+   "day": 19330123,
+   "says": "Sections 1 and 2 shall take effect on the 15th day of October following the ratification of this article.",
+   "file": "USC/Model/Sunsets.lean"
+  },
+  {
+   "name": "new_meeting_day",
+   "in": "am20",
+   "day": 19330123,
+   "says": "such meeting shall begin at noon on the 3d day of January",
+   "file": "USC/Model/Sunsets.lean"
+  },
+  {
+   "name": "old_meeting_day",
+   "in": "a1_s4",
+   "day": 19330122,
+   "says": "such Meeting shall be on the first Monday in December",
+   "file": "USC/Model/Sunsets.lean"
+  },
+  {
+   "name": "exemption",
+   "in": "am22",
+   "day": 19510227,
+   "says": "But this Article shall not apply to any person holding the office of President when this Article was proposed by the Congress",
+   "file": "USC/Model/Sunsets.lean"
+  },
+  {
+   "name": "remainder_of_term",
+   "in": "am22",
+   "day": 19510227,
+   "says": "during the term within which this Article becomes operative from holding the office of President or acting as President during the remainder of such term",
+   "file": "USC/Model/Sunsets.lean"
+  },
+  {
+   "name": "greatest_number",
+   "in": "am12",
+   "day": 18040615,
+   "says": "The person having the greatest Number of votes for President, shall be the President, if such number be a majority of the whole number of Electors appointed",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "not_exceeding_three",
+   "in": "am12",
+   "day": 18040615,
+   "says": "from the persons having the highest numbers not exceeding three on the list of those voted for as President, the House of Representatives shall choose immediately, by ballot, the President",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "by_states",
+   "in": "am12",
+   "day": 18040615,
+   "says": "the votes shall be taken by states, the representation from each state having one vote",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "quorum_and_choice",
+   "in": "am12",
+   "day": 18040615,
+   "says": "a quorum for this purpose shall consist of a member or members from two-thirds of the states, and a majority of all the states shall be necessary to a choice",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "distinct_ballots",
+   "in": "am12",
+   "day": 18040615,
+   "says": "they shall name in their ballots the person voted for as President, and in distinct ballots the person voted for as Vice-President",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "senate_two_highest",
+   "in": "am12",
+   "day": 18040615,
+   "says": "from the two highest numbers on the list, the Senate shall choose the Vice-President",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "vice_president_acts_1804",
+   "in": "am12",
+   "day": 18040615,
+   "says": "then the Vice-President shall act as President, as in the case of the death or other constitutional disability of the President",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "not_chosen_in_time",
+   "in": "am20",
+   "day": 19330123,
+   "says": "If a President shall not have been chosen before the time fixed for the beginning of his term, or if the President elect shall have failed to qualify, then the Vice President elect shall act as President until a President shall have qualified",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "neither_qualified",
+   "in": "am20",
+   "day": 19330123,
+   "says": "the Congress may by law provide for the case wherein neither a President elect nor a Vice President elect shall have qualified, declaring who shall then act as President",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "two_persons",
+   "in": "a2_s1",
+   "day": 17880621,
+   "says": "vote by Ballot for two Persons",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "more_than_one_majority",
+   "in": "a2_s1",
+   "day": 17880621,
+   "says": "if there be more than one who have such Majority, and have an equal Number of Votes, then the House of Representatives shall immediately chuse by Ballot one of them for President",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "five_highest",
+   "in": "a2_s1",
+   "day": 17880621,
+   "says": "if no Person have a Majority, then from the five highest on the List the said House shall in like Manner chuse the President",
+   "file": "USC/Model/Elections.lean"
+  },
+  {
+   "name": "s1_becomes_president",
+   "in": "am25",
+   "day": 19670210,
+   "says": "In case of the removal of the President from office or of his death or resignation, the Vice President shall become President.",
+   "file": "USC/Model/Succession.lean"
+  },
+  {
+   "name": "s2_nominate",
+   "in": "am25",
+   "day": 19670210,
+   "says": "the President shall nominate a Vice President who shall take office upon confirmation by a majority vote of both Houses of Congress",
+   "file": "USC/Model/Succession.lean"
+  },
+  {
+   "name": "s3_own_declaration",
+   "in": "am25",
+   "day": 19670210,
+   "says": "his written declaration that he is unable to discharge the powers and duties of his office, and until he transmits to them a written declaration to the contrary, such powers and duties shall be discharged by the Vice President as Acting President",
+   "file": "USC/Model/Succession.lean"
+  },
+  {
+   "name": "s4_others_declare",
+   "in": "am25",
+   "day": 19670210,
+   "says": "the Vice President shall immediately assume the powers and duties of the office as Acting President",
+   "file": "USC/Model/Succession.lean"
+  },
+  {
+   "name": "s4_four_days",
+   "in": "am25",
+   "day": 19670210,
+   "says": "he shall resume the powers and duties of his office unless the Vice President and a majority of either the principal officers of the executive department or of such other body as Congress may by law provide, transmit within four days",
+   "file": "USC/Model/Succession.lean"
+  },
+  {
+   "name": "s4_forty_eight_hours",
+   "in": "am25",
+   "day": 19670210,
+   "says": "Thereupon Congress shall decide the issue, assembling within forty-eight hours for that purpose if not in session.",
+   "file": "USC/Model/Succession.lean"
+  },
+  {
+   "name": "s4_twenty_one_days",
+   "in": "am25",
+   "day": 19670210,
+   "says": "within twenty-one days after receipt of the latter written declaration",
+   "file": "USC/Model/Succession.lean"
+  },
+  {
+   "name": "s4_two_thirds",
+   "in": "am25",
+   "day": 19670210,
+   "says": "determines by two-thirds vote of both Houses that the President is unable to discharge the powers and duties of his office, the Vice President shall continue to discharge the same as Acting President; otherwise, the President shall resume the powers and duties of his office",
+   "file": "USC/Model/Succession.lean"
+  },
+  {
+   "name": "before_1967",
+   "in": "a2_s1",
+   "day": 19670209,
+   "says": "the Same shall devolve on the Vice President",
+   "file": "USC/Model/Succession.lean"
+  },
+  {
+   "name": "ceiling_and_floor",
+   "in": "a1_s2",
+   "day": 17880621,
+   "says": "The Number of Representatives shall not exceed one for every thirty Thousand, but each State shall have at Least one Representative",
+   "file": "USC/Model/Apportionment.lean"
+  },
+  {
+   "name": "first_numbers",
+   "in": "a1_s2",
+   "day": 17880621,
+   "says": "the State of New Hampshire shall be entitled to chuse three, Massachusetts eight, Rhode-Island and Providence Plantations one, Connecticut five, New-York six, New Jersey four, Pennsylvania eight, Delaware one, Maryland six, Virginia ten, North Carolina five, South Carolina five, and Georgia three",
+   "file": "USC/Model/Apportionment.lean"
+  },
+  {
+   "name": "every_ten_years",
+   "in": "a1_s2",
+   "day": 17880621,
+   "says": "within every subsequent Term of ten Years",
+   "file": "USC/Model/Apportionment.lean"
+  },
+  {
+   "name": "two_senators",
+   "in": "a1_s3",
+   "day": 17880621,
+   "says": "two Senators from each State",
+   "file": "USC/Model/Apportionment.lean"
+  },
+  {
+   "name": "electors_equal",
+   "in": "a2_s1",
+   "day": 17880621,
+   "says": "a Number of Electors, equal to the whole Number of Senators and Representatives to which the State may be entitled in the Congress",
+   "file": "USC/Model/Apportionment.lean"
+  },
+  {
+   "name": "revenue_origin",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "All Bills for raising Revenue shall originate in the House of Representatives",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "revenue_amendments",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "the Senate may propose or concur with Amendments as on other Bills",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "bill_presentment",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "Every Bill which shall have passed the House of Representatives and the Senate, shall, before it become a Law, be presented to the President of the United States",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "sign_bill",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "If he approve he shall sign it",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "return_with_objections",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "if not he shall return it, with his Objections to that House in which it shall have originated",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "first_override",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "If after such Reconsideration two thirds of that House shall agree to pass the Bill, it shall be sent, together with the Objections, to the other House",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "second_override",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "if approved by two thirds of that House, it shall become a Law",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "override_roll_call",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "the Votes of both Houses shall be determined by yeas and Nays",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "override_names",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "the Names of the Persons voting for and against the Bill shall be entered on the Journal of each House respectively",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "ten_days",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "If any Bill shall not be returned by the President within ten Days (Sundays excepted) after it shall have been presented to him, the Same shall be a Law, in like Manner as if he had signed it",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "preventing_adjournment",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "unless the Congress by their Adjournment prevent its Return, in which Case it shall not be a Law",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "other_measures",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "Every Order, Resolution, or Vote to which the Concurrence of the Senate and House of Representatives may be necessary (except on a question of Adjournment) shall be presented to the President of the United States",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "other_measure_approval",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "before the Same shall take Effect, shall be approved by him",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "other_measure_repassage",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "being disapproved by him, shall be repassed by two thirds of the Senate and House of Representatives",
+   "file": "USC/Model/Presentment.lean"
+  },
+  {
+   "name": "compensation_ascertained_by_law",
+   "in": "a1_s6",
+   "day": 19920507,
+   "says": "The Senators and Representatives shall receive a Compensation for their Services, to be ascertained by Law",
+   "file": "USC/Model/Compensation.lean"
+  },
+  {
+   "name": "compensation_election_bar",
+   "in": "am27",
+   "day": 19920507,
+   "says": "No law, varying the compensation for the services of the Senators and Representatives, shall take effect, until an election of Representatives shall have intervened.",
+   "file": "USC/Model/Compensation.lean"
+  },
+  {
+   "name": "held_or_acted",
+   "in": "am22",
+   "day": 19510227,
+   "says": "no person who has held the office of President, or acted as President, for more than two years of a term to which some other person was elected President shall be elected to the office of the President more than once",
+   "file": "USC/Cases/TenYears.lean"
+  },
+  {
+   "name": "elected_twice",
+   "in": "am22",
+   "day": 19510227,
+   "says": "No person shall be elected to the office of the President more than twice",
+   "file": "USC/Cases/TenYears.lean"
+  },
+  {
+   "name": "acting_president",
+   "in": "am25",
+   "day": 19670210,
+   "says": "such powers and duties shall be discharged by the Vice President as Acting President",
+   "file": "USC/Cases/TenYears.lean"
+  },
+  {
+   "name": "ineligible_vice_president",
+   "in": "am12",
+   "day": 18040615,
+   "says": "no person constitutionally ineligible to the office of President shall be eligible to that of Vice-President of the United States",
+   "file": "USC/Cases/TenYears.lean"
+  },
+  {
+   "name": "the_whole_amendment",
+   "in": "am27",
+   "day": 19920507,
+   "says": "No law, varying the compensation for the services of the Senators and Representatives, shall take effect, until an election of Representatives shall have intervened.",
+   "file": "USC/Cases/TwoHundredYears.lean"
+  },
+  {
+   "name": "limit_18",
+   "in": "am18",
+   "day": 19190116,
+   "says": "This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of the several States, as provided in the Constitution, within seven years from the date of the submission hereof to the States by the Congress.",
+   "file": "USC/Cases/TwoHundredYears.lean"
+  },
+  {
+   "name": "limit_20",
+   "in": "am20",
+   "day": 19330123,
+   "says": "This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.",
+   "file": "USC/Cases/TwoHundredYears.lean"
+  },
+  {
+   "name": "limit_21",
+   "in": "am21",
+   "day": 19331205,
+   "says": "This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by conventions in the several States, as provided in the Constitution, within seven years from the date of the submission hereof to the States by the Congress.",
+   "file": "USC/Cases/TwoHundredYears.lean"
+  },
+  {
+   "name": "limit_22",
+   "in": "am22",
+   "day": 19510227,
+   "says": "This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission to the States by the Congress.",
+   "file": "USC/Cases/TwoHundredYears.lean"
+  },
+  {
+   "name": "article_v_ratified",
+   "in": "a5",
+   "day": 17880621,
+   "says": "when ratified by the Legislatures of three fourths of the several States, or by Conventions in three fourths thereof",
+   "file": "USC/Cases/TwoHundredYears.lean"
+  },
+  {
+   "name": "district_electors",
+   "in": "am23",
+   "day": 19610329,
+   "says": "they shall be considered, for the purposes of the election of President and Vice President, to be electors appointed by a State",
+   "file": "USC/Cases/ElectorsTie.lean"
+  },
+  {
+   "name": "one_vote_each",
+   "in": "am12",
+   "day": 19610329,
+   "says": "the votes shall be taken by states, the representation from each state having one vote",
+   "file": "USC/Cases/ElectorsTie.lean"
+  },
+  {
+   "name": "acts_until_qualified",
+   "in": "am20",
+   "day": 19610329,
+   "says": "then the Vice President elect shall act as President until a President shall have qualified",
+   "file": "USC/Cases/ElectorsTie.lean"
+  },
+  {
+   "name": "shall_not_exceed",
+   "in": "a1_s2",
+   "day": 20261211,
+   "says": "The Number of Representatives shall not exceed one for every thirty Thousand",
+   "file": "USC/Cases/ThirtyThousand.lean"
+  },
+  {
+   "name": "at_least_one",
+   "in": "a1_s2",
+   "day": 20261211,
+   "says": "but each State shall have at Least one Representative",
+   "file": "USC/Cases/ThirtyThousand.lean"
+  },
+  {
+   "name": "three_fourths",
+   "in": "a5",
+   "day": 17880621,
+   "says": "when ratified by the Legislatures of three fourths of the several States",
+   "file": "USC/Cases/OneShort.lean"
+  },
+  {
+   "name": "new_states",
+   "in": "a4_s3",
+   "day": 17880621,
+   "says": "New States may be admitted by the Congress into this Union",
+   "file": "USC/Cases/OneShort.lean"
+  }
+ ]
+}

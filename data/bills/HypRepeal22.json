@@ -1,0 +1,25 @@
+{
+ "name": "HypRepeal22",
+ "order": 5,
+ "kind": "hypothetical",
+ "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+ "day": 20270101,
+ "status": "Hypothetical. This is not a text that Congress proposed. It is here only to show what the tools report for a repeal.",
+ "source": [],
+ "confirmed": false,
+ "note": "The words of the new article follow the form of Section 1 of the 21st Amendment. Members of Congress have introduced resolutions to repeal the 22nd Amendment; this text is not a copy of one of them.",
+ "clauses": [
+  {
+   "sec": "1",
+   "create": "am28",
+   "id": "Hypothetical article (repeal of Amendment XXII)",
+   "title": "Hypothetical: repeal of the 22nd Amendment",
+   "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+  },
+  {
+   "sec": "1",
+   "repeal": "am22",
+   "why": "The new article repeals it."
+  }
+ ]
+}

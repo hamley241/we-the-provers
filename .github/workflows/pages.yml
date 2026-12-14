@@ -1,0 +1,51 @@
+name: pages
+# Publishes the two pages to GitHub Pages, only after the workflow "check" (the full gate) passed on the same commit:
+#   /           launch/index.html (We the Provers)
+#   /explorer/  site/index.html (the explorer)
+on:
+  workflow_run:
+    workflows: [check]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: read
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    # To deploy again by hand, run the workflow "check": Pages follows its success on the same commit.
+    if: github.repository == 'hamley241/we-the-provers' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # The pages in the tree must be what the sources build (the same check as tools/reproduce.sh).
+      - run: bash tools/page_fresh.sh
+      - name: Assemble the site
+        run: |
+          mkdir -p _site/explorer
+          sed 's#href="../site/index.html"#href="explorer/"#g' launch/index.html > _site/index.html
+          grep -q 'href="explorer/"' _site/index.html
+          cp site/index.html _site/explorer/index.html
+          cp launch/og.png _site/og.png
+          cp LICENSE NOTICE NOTICE.leanvidhan _site/
+          printf 'User-agent: *\nAllow: /\nSitemap: https://hamley241.github.io/we-the-provers/sitemap.xml\n' > _site/robots.txt
+          printf '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>https://hamley241.github.io/we-the-provers/</loc></url>\n<url><loc>https://hamley241.github.io/we-the-provers/explorer/</loc></url>\n</urlset>\n' > _site/sitemap.xml
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

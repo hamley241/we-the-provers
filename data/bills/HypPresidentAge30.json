@@ -1,0 +1,26 @@
+{
+ "name": "HypPresidentAge30",
+ "order": 6,
+ "kind": "hypothetical",
+ "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+ "day": 20270101,
+ "status": "Hypothetical. This is not a text that Congress proposed. It is here only to show what the tools report when a bill strikes words and creates words.",
+ "source": [],
+ "confirmed": false,
+ "note": "A real amendment would not edit Article II. Clause 1 shows which words of Article II, Section 1 the new article would supersede (an interpretation, as in data/supersession.json). The words that stay are: 'neither shall any Person be eligible to that Office who shall not have been fourteen Years a Resident within the United States.'",
+ "clauses": [
+  {
+   "sec": "1",
+   "in": "a2_s1",
+   "strike": "attained to the Age of thirty five Years, and ",
+   "why": "The new article gives the age."
+  },
+  {
+   "sec": "1",
+   "create": "am28",
+   "id": "Hypothetical article (age of the President)",
+   "title": "Hypothetical: minimum age of the President",
+   "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "prov": "a1_s1",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "hold all legislative powers that the Constitution grants",
+   "q": "All legislative Powers herein granted shall be vested in a Congress of the United States"
+  },
+  {
+   "k": "creation",
+   "who": "Congress",
+   "what": "consist of a Senate and a House of Representatives",
+   "q": "which shall consist of a Senate and House of Representatives"
+  }
+ ],
+ "doubts": []
+}

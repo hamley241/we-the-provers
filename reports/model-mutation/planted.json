@@ -1,0 +1,132 @@
+[
+ {
+  "id": "M01",
+  "result": "killed",
+  "first_error": "USC/Model.lean:41 omega could not prove the goal:"
+ },
+ {
+  "id": "M02",
+  "result": "killed",
+  "first_error": "USC/Model.lean:83 omega could not prove the goal:"
+ },
+ {
+  "id": "M03",
+  "result": "killed",
+  "first_error": "USC/Model.lean:79 Tactic `decide` proved that the proposition"
+ },
+ {
+  "id": "M04",
+  "result": "killed",
+  "first_error": "USC/Model.lean:154 Type mismatch"
+ },
+ {
+  "id": "M05",
+  "result": "killed",
+  "first_error": "USC/Model/Succession.lean:64 failed to synthesize"
+ },
+ {
+  "id": "M06",
+  "result": "killed",
+  "first_error": "USC/Model/Elections.lean:350 Type mismatch"
+ },
+ {
+  "id": "M07",
+  "result": "killed",
+  "first_error": "USC/Model/Elections.lean:424 omega could not prove the goal:"
+ },
+ {
+  "id": "M08",
+  "result": "killed",
+  "first_error": "USC/Model/Presentment.lean:385 Tactic `decide` proved that the proposition"
+ },
+ {
+  "id": "M09",
+  "result": "killed",
+  "first_error": "USC/Model/Presentment.lean:398 Tactic `decide` proved that the proposition"
+ },
+ {
+  "id": "M10",
+  "result": "killed",
+  "first_error": "USC/Model/Presentment.lean:340 Tactic `decide` proved that the proposition"
+ },
+ {
+  "id": "M11",
+  "result": "killed",
+  "first_error": "USC/Model/Sunsets.lean:45 typeclass instance problem is stuck"
+ },
+ {
+  "id": "M12",
+  "result": "killed",
+  "first_error": "USC/Model/Apportionment.lean:100 failed to synthesize"
+ },
+ {
+  "id": "M13",
+  "result": "killed",
+  "first_error": "USC/Model/Sunsets.lean:201 omega could not prove the goal:"
+ },
+ {
+  "id": "N01",
+  "result": "killed",
+  "first_error": "USC/Model.lean:57 omega could not prove the goal:"
+ },
+ {
+  "id": "N02",
+  "result": "killed",
+  "first_error": "USC/Model.lean:136 omega could not prove the goal:"
+ },
+ {
+  "id": "N03",
+  "result": "killed",
+  "first_error": "USC/Model/Succession.lean:215 Tactic `decide` proved that the proposition"
+ },
+ {
+  "id": "N04",
+  "result": "killed",
+  "first_error": "USC/Model/Succession.lean:190 Tactic `rewrite` failed: Did not find an occurrenc"
+ },
+ {
+  "id": "N05",
+  "result": "killed",
+  "first_error": "USC/Model/Elections.lean:112 Type mismatch: After simplification, term"
+ },
+ {
+  "id": "N06",
+  "result": "killed",
+  "first_error": "USC/Model/Elections.lean:168 unsolved goals"
+ },
+ {
+  "id": "N07",
+  "result": "killed",
+  "first_error": "USC/Model/Elections.lean:406 Not a definitional equality: the left-hand side"
+ },
+ {
+  "id": "N08",
+  "result": "killed",
+  "first_error": "USC/Model/Apportionment.lean:53 omega could not prove the goal:"
+ },
+ {
+  "id": "N09",
+  "result": "killed",
+  "first_error": "USC/Model/Sunsets.lean:129 omega could not prove the goal:"
+ },
+ {
+  "id": "N10",
+  "result": "killed",
+  "first_error": "USC/Model/Presentment.lean:379 Tactic `decide` proved that the proposition"
+ },
+ {
+  "id": "N11",
+  "result": "killed",
+  "first_error": "USC/Model/Presentment.lean:372 unsolved goals"
+ },
+ {
+  "id": "N12",
+  "result": "killed",
+  "first_error": "USC/Model/Presentment.lean:340 Tactic `decide` proved that the proposition"
+ },
+ {
+  "id": "N13",
+  "result": "killed",
+  "first_error": "USC/Tests/Fidelity.lean:213 Tactic `decide` proved that the proposition"
+ }
+]

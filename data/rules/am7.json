@@ -1,0 +1,23 @@
+{
+ "prov": "am7",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Persons",
+   "what": "have trial by jury in common-law suits above twenty dollars",
+   "num": [
+    20,
+    "dollars"
+   ],
+   "q": "In Suits at common law, where the value in controversy shall exceed twenty dollars, the right of trial by jury shall be preserved"
+  },
+  {
+   "k": "ban",
+   "who": "All courts",
+   "to": "Juries",
+   "what": "re-examine a fact tried by a jury except by common-law rules",
+   "q": "no fact tried by a jury, shall be otherwise re-examined in any Court of the United States, than according to the rules of the common law"
+  }
+ ],
+ "doubts": []
+}

@@ -1,0 +1,42 @@
+{
+ "prov": "a1_s6",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Members of Congress",
+   "what": "receive pay fixed by law from the Treasury of the United States",
+   "q": "The Senators and Representatives shall receive a Compensation for their Services, to be ascertained by Law, and paid out of the Treasury of the United States"
+  },
+  {
+   "k": "immunity",
+   "who": "Members of Congress",
+   "what": "be free from arrest while at a session, going to it or returning",
+   "unless": [
+    "Treason",
+    "Felony",
+    "Breach of the Peace"
+   ],
+   "q": "They shall in all Cases, except Treason, Felony and Breach of the Peace, be privileged from Arrest during their Attendance at the Session of their respective Houses, and in going to and returning from the same"
+  },
+  {
+   "k": "immunity",
+   "who": "Members of Congress",
+   "what": "not be questioned in any other place for speech or debate in a House",
+   "q": "for any Speech or Debate in either House, they shall not be questioned in any other Place"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of Congress",
+   "what": "not be appointed to a civil office created or better paid in their term",
+   "when": "during the time for which the member was elected",
+   "q": "No Senator or Representative shall, during the Time for which he was elected, be appointed to any civil Office under the Authority of the United States, which shall have been created, or the Emoluments whereof shall have been encreased during such time"
+  },
+  {
+   "k": "qualification",
+   "who": "Officers of the United States",
+   "what": "not be a member of either House while in office",
+   "q": "no Person holding any Office under the United States, shall be a Member of either House during his Continuance in Office"
+  }
+ ],
+ "doubts": []
+}

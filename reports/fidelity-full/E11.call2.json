@@ -1,0 +1,78 @@
+{
+  "code_computes": "A state machine. f1 changes a Phase in response to an Event and otherwise leaves the phase unchanged. A valid presidential inability event changes normal to ownDeclaration; a valid declaration by others changes normal or ownDeclaration to declaredByOthers; a presidential ability declaration changes ownDeclaration directly to normal but changes declaredByOthers to fourDays 0. During fourDays, an othersDeclare event enters congress 0. Each dayPasses calls g2: days 0, 1, 2, and 3 become fourDays 1, 2, 3, and 4 respectively, while a dayPasses from fourDays 4 becomes normal. During congress, g3 similarly retains congress through count 21 and returns normal on the following dayPasses. A congressional vote returns declaredByOthers exactly when 2 * houseN ≤ 3 * houseYes and 2 * senateN ≤ 3 * senateYes; otherwise it returns normal. f2 is false only for normal and true for every other phase, apparently indicating that the Vice President is exercising the powers as Acting President.",
+  "encodes": "The transitions into Acting-President status after the President's own declaration or a declaration by the Vice President and the required body, termination of a voluntary transfer, and the four-day response period following the President's no-inability declaration. The congress phase, twenty-one-day counter, and two-thirds vote test encode material from the unquoted continuation of Section 4.",
+  "mismatches": [
+    {
+      "call": "f2 (f1 (f1 (f1 (f1 (f1 .declaredByOthers .presidentAble) .dayPasses) .dayPasses) .dayPasses) .dayPasses)",
+      "text_result": "false: after four full days pass without an opposing declaration, the exception has expired and the President resumes the powers and duties.",
+      "code_result": "true. First, f1 .declaredByOthers .presidentAble = .fourDays 0. The four dayPasses events compute successively through g2 as .fourDays 1, .fourDays 2, .fourDays 3, and .fourDays 4 because 0 < 4, 1 < 4, 2 < 4, and 3 < 4. Finally, f2 (.fourDays 4) = true.",
+      "why": "The counter requires a fifth dayPasses event before returning to normal. Starting from day 0, the four-day period should expire after four passages of a day, not five."
+    },
+    {
+      "call": "f2 (f1 (f1 (f1 (f1 (f1 (f1 .declaredByOthers .presidentAble) .dayPasses) .dayPasses) .dayPasses) .dayPasses) .othersDeclare)",
+      "text_result": "false when the new declaration is sent after the fourth day's endpoint: it is late, so the President has resumed. The quoted words do not send the matter to Congress on the basis of that late declaration.",
+      "code_result": "true. The inner calls produce .fourDays 4 as above. Then f1 (.fourDays 4) .othersDeclare matches the unrestricted fourDays/othersDeclare rule and returns .congress 0. Finally, f2 (.congress 0) = true.",
+      "why": "The othersDeclare transition never checks the stored day. Because fourDays 4 persists until another full dayPasses event, the code accepts declarations occurring after the four-day deadline but before that fifth tick."
+    }
+  ],
+  "reading_choices": [
+    {
+      "point": "Whether the President resumes immediately upon transmitting the no-inability declaration or only after the four-day response period expires without an objection.",
+      "code_takes": "The Vice President remains Acting President throughout fourDays because f2 is true for every fourDays value; the President returns only when g2 produces normal.",
+      "other_readings": [
+        "The President resumes immediately and may be displaced if a valid objection arrives within four days.",
+        "The Vice President continues as Acting President until the four-day period expires without a valid objection."
+      ],
+      "court_controlled": false,
+      "note": "No reported judicial decision or actual Section 4 practice settles this timing question."
+    },
+    {
+      "point": "How the four-day deadline is measured and whether the fourth day is included.",
+      "code_takes": "A discrete natural-number counter starts at zero, accepts an objection in fourDays 4, and does not return to normal until a dayPasses event is applied while the stored count is already 4.",
+      "other_readings": [
+        "Four consecutive twenty-four-hour periods measured from transmission or receipt.",
+        "Four calendar days with the fourth day included but ending at a specified time.",
+        "A different rule for the starting day, weekends, holidays, or receipt by the two officers."
+      ],
+      "court_controlled": false,
+      "note": "The discrete representation cannot distinguish an objection exactly at the deadline from one later during the interval before the next dayPasses event; its extra fifth tick creates the stated mismatch."
+    },
+    {
+      "point": "What follows a timely second inability declaration.",
+      "code_takes": "The state immediately becomes congress 0 and the Vice President continues as Acting President.",
+      "other_readings": [
+        "The declaration merely prevents automatic presidential resumption, with the next procedure unspecified by this excerpt.",
+        "The Vice President continues while Congress decides under procedures supplied by the omitted continuation of the Amendment."
+      ],
+      "court_controlled": false,
+      "note": "The unquoted continuation of Section 4 supplies the congressional procedure, but the supplied words alone do not."
+    }
+  ],
+  "domain_issues": [
+    {
+      "call": "f1 (.congress 0) (.vote 0 0 0 0)",
+      "code_result": ".declaredByOthers, because both tests reduce to 0 ≤ 0.",
+      "why_impossible": "On the interpretation required for g1 to be a two-thirds-of-the-chamber test, the N arguments are chamber membership or voter totals. Zero-member House and Senate votes are not genuine congressional votes."
+    },
+    {
+      "call": "f1 (.congress 0) (.vote 2 1 2 1)",
+      "code_result": ".declaredByOthers, because 2 * 1 ≤ 3 * 2 in both chambers, i.e. 2 ≤ 6.",
+      "why_impossible": "It records two affirmative votes in a chamber having only one voter or member."
+    },
+    {
+      "call": "f2 (.fourDays 5)",
+      "code_result": "true.",
+      "why_impossible": "This is an internally unreachable pending-period state: g2 can construct fourDays values only through 4 and returns normal on the next tick. A valid execution cannot construct fourDays 5."
+    }
+  ],
+  "out_of_scope": [
+    "The code does not test whether any declaration is written or transmitted to both the President pro tempore and the Speaker; the event constructors must be understood as prevalidated declarations.",
+    "It does not test whether the Vice President joined an othersDeclare event.",
+    "It does not represent the membership or supporting-vote count of the Cabinet or statutory body, so it does not implement the required majority or choose a denominator for vacancies, acting officers, absences, or recusals.",
+    "It does not distinguish principal executive officers from another body created by Congress by law, or decide whether the two alternatives may be combined.",
+    "It does not distinguish sending from receipt or handle unavailable or vacant recipient offices.",
+    "It does not determine substantive presidential inability or represent the particular powers and duties being discharged.",
+    "The congress phase, twenty-one-day period, and two-thirds House and Senate calculation concern the continuation of Section 4 that is not included in the quoted clause."
+  ],
+  "verdict": "mismatch"
+}

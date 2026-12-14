@@ -1,0 +1,95 @@
+{
+  "code_computes": "Literally, the file is not a successful Lean compilation because g3 is declared twice; Day must also be defined elsewhere. Ignoring the duplicate declaration, g1 says that day d lies in the half-open interval [t.start, t.finish). g2 is March 21, 1947, and g3 is February 27, 1951. f1 tests whether the tenure contains the proposal day. f2 tests whether the same tenure contains both the proposal day and the operative day.",
+  "encodes": "f1 appears to encode the proposal-time exception. f2 appears to attempt a combined transition test, but uses conjunction: the same tenure must cover both proposal and operation. The clause instead states two independently sufficient exceptions.",
+  "mismatches": [
+    {
+      "call": "f2 { start := 19500101, finish := 19530120 }",
+      "text_result": "If this person held the office of President when the Article became operative, the Article does not prevent continued service during the remainder of that presidential term.",
+      "code_result": "False. f1 is (19500101 ≤ 19470321 ∧ 19470321 < 19530120) = (False ∧ True) = False. The operative-date test is (19500101 ≤ 19510227 ∧ 19510227 < 19530120) = (True ∧ True) = True. Therefore f2 = False ∧ True = False.",
+      "why": "The transition exception does not require the person to have been President on the proposal date. f2 incorrectly makes proposal-date service mandatory."
+    },
+    {
+      "call": "f2 { start := 19510201, finish := 19510301 }",
+      "text_result": "If this interval represents formal service as acting President at the operative moment, the Article does not prevent that person from continuing to act during the remainder of the term.",
+      "code_result": "False. f1 is (19510201 ≤ 19470321 ∧ 19470321 < 19510301) = (False ∧ True) = False. The operative-date test is (19510201 ≤ 19510227 ∧ 19510227 < 19510301) = (True ∧ True) = True. Therefore f2 = False ∧ True = False.",
+      "why": "Acting-President service is independently covered by the transition language. The code both requires proposal-date service and has no field distinguishing acting service from holding the office."
+    },
+    {
+      "call": "f1 { start := 19470321, finish := 19490120 }",
+      "text_result": "If the person first became President after Congress proposed the Article but later on March 21, 1947, the proposal-time exception does not apply.",
+      "code_result": "True. It simplifies to (19470321 ≤ 19470321 ∧ 19470321 < 19490120) = (True ∧ True) = True.",
+      "why": "The clause refers to the moment of proposal, while the code records only a calendar day and consequently treats every start on that date as occurring at or before the proposal."
+    },
+    {
+      "call": "f1 { start := 19450120, finish := 19470321 }",
+      "text_result": "If the person remained President through the proposal moment and left later on March 21, 1947, the proposal-time exception applies.",
+      "code_result": "False. It simplifies to (19450120 ≤ 19470321 ∧ 19470321 < 19470321) = (True ∧ False) = False.",
+      "why": "The exclusive finish-day convention treats the person as absent for the entire finish date, even though the person could have remained in office through the proposal moment and left later that day."
+    }
+  ],
+  "reading_choices": [
+    {
+      "point": "Whether transition protection requires service at the operative moment or merely service at some time during the presidential term containing that moment",
+      "code_takes": "The tenure must contain the operative day itself.",
+      "other_readings": [
+        "Anyone serving at any time during the presidential term containing the operative moment may finish that term."
+      ],
+      "court_controlled": false,
+      "note": "No identified decision settles this wording."
+    },
+    {
+      "point": "Whether tenure endpoints are inclusive",
+      "code_takes": "The start is inclusive and the finish is exclusive, so a new tenure owns an exact boundary and the ending tenure does not.",
+      "other_readings": [
+        "The ending holder remains covered at the boundary.",
+        "The result depends on the precise legal instant and ordering of the two events."
+      ],
+      "court_controlled": false,
+      "note": "This matters when proposal, operation, or a term change coincides with a tenure boundary."
+    },
+    {
+      "point": "When the Article became operative",
+      "code_takes": "February 27, 1951, the date ratification by the requisite number of States was completed.",
+      "other_readings": [
+        "A later proclamation or certification date controls."
+      ],
+      "court_controlled": true,
+      "note": "Dillon v. Gloss, 256 U.S. 368 (1921), holds that consummated ratification, rather than a later proclamation, controls. Settled records identify February 27, 1951 as the Twenty-Second Amendment's ratification date."
+    },
+    {
+      "point": "How broadly the proposal-time exception protects the person serving at proposal",
+      "code_takes": "f1 can identify the person from proposal-day tenure, but f2 retains the protection only when that same tenure also contains the operative day.",
+      "other_readings": [
+        "The entire Article permanently does not apply to that person.",
+        "The exception extends only as far as necessary for the contemplated transition."
+      ],
+      "court_controlled": false,
+      "note": "The clause's direct wording favors the permanent, person-based reading; the code does not model person identity or later separate tenures."
+    }
+  ],
+  "domain_issues": [
+    {
+      "call": "f1 { start := 19470321, finish := 19470321 }",
+      "code_result": "False, because (19470321 ≤ 19470321 ∧ 19470321 < 19470321) = (True ∧ False) = False.",
+      "why_impossible": "This is a zero-length tenure and therefore cannot represent actual service."
+    },
+    {
+      "call": "f2 { start := 19530120, finish := 19450120 }",
+      "code_result": "False. Both relevant containment tests fail because the interval endpoints are reversed.",
+      "why_impossible": "A tenure cannot finish before it starts, but the structure imposes no start-before-finish invariant."
+    }
+  ],
+  "out_of_scope": [
+    "The Article's substantive presidential-election limits.",
+    "Person identity, including recognizing separate noncontiguous tenures as belonging to the same person.",
+    "Whether a tenure represents holding the office, formally acting as President, or neither.",
+    "The presidential term containing the operative moment and its exact boundaries.",
+    "The amount of that term remaining.",
+    "Permission to hold or act during the remainder of the term.",
+    "Whether the proposal-time exception continues permanently.",
+    "Independent constitutional or legal disqualifications.",
+    "Sub-day times for proposal, ratification, accession, and departure.",
+    "The duplicate g3 declaration, which prevents the text as supplied from compiling cleanly."
+  ],
+  "verdict": "mismatch"
+}

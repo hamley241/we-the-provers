@@ -1,0 +1,24 @@
+{
+ "name": "Corwin",
+ "order": 3,
+ "kind": "historical",
+ "title": "Corwin Amendment (proposed by Congress, 1861)",
+ "day": 20270101,
+ "proposed": 18610302,
+ "status": "Proposed by the 36th Congress on 2 March 1861 (House Joint Resolution 80) as 'Article Thirteen'. No time limit. Not ratified by three fourths of the States. It is still pending.",
+ "source": [
+  "https://www.govinfo.gov/content/pkg/CDOC-108hdoc95/html/CDOC-108hdoc95.htm",
+  "https://en.wikipedia.org/wiki/Corwin_Amendment"
+ ],
+ "confirmed": true,
+ "note": "The text was compared word for word with House Document 108-95. The bill is applied to the operative text of today, where the 13th Amendment (1865) is in force. The tools show the words only. They do not decide how this text and the 13th Amendment would work together. The bill supersedes no words of the Constitution. The day 20270101 is not a real day: it stands for the day the amendment would become valid. The provision name am28 stands for 'the next article of amendment'. Section labels are written 'Section N.' as in the amendments in data/provisions.json (the source prints 'Sec. 2.').",
+ "clauses": [
+  {
+   "sec": "",
+   "create": "am28",
+   "id": "Proposed article (Corwin Amendment, 1861)",
+   "title": "Corwin Amendment",
+   "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State.\n"
+  }
+ ]
+}

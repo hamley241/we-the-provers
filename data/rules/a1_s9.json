@@ -1,0 +1,120 @@
+{
+ "prov": "a1_s9",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Congress",
+   "what": "prohibit, before 1808, the migration or importation of persons that States admit",
+   "when": "before the year 1808",
+   "num": [
+    1808,
+    "year"
+   ],
+   "q": "The Migration or Importation of such Persons as any of the States now existing shall think proper to admit, shall not be prohibited by the Congress prior to the Year one thousand eight hundred and eight"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "tax that importation up to ten dollars for each person",
+   "num": [
+    10,
+    "dollars for each Person, at most"
+   ],
+   "q": "a Tax or duty may be imposed on such Importation, not exceeding ten dollars for each Person"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "to": "Persons",
+   "what": "suspend the privilege of the writ of habeas corpus",
+   "unless": [
+    "in cases of rebellion or invasion the public safety requires it"
+   ],
+   "q": "The Privilege of the Writ of Habeas Corpus shall not be suspended, unless when in Cases of Rebellion or Invasion the public Safety may require it"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "what": "pass a bill of attainder",
+   "q": "No Bill of Attainder"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "what": "pass an ex post facto law",
+   "q": "ex post facto Law shall be passed"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "what": "lay a capitation or other direct tax",
+   "unless": [
+    "the tax is in proportion to the census"
+   ],
+   "q": "No Capitation, or other direct, Tax shall be laid, unless in Proportion to the Census or enumeration herein before directed to be taken"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "what": "lay a tax or duty on articles exported from any State",
+   "q": "No Tax or Duty shall be laid on Articles exported from any State"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "what": "prefer the ports of one State by a commerce or revenue regulation",
+   "q": "No Preference shall be given by any Regulation of Commerce or Revenue to the Ports of one State over those of another"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "what": "oblige vessels to or from one State to enter, clear or pay in another",
+   "q": "nor shall Vessels bound to, or from, one State, be obliged to enter, clear, or pay Duties in another"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "what": "draw money from the Treasury without an appropriation made by law",
+   "q": "No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law"
+  },
+  {
+   "k": "duty",
+   "who": "United States",
+   "what": "publish a regular account of receipts and spending of all public money",
+   "when": "from time to time",
+   "q": "a regular Statement and Account of the Receipts and Expenditures of all public Money shall be published from time to time"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "what": "grant a title of nobility",
+   "q": "No Title of Nobility shall be granted by the United States"
+  },
+  {
+   "k": "ban",
+   "who": "Officers of the United States",
+   "what": "accept a present, emolument, office or title from a foreign state",
+   "unless": [
+    "the Congress consents"
+   ],
+   "q": "no Person holding any Office of Profit or Trust under them, shall, without the Consent of the Congress, accept of any present, Emolument, Office, or Title, of any kind whatever, from any King, Prince, or foreign State"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "stale",
+   "q": "shall not be prohibited by the Congress prior to the Year one thousand eight hundred and eight",
+   "why": "The year 1808 is long past, so the ban has no effect now. The supersession map keeps the words in force."
+  },
+  {
+   "kind": "gap",
+   "q": "The Privilege of the Writ of Habeas Corpus shall not be suspended, unless when in Cases of Rebellion or Invasion the public Safety may require it",
+   "why": "The words do not say who can suspend the writ. The reader recorded the holder as 'United States'."
+  },
+  {
+   "kind": "reading",
+   "q": "No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law",
+   "why": "Many bans in this section name no actor. The reader gave law-making bans to 'Congress' and the others to 'United States'."
+  }
+ ]
+}

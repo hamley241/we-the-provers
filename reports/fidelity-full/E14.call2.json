@@ -1,0 +1,77 @@
+{
+  "code_computes": "The function treats houseN and senateN as the respective vote denominators. It returns Phase.declaredByOthers exactly when 3 * houseYes is at least 2 * houseN and 3 * senateYes is at least 2 * senateN; otherwise it returns Phase.normal. Thus it applies a ceiling two-thirds threshold separately to each House. It has no inputs for dates, session status, assembly, vote finality, or the subject of the votes.",
+  "encodes": "The separate two-thirds-vote requirement for both Houses, with Phase.declaredByOthers apparently intended to mean that the Vice President remains Acting President and Phase.normal apparently intended to mean that the President resumes.",
+  "mismatches": [
+    {
+      "call": "f 290 435 67 100",
+      "text_result": "If Congress was in session and these votes occurred on the twenty-second day after receipt, the determination was untimely and the President resumes the powers and duties of the office.",
+      "code_result": "Phase.declaredByOthers, because the House test is 2 * 435 = 870 ≤ 3 * 290 = 870, the Senate test is 2 * 100 = 200 ≤ 3 * 67 = 201, their conjunction is true, and the then-branch is selected.",
+      "why": "The function accepts qualifying tallies regardless of when they occurred. This is a representative of every otherwise-valid pair of qualifying tallies reached after the in-session deadline."
+    },
+    {
+      "call": "f 300 435 70 100",
+      "text_result": "If Congress was not in session when the declaration arrived and these votes occurred on the twenty-second day after Congress was required to assemble, the President resumes because the applicable period had expired.",
+      "code_result": "Phase.declaredByOthers, because 2 * 435 = 870 ≤ 3 * 300 = 900 and 2 * 100 = 200 ≤ 3 * 70 = 210, so both tests are true.",
+      "why": "The function neither selects the special out-of-session starting event nor enforces the twenty-one-day period measured from that event."
+    },
+    {
+      "call": "f 0 435 0 100",
+      "text_result": "If this call describes the still-open period before either House has completed its action, the clause does not yet make the President resume merely because the current yes tallies are zero; Congress still has the balance of its twenty-one-day opportunity. Under the surrounding Section 4 procedure, the Vice President remains Acting President while the matter is pending.",
+      "code_result": "Phase.normal, because the House test is 2 * 435 = 870 ≤ 3 * 0 = 0, which is false; the Senate test is likewise 2 * 100 = 200 ≤ 0, false; hence the conjunction is false and the else-branch is selected.",
+      "why": "Zero current yes votes can occur while the period remains open. The code has no indication that voting is final or that the deadline has expired, so it conflates a pending tally with a completed failure."
+    }
+  ],
+  "reading_choices": [
+    {
+      "point": "What population supplies the denominator of a two-thirds vote.",
+      "code_takes": "It uses the caller-supplied houseN and senateN as the complete denominators and requires yes votes equal to at least the ceiling of two-thirds of each supplied number, without defining what those numbers count.",
+      "other_readings": [
+        "The denominator is the full authorized membership of each House.",
+        "The denominator is the members present and voting in each House, assuming a quorum.",
+        "The denominator is some other constitutionally recognized membership count, such as current sitting membership after vacancies."
+      ],
+      "court_controlled": false,
+      "note": "No controlling decision resolving the Twenty-Fifth Amendment's particular voting denominator is known. Because the function does not define houseN or senateN, it also leaves this constitutional choice to the caller."
+    },
+    {
+      "point": "Whether a timely vote by one House remains effective if the other House reaches two-thirds only after the deadline.",
+      "code_takes": "It combines the two final numerical tallies without separate timestamps, effectively accepting them whenever both inequalities eventually hold.",
+      "other_readings": [
+        "Both Houses must complete the required determination within the applicable twenty-one-day period.",
+        "A timely vote by one House remains effective while the other House completes action later."
+      ],
+      "court_controlled": false,
+      "note": "The first reading is more natural, but the sentence does not expressly discuss separately timed House votes. The code is even broader than the second reading because it also accepts cases in which both Houses act late."
+    }
+  ],
+  "domain_issues": [
+    {
+      "call": "f 0 0 0 0",
+      "code_result": "Phase.declaredByOthers, because both comparisons reduce to 0 ≤ 0.",
+      "why_impossible": "The procedure presupposes two existing Houses; zero members or voters in both denominators is not a possible congressional determination."
+    },
+    {
+      "call": "f 436 435 67 100",
+      "code_result": "Phase.declaredByOthers, because 870 ≤ 1308 and 200 ≤ 201.",
+      "why_impossible": "The call supplies 436 House yes votes but only 435 House voters or members."
+    },
+    {
+      "call": "f 290 435 101 100",
+      "code_result": "Phase.declaredByOthers, because 870 ≤ 870 and 200 ≤ 303.",
+      "why_impossible": "The call supplies 101 Senate yes votes but only 100 Senate voters or members."
+    }
+  ],
+  "out_of_scope": [
+    "Identification of the latter written declaration and its receipt time.",
+    "Whether Congress was in session when the declaration was received.",
+    "The date on which Congress was required to assemble when it was not in session.",
+    "The twenty-one-day deadline, its starting event, and its precise counting convention.",
+    "Whether the triggering day or twenty-first day is included and how recesses, weekends, adjournments, or exact receipt times affect counting.",
+    "Separate timestamps for the two Houses' actions.",
+    "Whether a tally is preliminary, a completed vote, or merely the absence of a vote.",
+    "Whether the votes actually determine presidential inability and what substantive standard or evidence defines inability.",
+    "The surrounding declarations and four-day procedure represented by the unused Phase constructors.",
+    "The legal consequences that the Vice President continues as Acting President or that the President resumes; these are only inferred from Phase.declaredByOthers and Phase.normal rather than expressly represented."
+  ],
+  "verdict": "mismatch"
+}

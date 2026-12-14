@@ -1,0 +1,71 @@
+{
+  "code_computes": "f1 is true exactly when denominator is positive and yes does not exceed denominator. f2 is true exactly when f1 is true and 2 * denominator ≤ 3 * yes. Thus, with unbounded Nat arithmetic, f2 requires at least ceil(2 * denominator / 3) affirmative votes. The chamber, yeasAndNays, and namesEntered fields have no effect.",
+  "encodes": "The numerical two-thirds approval test that applies to either chamber, plus basic validity checks on the supplied vote counts. It does not determine whether the bill becomes law.",
+  "mismatches": [],
+  "reading_choices": [
+    {
+      "point": "Which people supply the denominator for 'two thirds of that House.'",
+      "code_takes": "Whatever number the caller supplies as denominator; the code does not verify whether it is the full membership, members present, or members actually voting.",
+      "other_readings": [
+        "The chamber's full authorized membership",
+        "All members present, including abstainers",
+        "Members present and voting, provided a quorum is present"
+      ],
+      "court_controlled": true,
+      "note": "Missouri Pacific Railway Co. v. Kansas, 248 U.S. 276 (1919), held that the requirement is not two-thirds of the entire membership. Settled congressional practice uses members present and voting, with a quorum present. See [the official U.S. Reports decision](https://www.govinfo.gov/content/pkg/USREPORTS-248/pdf/USREPORTS-248-276.pdf)."
+    },
+    {
+      "point": "Whether abstentions count against approval.",
+      "code_takes": "The code has no abstention field. Abstentions count only if the caller includes them in denominator.",
+      "other_readings": [
+        "Include abstaining members in the denominator",
+        "Exclude abstentions and count only affirmative and negative votes"
+      ],
+      "court_controlled": true,
+      "note": "Settled congressional practice treats the denominator as members present and voting, with a quorum present, so abstentions are excluded. The code leaves this controlling choice to its caller."
+    },
+    {
+      "point": "Whether 'two thirds' is a minimum threshold or requires exact equality.",
+      "code_takes": "At least two-thirds, because it tests 2 * denominator ≤ 3 * yes.",
+      "other_readings": [
+        "Exactly two-thirds and no more"
+      ],
+      "court_controlled": true,
+      "note": "Settled legislative practice treats two-thirds as a minimum. Missouri Pacific also sustained an override supported by substantially more than exactly two-thirds of the votes cast."
+    },
+    {
+      "point": "How a fractional two-thirds requirement is converted to a whole number of affirmative votes.",
+      "code_takes": "It rounds upward implicitly: yes must be at least ceil(2 * denominator / 3). For example, denominator 5 requires yes ≥ 4.",
+      "other_readings": [
+        "Round downward",
+        "Require an exactly two-thirds fraction and therefore make some totals incapable of approval"
+      ],
+      "court_controlled": true,
+      "note": "The at-least-two-thirds rule and settled voting practice require the next whole affirmative vote."
+    }
+  ],
+  "domain_issues": [
+    {
+      "call": "f2 { chamber := Chamber.house, yes := 0, denominator := 0, yeasAndNays := true, namesEntered := true }",
+      "code_result": "false: f1 tests 0 < 0 ∧ 0 ≤ 0, namely false ∧ true, so f1 is false; consequently f2 is false, even though its numerical threshold 2 * 0 ≤ 3 * 0 is 0 ≤ 0.",
+      "why_impossible": "Zero cannot serve as the voting denominator for a completed chamber vote under this clause; a House capable of conducting business must have a quorum."
+    },
+    {
+      "call": "f2 { chamber := Chamber.senate, yes := 4, denominator := 3, yeasAndNays := true, namesEntered := true }",
+      "code_result": "false: f1 tests 0 < 3 ∧ 4 ≤ 3, namely true ∧ false, so f1 is false; f2 is therefore false even though 2 * 3 ≤ 3 * 4 simplifies to 6 ≤ 12.",
+      "why_impossible": "Four affirmative votes cannot be cast by a voting total of three."
+    }
+  ],
+  "out_of_scope": [
+    "Whether the first chamber actually reconsidered the returned bill before voting.",
+    "Whether the bill and the President's objections were sent to the other chamber after the first chamber passed it.",
+    "Whether the other chamber likewise reconsidered the bill.",
+    "The required sequence and conjunction of successful votes in both chambers.",
+    "Identification of which chamber received the returned bill first and which is the other chamber.",
+    "Whether the same returned bill, rather than an amended measure, was considered in both chambers.",
+    "The conclusion that the bill becomes law after both chambers satisfy the requirements.",
+    "Quorum presence; the supplied denominator alone cannot establish it.",
+    "The yeas-and-nays and journal-entry requirements appearing in the following constitutional sentence; the corresponding structure fields are ignored."
+  ],
+  "verdict": "faithful_with_choices"
+}

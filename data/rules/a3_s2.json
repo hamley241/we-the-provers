@@ -1,0 +1,114 @@
+{
+ "prov": "a3_s2",
+ "rules": [
+  {
+   "k": "power",
+   "who": "United States",
+   "what": "judge all cases under the Constitution, federal laws and treaties",
+   "q": "The judicial Power shall extend to all Cases, in Law and Equity, arising under this Constitution, the Laws of the United States, and Treaties made, or which shall be made, under their Authority"
+  },
+  {
+   "k": "power",
+   "who": "United States",
+   "what": "judge all cases affecting ambassadors, other public ministers and consuls",
+   "q": "to all Cases affecting Ambassadors, other public Ministers and Consuls"
+  },
+  {
+   "k": "power",
+   "who": "United States",
+   "what": "judge all cases of admiralty and maritime jurisdiction",
+   "q": "to all Cases of admiralty and maritime Jurisdiction"
+  },
+  {
+   "k": "power",
+   "who": "United States",
+   "what": "judge controversies to which the United States is a party",
+   "q": "to Controversies to which the United States shall be a Party"
+  },
+  {
+   "k": "power",
+   "who": "United States",
+   "to": "States",
+   "what": "judge controversies between two or more States",
+   "q": "to Controversies between two or more States"
+  },
+  {
+   "k": "power",
+   "who": "United States",
+   "to": "States",
+   "what": "judge controversies between a State and citizens of another State",
+   "q": "between a State and Citizens of another State"
+  },
+  {
+   "k": "power",
+   "who": "United States",
+   "to": "Citizens",
+   "what": "judge controversies between citizens of different States",
+   "q": "between Citizens of different States"
+  },
+  {
+   "k": "power",
+   "who": "United States",
+   "to": "Citizens",
+   "what": "judge land claims of same-State citizens under grants of different States",
+   "q": "between Citizens of the same State claiming Lands under Grants of different States"
+  },
+  {
+   "k": "power",
+   "who": "United States",
+   "what": "judge controversies between a State or its citizens and foreign parties",
+   "q": "between a State, or the Citizens thereof, and foreign States, Citizens or Subjects"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "have original jurisdiction in cases affecting ambassadors, ministers and consuls",
+   "q": "In all Cases affecting Ambassadors, other public Ministers and Consuls"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "to": "States",
+   "what": "have original jurisdiction in cases in which a State is party",
+   "q": "those in which a State shall be Party, the supreme Court shall have original Jurisdiction"
+  },
+  {
+   "k": "power",
+   "who": "Supreme Court",
+   "what": "have appellate jurisdiction, as to law and fact, in the other cases",
+   "q": "In all the other Cases before mentioned, the supreme Court shall have appellate Jurisdiction, both as to Law and Fact"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "Supreme Court",
+   "what": "make exceptions and regulations for the appellate jurisdiction",
+   "q": "with such Exceptions, and under such Regulations as the Congress shall make"
+  },
+  {
+   "k": "right",
+   "who": "The accused",
+   "what": "have the trial of all crimes by jury",
+   "unless": [
+    "cases of impeachment"
+   ],
+   "q": "The Trial of all Crimes, except in Cases of Impeachment, shall be by Jury"
+  },
+  {
+   "k": "procedure",
+   "who": "All courts",
+   "what": "hold the trial in the State where the crime was committed",
+   "q": "such Trial shall be held in the State where the said Crimes shall have been committed"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "direct by law the place of trial for crimes outside any State",
+   "if": [
+    "crime not committed within any State"
+   ],
+   "q": "when not committed within any State, the Trial shall be at such Place or Places as the Congress may by Law have directed"
+  }
+ ],
+ "doubts": []
+}

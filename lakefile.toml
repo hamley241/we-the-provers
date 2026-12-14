@@ -1,0 +1,12 @@
+name = "USConstitution"
+defaultTargets = ["USC"]
+
+[[lean_lib]]
+name = "Leanvidhan"
+
+[[lean_lib]]
+name = "USC"
+
+[[lean_exe]]
+name = "model-oracle"
+root = "ModelOracle"

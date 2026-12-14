@@ -1,0 +1,24 @@
+{
+ "name": "ERA",
+ "order": 1,
+ "kind": "historical",
+ "title": "Equal Rights Amendment (proposed by Congress, 1972)",
+ "day": 20270101,
+ "proposed": 19720322,
+ "status": "Proposed by the 92nd Congress on 22 March 1972 (H.J.Res. 208). Not ratified by three fourths of the States in the time that Congress gave (to 30 June 1982, after one extension).",
+ "source": [
+  "https://www.govinfo.gov/content/pkg/CDOC-108hdoc95/html/CDOC-108hdoc95.htm",
+  "https://en.wikipedia.org/wiki/Equal_Rights_Amendment"
+ ],
+ "confirmed": true,
+ "note": "The three sections were compared word for word with House Document 108-95 (section 'Proposed amendments not ratified by the States'). The seven-year time limit was in the resolving clause of the joint resolution, not in the article; it is not in this text. The bill supersedes no words of the Constitution. The day 20270101 is not a real day: it stands for the day the amendment would become valid. The provision name am28 stands for 'the next article of amendment'. Section labels are written 'Section N.' as in the amendments in data/provisions.json (the source prints 'Sec. 2.').",
+ "clauses": [
+  {
+   "sec": "1-3",
+   "create": "am28",
+   "id": "Proposed article (Equal Rights Amendment, 1972)",
+   "title": "Equal Rights Amendment",
+   "text": "Section 1. Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.\nSection 2. The Congress shall have the power to enforce, by appropriate legislation, the provisions of this article.\nSection 3. This amendment shall take effect two years after the date of ratification.\n"
+  }
+ ]
+}

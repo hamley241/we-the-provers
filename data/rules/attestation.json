@@ -1,0 +1,62 @@
+{
+ "prov": "attestation",
+ "rules": [
+  {
+   "k": "procedure",
+   "who": "Other",
+   "what": "record that the word \"the\" was interlined on the first page",
+   "q": "The Word, \"the,\" being interlined between the seventh and eighth Lines of the first Page"
+  },
+  {
+   "k": "procedure",
+   "who": "Other",
+   "what": "record that the word \"Thirty\" was partly written on an erasure",
+   "q": "The Word \"Thirty\" being partly written on an Erazure in the fifteenth Line of the first Page"
+  },
+  {
+   "k": "procedure",
+   "who": "Other",
+   "what": "record that the words \"is tried\" were interlined on the first page",
+   "q": "The Words \"is tried\" being interlined between the thirty second and thirty third Lines of the first Page"
+  },
+  {
+   "k": "procedure",
+   "who": "Other",
+   "what": "record that the word \"the\" was interlined on the second page",
+   "q": "the Word \"the\" being interlined between the forty third and forty fourth Lines of the second Page"
+  },
+  {
+   "k": "procedure",
+   "who": "States",
+   "what": "adopt the text in convention by unanimous consent of the States present",
+   "q": "done in Convention by the Unanimous Consent of the States present"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "the date of signing is 17 September 1787",
+   "num": [
+    1787,
+    "year"
+   ],
+   "q": "the Seventeenth Day of September in the Year of our Lord one thousand seven hundred and Eighty seven"
+  },
+  {
+   "k": "definition",
+   "who": "Other",
+   "what": "the date is in the twelfth year of independence",
+   "num": [
+    12,
+    "year of independence"
+   ],
+   "q": "of the Independence of the United States of America the Twelfth"
+  },
+  {
+   "k": "procedure",
+   "who": "Other",
+   "what": "subscribe names as witnesses to the document",
+   "q": "In witness whereof We have hereunto subscribed our Names"
+  }
+ ],
+ "doubts": []
+}

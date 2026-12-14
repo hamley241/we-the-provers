@@ -1,0 +1,132 @@
+{
+ "prov": "a1_s10",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "enter into a treaty, alliance or confederation",
+   "q": "No State shall enter into any Treaty, Alliance, or Confederation"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "grant letters of marque and reprisal",
+   "q": "grant Letters of Marque and Reprisal"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "coin money",
+   "q": "coin Money"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "emit bills of credit",
+   "q": "emit Bills of Credit"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "make anything but gold and silver coin a tender for debts",
+   "q": "make any Thing but gold and silver Coin a Tender in Payment of Debts"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "pass a bill of attainder",
+   "q": "pass any Bill of Attainder"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "pass an ex post facto law",
+   "q": "ex post facto Law"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "pass a law impairing the obligation of contracts",
+   "q": "Law impairing the Obligation of Contracts"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "grant a title of nobility",
+   "q": "grant any Title of Nobility"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "lay imposts or duties on imports or exports without Congress's consent",
+   "unless": [
+    "the Congress consents",
+    "absolutely necessary for executing its inspection laws"
+   ],
+   "q": "No State shall, without the Consent of the Congress, lay any Imposts or Duties on Imports or Exports, except what may be absolutely necessary for executing it's inspection Laws"
+  },
+  {
+   "k": "duty",
+   "who": "States",
+   "to": "United States",
+   "what": "give the net produce of such duties to the United States Treasury",
+   "q": "the net Produce of all Duties and Imposts, laid by any State on Imports or Exports, shall be for the Use of the Treasury of the United States"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "States",
+   "what": "revise and control all such State laws",
+   "q": "all such Laws shall be subject to the Revision and Controul of the Congress"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "lay a duty of tonnage without Congress's consent",
+   "unless": [
+    "Congress consents"
+   ],
+   "q": "No State shall, without the Consent of Congress, lay any Duty of Tonnage"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "keep troops or ships of war in time of peace without consent",
+   "unless": [
+    "Congress consents"
+   ],
+   "q": "keep Troops, or Ships of War in time of Peace"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "make an agreement or compact with another State or foreign power without consent",
+   "unless": [
+    "Congress consents"
+   ],
+   "q": "enter into any Agreement or Compact with another State, or with a foreign Power"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "engage in war without consent",
+   "unless": [
+    "Congress consents",
+    "the State is actually invaded",
+    "the danger is so imminent that it admits no delay"
+   ],
+   "q": "engage in War, unless actually invaded, or in such imminent Danger as will not admit of delay"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "contradiction",
+   "q": "No State shall enter into any Treaty, Alliance, or Confederation",
+   "other": {
+    "prov": "a1_s10",
+    "q": "enter into any Agreement or Compact with another State, or with a foreign Power"
+   },
+   "why": "The first paragraph bans every treaty, alliance or confederation. The third paragraph permits an agreement or compact with a foreign power if Congress consents. The text does not say how a treaty differs from an agreement."
+  }
+ ]
+}

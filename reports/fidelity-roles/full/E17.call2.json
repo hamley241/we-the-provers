@@ -1,0 +1,64 @@
+{
+  "code_computes": "It treats each position in `votes` as a person and its value as that person's electoral-vote total. `g1` returns the value at an index, returning 0 if the index is out of bounds. `g2` returns the greatest value, or 0 for an empty list. `g3` returns every in-bounds index whose value equals that greatest value. Writing `m = g2 votes`, `f` tests `n < 2 * m`, exactly the test that `m` is strictly more than half of `n`. If the test fails, it returns `.house`. If it succeeds and exactly one index has `m` votes, it returns `.elected i`; otherwise it returns `.houseTie`. Thus the code matches the role's electoral-count branching and additionally distinguishes the two reasons for sending the election to the House.",
+  "encodes": "The second paragraph's count-stage rule: determine the greatest electoral-vote total, test whether it is a majority of the appointed electors, elect the unique person having that total, send a majority tie to the House, and send a no-majority election to the House.",
+  "mismatches": [],
+  "reading_choices": [
+    {
+      "point": "Which electors are included in the denominator called the whole number of Electors appointed.",
+      "code_takes": "The supplied `n` is the complete denominator, without reducing it for absent, abstaining, or nonparticipating electors.",
+      "other_readings": [
+        "Count every validly appointed elector, including nonvoters.",
+        "Count only appointed electors who remain qualified or participate in the count."
+      ],
+      "court_controlled": false,
+      "note": "The code cannot verify how `n` was assembled, but the role's description of `n` as appointed Electors makes the first reading its intended interface."
+    },
+    {
+      "point": "What happens when nobody has a majority but fewer than five people appear on the vote list.",
+      "code_takes": "The no-majority condition is sufficient to return `.house`, regardless of the list's length.",
+      "other_readings": [
+        "The House chooses from everyone appearing on the list.",
+        "The command assumes at least five people and supplies no workable rule when there are fewer."
+      ],
+      "court_controlled": false,
+      "note": "The code does not identify the House's eligible pool, so `.house` records only the referral, not a resolution of how the undersized pool is handled."
+    }
+  ],
+  "domain_issues": [
+    {
+      "call": "f [] 5",
+      "code_result": "`g2 [] = 0`; therefore `2 * 0 = 0`, and `5 < 0` is false, so the result is `.house`.",
+      "why_impossible": "The input has an empty list of persons, which the stated domain excludes."
+    },
+    {
+      "call": "f [0] 0",
+      "code_result": "`g2 [0] = 0`; therefore `2 * 0 = 0`, and `0 < 0` is false, so the result is `.house`.",
+      "why_impossible": "The input has zero appointed electors, which the stated domain excludes."
+    },
+    {
+      "call": "f [11, 0] 10",
+      "code_result": "`g2 [11, 0] = 11`; `2 * 11 = 22`; `10 < 22` is true; `g3 [11, 0] = [0]`; therefore the result is `.elected 0`.",
+      "why_impossible": "One person cannot receive 11 electoral votes from only 10 electors when each elector can vote for that person at most once."
+    },
+    {
+      "call": "f [2, 2, 2] 2",
+      "code_result": "`g2 [2, 2, 2] = 2`; `2 * 2 = 4`; `2 < 4` is true; `g3 [2, 2, 2] = [0, 1, 2]`; therefore the result is `.houseTie`.",
+      "why_impossible": "The tallies contain six votes, but two electors casting two votes each can cast at most four votes in total."
+    }
+  ],
+  "unused_inputs": [],
+  "out_of_scope": [
+    "Whether electors meet in their respective States.",
+    "Whether voting is by ballot.",
+    "Whether each elector votes for two distinct people.",
+    "The inhabitancy of electors and candidates and the rule requiring at least one out-of-State choice.",
+    "Validation that the supplied tallies could arise from the appointed electors and valid ballots.",
+    "Candidate identities beyond their numerical list positions.",
+    "Selecting the five highest people when nobody has a majority.",
+    "Resolving ties at the fifth-place boundary.",
+    "The House's actual choice of President.",
+    "How the House ballot is counted, including its voting unit, quorum, threshold, and tie procedure.",
+    "The requirement that the House act immediately."
+  ],
+  "verdict": "faithful_with_choices"
+}

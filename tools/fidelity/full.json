@@ -1,0 +1,1376 @@
+{
+ "note": "Built by tools/fidelity/units.py from docs/model-readings.md.",
+ "units": [
+  {
+   "id": "E01",
+   "entry": "`twoThirds`",
+   "clauses": [
+    [
+     "a5",
+     "two thirds of both Houses"
+    ],
+    [
+     "a5",
+     "on the Application of the Legislatures of two thirds of the "
+    ],
+    [
+     "am12",
+     "a member or members from two-thirds of the states"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model.lean",
+     "def twoThirds"
+    ]
+   ],
+   "rename": {
+    "twoThirds": "f"
+   }
+  },
+  {
+   "id": "E02",
+   "entry": "`threeFourths`",
+   "clauses": [
+    [
+     "a5",
+     "three fourths of the several States"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model.lean",
+     "def threeFourths"
+    ]
+   ],
+   "rename": {
+    "threeFourths": "f"
+   }
+  },
+  {
+   "id": "E03",
+   "entry": "`majority`",
+   "clauses": [
+    [
+     "am12",
+     "a majority of the whole number of Electors appointed"
+    ],
+    [
+     "am12",
+     "a majority of all the states shall be necessary to a choice"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model.lean",
+     "def majority"
+    ]
+   ],
+   "rename": {
+    "majority": "f"
+   }
+  },
+  {
+   "id": "E04",
+   "entry": "`electors`",
+   "clauses": [
+    [
+     "am23",
+     "in no event more than the least populous State"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model.lean",
+     "def electors"
+    ]
+   ],
+   "rename": {
+    "electors": "f"
+   }
+  },
+  {
+   "id": "E05",
+   "entry": "`maxElections` and `tenure`",
+   "clauses": [
+    [
+     "am22",
+     "elected to the office of the President more than twice"
+    ],
+    [
+     "am22",
+     "for more than two years of a term to which some other person"
+    ],
+    [
+     "am22",
+     "more than once"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model.lean",
+     "def maxElections"
+    ],
+    [
+     "USC/Model.lean",
+     "def tenure"
+    ]
+   ],
+   "rename": {
+    "maxElections": "f1",
+    "tenure": "f2"
+   }
+  },
+  {
+   "id": "E06",
+   "entry": "`minAge`",
+   "clauses": [
+    [
+     "a1_s2",
+     "attained to the Age of twenty five Years"
+    ],
+    [
+     "a1_s3",
+     "attained to the Age of thirty Years"
+    ],
+    [
+     "a2_s1",
+     "attained to the Age of thirty five Years"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model.lean",
+     "inductive Office"
+    ],
+    [
+     "USC/Model.lean",
+     "def minAge"
+    ]
+   ],
+   "rename": {
+    "minAge": "f"
+   }
+  },
+  {
+   "id": "E08",
+   "entry": "`Offices` and `presidentLeaves`",
+   "clauses": [
+    [
+     "am25",
+     "In case of the removal of the President from office or of hi"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Succession.lean",
+     "structure Offices"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def presidentLeaves"
+    ]
+   ],
+   "rename": {
+    "presidentLeaves": "f"
+   }
+  },
+  {
+   "id": "E09",
+   "entry": "`confirmed`",
+   "clauses": [
+    [
+     "am25",
+     "the President shall nominate a Vice President who shall take"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Succession.lean",
+     "def confirmed"
+    ]
+   ],
+   "rename": {
+    "confirmed": "f"
+   }
+  },
+  {
+   "id": "E10",
+   "entry": "`fillVacancy`",
+   "clauses": [
+    [
+     "am25",
+     "the President shall nominate a Vice President who shall take"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Succession.lean",
+     "structure Offices"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def confirmed"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def fillVacancy"
+    ]
+   ],
+   "rename": {
+    "fillVacancy": "f",
+    "confirmed": "g1"
+   }
+  },
+  {
+   "id": "E11",
+   "entry": "`Phase`, `Event`, `step` and `acting`: the four-day allocation of the powers",
+   "clauses": [
+    [
+     "am25",
+     "his written declaration that he is unable to discharge the p"
+    ],
+    [
+     "am25",
+     "the Vice President shall immediately assume the powers and d"
+    ],
+    [
+     "am25",
+     "he shall resume the powers and duties of his office unless t"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Succession.lean",
+     "inductive Phase"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "inductive Event"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def afterVote"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def fourDaysTick"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def congressTick"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def step"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def acting"
+    ]
+   ],
+   "rename": {
+    "step": "f1",
+    "acting": "f2",
+    "afterVote": "g1",
+    "fourDaysTick": "g2",
+    "congressTick": "g3"
+   }
+  },
+  {
+   "id": "E12",
+   "entry": "`fourDaysTick`: the count of the four days",
+   "clauses": [
+    [
+     "am25",
+     "he shall resume the powers and duties of his office unless t"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Succession.lean",
+     "inductive Phase"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def fourDaysTick"
+    ]
+   ],
+   "rename": {
+    "fourDaysTick": "f"
+   }
+  },
+  {
+   "id": "E13",
+   "entry": "`congressTick`: the twenty-one days",
+   "clauses": [
+    [
+     "am25",
+     "within twenty-one days after receipt of the latter written d"
+    ],
+    [
+     "am25",
+     "Thereupon Congress shall decide the issue, assembling within"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Succession.lean",
+     "inductive Phase"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def congressTick"
+    ]
+   ],
+   "rename": {
+    "congressTick": "f"
+   }
+  },
+  {
+   "id": "E14",
+   "entry": "`afterVote`: the vote denominators",
+   "clauses": [
+    [
+     "am25",
+     "determines by two-thirds vote of both Houses that the Presid"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Succession.lean",
+     "inductive Phase"
+    ],
+    [
+     "USC/Model/Succession.lean",
+     "def afterVote"
+    ]
+   ],
+   "rename": {
+    "afterVote": "f"
+   }
+  },
+  {
+   "id": "E16",
+   "entry": "`count12`",
+   "clauses": [
+    [
+     "am12",
+     "The person having the greatest Number of votes for President"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Elections.lean",
+     "def nth"
+    ],
+    [
+     "USC/Model/Elections.lean",
+     "def majorities"
+    ],
+    [
+     "USC/Model/Elections.lean",
+     "inductive Outcome"
+    ],
+    [
+     "USC/Model/Elections.lean",
+     "def count12"
+    ]
+   ],
+   "rename": {
+    "count12": "f",
+    "nth": "g1",
+    "majorities": "g2"
+   }
+  },
+  {
+   "id": "E17",
+   "entry": "`countOld`",
+   "clauses": [
+    [
+     "a2_s1",
+     "vote by Ballot for two Persons"
+    ],
+    [
+     "a2_s1",
+     "if there be more than one who have such Majority, and have a"
+    ],
+    [
+     "a2_s1",
+     "if no Person have a Majority, then from the five highest on "
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Elections.lean",
+     "def nth"
+    ],
+    [
+     "USC/Model/Elections.lean",
+     "def top"
+    ],
+    [
+     "USC/Model/Elections.lean",
+     "def leaders"
+    ],
+    [
+     "USC/Model/Elections.lean",
+     "inductive Outcome"
+    ],
+    [
+     "USC/Model/Elections.lean",
+     "def countOld"
+    ]
+   ],
+   "rename": {
+    "countOld": "f",
+    "nth": "g1",
+    "top": "g2",
+    "leaders": "g3"
+   }
+  },
+  {
+   "id": "E18",
+   "entry": "`houseList`: the tie at the third place",
+   "clauses": [
+    [
+     "am12",
+     "from the persons having the highest numbers not exceeding th"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Elections.lean",
+     "def nth"
+    ],
+    [
+     "USC/Model/Elections.lean",
+     "def above"
+    ],
+    [
+     "USC/Model/Elections.lean",
+     "def houseList"
+    ]
+   ],
+   "rename": {
+    "houseList": "f",
+    "nth": "g1",
+    "above": "g2"
+   }
+  },
+  {
+   "id": "E19",
+   "entry": "`houseChooses`",
+   "clauses": [
+    [
+     "am12",
+     "the votes shall be taken by states, the representation from "
+    ],
+    [
+     "am12",
+     "a quorum for this purpose shall consist of a member or membe"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Elections.lean",
+     "def houseChooses"
+    ]
+   ],
+   "rename": {
+    "houseChooses": "f"
+   }
+  },
+  {
+   "id": "E20",
+   "entry": "`AtNoon` and `atNoon`",
+   "clauses": [
+    [
+     "am20",
+     "If a President shall not have been chosen before the time fi"
+    ],
+    [
+     "am20",
+     "the Congress may by law provide for the case wherein neither"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Elections.lean",
+     "inductive AtNoon"
+    ],
+    [
+     "USC/Model/Elections.lean",
+     "def atNoon"
+    ]
+   ],
+   "rename": {
+    "atNoon": "f"
+   }
+  },
+  {
+   "id": "E21",
+   "entry": "`senateChooses`",
+   "clauses": [
+    [
+     "am12",
+     "from the two highest numbers on the list, the Senate shall c"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Elections.lean",
+     "def senateChooses"
+    ]
+   ],
+   "rename": {
+    "senateChooses": "f"
+   }
+  },
+  {
+   "id": "E23",
+   "entry": "`Lawful` and `Reach`: what the abstract relation supports about Article V",
+   "clauses": [
+    [
+     "a5",
+     "shall be valid to all Intents and Purposes, as Part of this "
+    ],
+    [
+     "a5",
+     "Provided that no Amendment which may be made prior to the Ye"
+    ],
+    [
+     "a5",
+     "and that no State, without its Consent, shall be deprived of"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Entrenchment.lean",
+     "abbrev Constitution"
+    ],
+    [
+     "USC/Model/Entrenchment.lean",
+     "abbrev Doctrine"
+    ],
+    [
+     "USC/Model/Entrenchment.lean",
+     "def Lawful"
+    ],
+    [
+     "USC/Model/Entrenchment.lean",
+     "inductive Reach"
+    ]
+   ],
+   "rename": {
+    "Lawful": "f",
+    "Constitution": "g1",
+    "Doctrine": "g2"
+   }
+  },
+  {
+   "id": "E24",
+   "entry": "`Feature`",
+   "clauses": [
+    [
+     "a5",
+     "Provided that no Amendment which may be made prior to the Ye"
+    ],
+    [
+     "a5",
+     "and that no State, without its Consent, shall be deprived of"
+    ],
+    [
+     "a1_s9",
+     "The Migration or Importation of such Persons as any of the S"
+    ],
+    [
+     "a1_s9",
+     "No Capitation, or other direct, Tax shall be laid, unless in"
+    ],
+    [
+     "a1_s3",
+     "The Senate of the United States shall be composed of two Sen"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Entrenchment.lean",
+     "inductive Feature"
+    ]
+   ],
+   "rename": {}
+  },
+  {
+   "id": "E25",
+   "entry": "`words1788`, `words1808`, `implied`, `nothing`: the doctrines",
+   "clauses": [
+    [
+     "a5",
+     "Provided that no Amendment which may be made prior to the Ye"
+    ],
+    [
+     "a5",
+     "and that no State, without its Consent, shall be deprived of"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Entrenchment.lean",
+     "abbrev Doctrine"
+    ],
+    [
+     "USC/Model/Entrenchment.lean",
+     "inductive Feature"
+    ],
+    [
+     "USC/Model/Entrenchment.lean",
+     "def words1788"
+    ],
+    [
+     "USC/Model/Entrenchment.lean",
+     "def words1808"
+    ],
+    [
+     "USC/Model/Entrenchment.lean",
+     "def implied"
+    ],
+    [
+     "USC/Model/Entrenchment.lean",
+     "def nothing"
+    ]
+   ],
+   "rename": {
+    "words1788": "f1",
+    "words1808": "f2",
+    "implied": "f3",
+    "nothing": "f4",
+    "Doctrine": "g1"
+   }
+  },
+  {
+   "id": "E26",
+   "entry": "`withConsent`",
+   "clauses": [
+    [
+     "a5",
+     "and that no State, without its Consent, shall be deprived of"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Entrenchment.lean",
+     "abbrev Doctrine"
+    ],
+    [
+     "USC/Model/Entrenchment.lean",
+     "inductive Feature"
+    ],
+    [
+     "USC/Model/Entrenchment.lean",
+     "def withConsent"
+    ]
+   ],
+   "rename": {
+    "withConsent": "f",
+    "Doctrine": "g1"
+   }
+  },
+  {
+   "id": "E28",
+   "entry": "`Allowed`: the national reading of the ceiling",
+   "clauses": [
+    [
+     "a1_s2",
+     "The Number of Representatives shall not exceed one for every"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Apportionment.lean",
+     "def Allowed"
+    ]
+   ],
+   "rename": {
+    "Allowed": "f"
+   }
+  },
+  {
+   "id": "E29",
+   "entry": "`StateAllowed`: the per-State reading of the ceiling",
+   "clauses": [
+    [
+     "a1_s2",
+     "The Number of Representatives shall not exceed one for every"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Apportionment.lean",
+     "def StateAllowed"
+    ]
+   ],
+   "rename": {
+    "StateAllowed": "f"
+   }
+  },
+  {
+   "id": "E30",
+   "entry": "`firstNumbers`",
+   "clauses": [
+    [
+     "a1_s2",
+     "the State of New Hampshire shall be entitled to chuse three,"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Apportionment.lean",
+     "def firstNumbers"
+    ]
+   ],
+   "rename": {
+    "firstNumbers": "f"
+   }
+  },
+  {
+   "id": "E32",
+   "entry": "`before1808`",
+   "clauses": [
+    [
+     "a1_s9",
+     "The Migration or Importation of such Persons as any of the S"
+    ],
+    [
+     "a5",
+     "Provided that no Amendment which may be made prior to the Ye"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Sunsets.lean",
+     "def before1808"
+    ]
+   ],
+   "rename": {
+    "before1808": "f"
+   }
+  },
+  {
+   "id": "E34",
+   "entry": "`octoberAfter`",
+   "clauses": [
+    [
+     "am20",
+     "Sections 1 and 2 shall take effect on the 15th day of Octobe"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Sunsets.lean",
+     "def octoberAfter"
+    ]
+   ],
+   "rename": {
+    "octoberAfter": "f"
+   }
+  },
+  {
+   "id": "E35",
+   "entry": "`Tenure` and `holds`",
+   "clauses": [
+    [
+     "am22",
+     "But this Article shall not apply to any person holding the o"
+    ],
+    [
+     "am22",
+     "during the term within which this Article becomes operative "
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Sunsets.lean",
+     "structure Tenure"
+    ],
+    [
+     "USC/Model/Sunsets.lean",
+     "def holds"
+    ]
+   ],
+   "rename": {
+    "holds": "f"
+   }
+  },
+  {
+   "id": "E36",
+   "entry": "`exempt` and `remainderApplies`",
+   "clauses": [
+    [
+     "am22",
+     "But this Article shall not apply to any person holding the o"
+    ],
+    [
+     "am22",
+     "during the term within which this Article becomes operative "
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Sunsets.lean",
+     "structure Tenure"
+    ],
+    [
+     "USC/Model/Sunsets.lean",
+     "def holds"
+    ],
+    [
+     "USC/Model/Sunsets.lean",
+     "def proposed22"
+    ],
+    [
+     "USC/Model/Sunsets.lean",
+     "def operative22"
+    ],
+    [
+     "USC/Model/Sunsets.lean",
+     "def exempt"
+    ],
+    [
+     "USC/Model/Sunsets.lean",
+     "def remainderApplies"
+    ]
+   ],
+   "rename": {
+    "exempt": "f1",
+    "remainderApplies": "f2",
+    "holds": "g1",
+    "proposed22": "g2",
+    "operative22": "g3"
+   }
+  },
+  {
+   "id": "E40",
+   "entry": "`revenueOriginOK`",
+   "clauses": [
+    [
+     "a1_s7",
+     "All Bills for raising Revenue shall originate in the House o"
+    ],
+    [
+     "a1_s7",
+     "the Senate may propose or concur with Amendments as on other"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Presentment.lean",
+     "inductive Chamber"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def revenueOriginOK"
+    ]
+   ],
+   "rename": {
+    "revenueOriginOK": "f"
+   }
+  },
+  {
+   "id": "E41",
+   "entry": "`billRequiresPresentment`",
+   "clauses": [
+    [
+     "a1_s7",
+     "Every Bill which shall have passed the House of Representati"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Presentment.lean",
+     "def billRequiresPresentment"
+    ]
+   ],
+   "rename": {
+    "billRequiresPresentment": "f"
+   }
+  },
+  {
+   "id": "E42",
+   "entry": "`otherMeasureRequiresPresentment`",
+   "clauses": [
+    [
+     "a1_s7",
+     "Every Order, Resolution, or Vote to which the Concurrence of"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Presentment.lean",
+     "inductive OtherMeasureKind"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def otherMeasureRequiresPresentment"
+    ]
+   ],
+   "rename": {
+    "otherMeasureRequiresPresentment": "f"
+   }
+  },
+  {
+   "id": "E43",
+   "entry": "`ChamberVote`, `validTally` and `passesTwoThirds`",
+   "clauses": [
+    [
+     "a1_s7",
+     "If after such Reconsideration two thirds of that House shall"
+    ],
+    [
+     "a1_s7",
+     "if approved by two thirds of that House, it shall become a L"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Presentment.lean",
+     "inductive Chamber"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "structure ChamberVote"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def validTally"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def passesTwoThirds"
+    ]
+   ],
+   "rename": {
+    "validTally": "f1",
+    "passesTwoThirds": "f2"
+   }
+  },
+  {
+   "id": "E44",
+   "entry": "`overrideApproved` and `overrideProcedureComplies`",
+   "clauses": [
+    [
+     "a1_s7",
+     "If after such Reconsideration two thirds of that House shall"
+    ],
+    [
+     "a1_s7",
+     "if approved by two thirds of that House, it shall become a L"
+    ],
+    [
+     "a1_s7",
+     "the Votes of both Houses shall be determined by yeas and Nay"
+    ],
+    [
+     "a1_s7",
+     "the Names of the Persons voting for and against the Bill sha"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Presentment.lean",
+     "inductive Chamber"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "structure ChamberVote"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "structure OverrideAttempt"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def Chamber.other"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def validTally"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def passesTwoThirds"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def overrideApproved"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def overrideProcedureComplies"
+    ]
+   ],
+   "rename": {
+    "overrideApproved": "f1",
+    "overrideProcedureComplies": "f2",
+    "other": "g1",
+    "validTally": "g2",
+    "passesTwoThirds": "g3"
+   }
+  },
+  {
+   "id": "E45",
+   "entry": "`countedDaysAfter`",
+   "clauses": [
+    [
+     "a1_s7",
+     "If any Bill shall not be returned by the President within te"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Presentment.lean",
+     "inductive Weekday"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def Weekday.next"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def countedDaysAfter"
+    ]
+   ],
+   "rename": {
+    "countedDaysAfter": "f",
+    "next": "g1"
+   }
+  },
+  {
+   "id": "E46",
+   "entry": "`tenDayDeadline`",
+   "clauses": [
+    [
+     "a1_s7",
+     "If any Bill shall not be returned by the President within te"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Presentment.lean",
+     "inductive Weekday"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def tenDayDeadline"
+    ]
+   ],
+   "rename": {
+    "tenDayDeadline": "f"
+   }
+  },
+  {
+   "id": "E47",
+   "entry": "`signaturePath` and `timelyReturn`: late action",
+   "clauses": [
+    [
+     "a1_s7",
+     "If he approve he shall sign it"
+    ],
+    [
+     "a1_s7",
+     "if not he shall return it, with his Objections to that House"
+    ],
+    [
+     "a1_s7",
+     "If any Bill shall not be returned by the President within te"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Presentment.lean",
+     "inductive Weekday"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "inductive PresidentialAction"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def tenDayDeadline"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def signaturePath"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def timelyReturn"
+    ]
+   ],
+   "rename": {
+    "signaturePath": "f1",
+    "timelyReturn": "f2",
+    "tenDayDeadline": "g1"
+   }
+  },
+  {
+   "id": "E48",
+   "entry": "`overridePath`, `lapsePath`, `outcomeOfPresentedBill` and `becomesLaw`",
+   "clauses": [
+    [
+     "a1_s7",
+     "If any Bill shall not be returned by the President within te"
+    ],
+    [
+     "a1_s7",
+     "unless the Congress by their Adjournment prevent its Return,"
+    ],
+    [
+     "a1_s7",
+     "If after such Reconsideration two thirds of that House shall"
+    ],
+    [
+     "a1_s7",
+     "if approved by two thirds of that House, it shall become a L"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Presentment.lean",
+     "inductive Chamber"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "inductive Weekday"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "structure ChamberVote"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "structure OverrideAttempt"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "inductive PresidentialAction"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "inductive BillOutcome"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def Chamber.other"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def validTally"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def passesTwoThirds"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def overrideApproved"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def tenDayDeadline"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def signaturePath"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def timelyReturn"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def overridePath"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def lapsePath"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def outcomeOfPresentedBill"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def becomesLaw"
+    ]
+   ],
+   "rename": {
+    "overridePath": "f1",
+    "lapsePath": "f2",
+    "outcomeOfPresentedBill": "f3",
+    "becomesLaw": "f4",
+    "other": "g1",
+    "validTally": "g2",
+    "passesTwoThirds": "g3",
+    "overrideApproved": "g4",
+    "tenDayDeadline": "g5",
+    "signaturePath": "g6",
+    "timelyReturn": "g7"
+   }
+  },
+  {
+   "id": "E49",
+   "entry": "`otherMeasureClearsArticleI7`",
+   "clauses": [
+    [
+     "a1_s7",
+     "Every Order, Resolution, or Vote to which the Concurrence of"
+    ],
+    [
+     "a1_s7",
+     "before the Same shall take Effect, shall be approved by him"
+    ],
+    [
+     "a1_s7",
+     "being disapproved by him, shall be repassed by two thirds of"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Presentment.lean",
+     "inductive Chamber"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "structure ChamberVote"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "structure OverrideAttempt"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "inductive OtherMeasureKind"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def Chamber.other"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def otherMeasureRequiresPresentment"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def validTally"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def passesTwoThirds"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def overrideApproved"
+    ],
+    [
+     "USC/Model/Presentment.lean",
+     "def otherMeasureClearsArticleI7"
+    ]
+   ],
+   "rename": {
+    "otherMeasureClearsArticleI7": "f",
+    "other": "g1",
+    "otherMeasureRequiresPresentment": "g2",
+    "validTally": "g3",
+    "passesTwoThirds": "g4",
+    "overrideApproved": "g5"
+   }
+  },
+  {
+   "id": "E51",
+   "entry": "`electionIntervenes`",
+   "clauses": [
+    [
+     "am27",
+     "No law, varying the compensation for the services of the Sen"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Compensation.lean",
+     "def electionIntervenes"
+    ]
+   ],
+   "rename": {
+    "electionIntervenes": "f"
+   }
+  },
+  {
+   "id": "E52",
+   "entry": "`hasInterveningElection`",
+   "clauses": [
+    [
+     "am27",
+     "No law, varying the compensation for the services of the Sen"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Compensation.lean",
+     "def electionIntervenes"
+    ],
+    [
+     "USC/Model/Compensation.lean",
+     "def hasInterveningElection"
+    ]
+   ],
+   "rename": {
+    "hasInterveningElection": "f",
+    "electionIntervenes": "g1"
+   }
+  },
+  {
+   "id": "E53",
+   "entry": "`clearsTwentySeventh`",
+   "clauses": [
+    [
+     "am27",
+     "No law, varying the compensation for the services of the Sen"
+    ],
+    [
+     "a1_s6",
+     "The Senators and Representatives shall receive a Compensatio"
+    ]
+   ],
+   "lean": [
+    [
+     "USC/Model/Compensation.lean",
+     "def electionIntervenes"
+    ],
+    [
+     "USC/Model/Compensation.lean",
+     "def hasInterveningElection"
+    ],
+    [
+     "USC/Model/Compensation.lean",
+     "def clearsTwentySeventh"
+    ]
+   ],
+   "rename": {
+    "clearsTwentySeventh": "f",
+    "electionIntervenes": "g1",
+    "hasInterveningElection": "g2"
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "entry": "`sevenYearsAfter` and `inTime`: the `yyyymmdd` arithmetic",
+   "why": "no cite in the Words line"
+  },
+  {
+   "entry": "`lit` and `Article.follows`",
+   "why": "no cite in the Words line"
+  }
+ ]
+}

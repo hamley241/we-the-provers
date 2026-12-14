@@ -1,0 +1,299 @@
+{
+ "note": "The deviation register: each disclosed reading choice in which the model does not follow the plain words, with the clause, the Lean definitions, the two readings and the reason. Checked by tools/fidelity_check.py: each definition and citation exists, each doc_anchor is in the doc comments of the file, each 'narrower than the words' comment has an entry, and `theorems` (written by the tool) lists the theorems that use a definition of the entry.",
+ "deviations": [
+  {
+   "id": "DEV-01",
+   "prov": "am22",
+   "cites": [
+    "terms_two_years"
+   ],
+   "lean": {
+    "file": "USC/Model.lean",
+    "defs": [
+     "maxElections"
+    ]
+   },
+   "doc_anchor": "calendar days are not in the model",
+   "text_reading": "\"more than two years of a term\" is measured in calendar time, so a leap day can change whether exactly two years were served.",
+   "our_reading": "Time is in one unit, `year`, and each year has the same length; exactly two years still gives two elections.",
+   "reason": "The model compares durations, not dates; calendar time is not in the model.",
+   "theorems": [
+    "Model.ten_years_possible",
+    "Model.tenure_le_ten_years",
+    "TenYears.acting_counts",
+    "TenYears.johnson_and_ford",
+    "TenYears.one_day_more_costs_four_years",
+    "TenYears.ten_years_is_the_most",
+    "TenYears.two_years_exactly"
+   ],
+   "courts": []
+  },
+  {
+   "id": "DEV-02",
+   "prov": "am22",
+   "cites": [
+    "terms_twice",
+    "terms_two_years"
+   ],
+   "lean": {
+    "file": "USC/Model.lean",
+    "defs": [
+     "tenure"
+    ]
+   },
+   "doc_anchor": "The model counts only this path",
+   "text_reading": "The amendment limits elections; it gives no number of years of service, and it counts elections that already happened.",
+   "our_reading": "`tenure` counts one path only: the time served in another person's term, then each election gives a full term of exactly 4 years.",
+   "reason": "`tenure` is a bound for the theorem `tenure_le_ten_years`, not a rule of eligibility.",
+   "theorems": [
+    "Model.ten_years_possible",
+    "Model.tenure_le_ten_years",
+    "TenYears.one_day_more_costs_four_years",
+    "TenYears.ten_years_is_the_most"
+   ],
+   "courts": []
+  },
+  {
+   "id": "DEV-03",
+   "prov": "am25",
+   "cites": [
+    "s4_four_days"
+   ],
+   "lean": {
+    "file": "USC/Model/Succession.lean",
+    "defs": [
+     "acting",
+     "fourDaysTick"
+    ]
+   },
+   "doc_anchor": "For `fourDays` this is the reading that the header names",
+   "text_reading": "\"he shall resume ... unless\": the President resumes at once, and loses the powers again only if the answer comes within four days.",
+   "our_reading": "The Vice President stays Acting President during the four days.",
+   "reason": "The header of Succession.lean attributes this reading to the committee reports of 1965 (not confirmed: no source recorded).",
+   "theorems": [
+    "Succession.can_repeat",
+    "Succession.can_repeat_without_limit",
+    "Succession.contests_return_to_normal",
+    "Succession.four_days_no_answer",
+    "Succession.longest_without_a_vote",
+    "Succession.longest_without_a_vote_bound",
+    "Succession.longest_without_a_vote_general",
+    "Succession.president_can_ask_again",
+    "Succession.run_append",
+    "Succession.run_clock_bounds",
+    "Succession.run_days_congress",
+    "Succession.run_days_fourDays",
+    "Succession.run_days_normal",
+    "Succession.run_keeps_clock",
+    "Succession.section_3_ends_at_once",
+    "Succession.section_4_does_not_end_at_once",
+    "Succession.step_keeps_clock",
+    "Succession.twenty_one_days_no_decision",
+    "Succession.with_two_thirds_vice_president_continues",
+    "Succession.without_two_thirds_president_resumes"
+   ],
+   "courts": []
+  },
+  {
+   "id": "DEV-04",
+   "prov": "am25",
+   "cites": [
+    "s4_four_days",
+    "s4_twenty_one_days"
+   ],
+   "lean": {
+    "file": "USC/Model/Succession.lean",
+    "defs": [
+     "fourDaysTick",
+     "congressTick"
+    ]
+   },
+   "doc_anchor": "Thus the day of the declaration is not counted",
+   "text_reading": "Four days (twenty-one days) may be counted from the moment of the declaration, or with the day of the declaration as the first day.",
+   "our_reading": "The day of the declaration is not counted; an answer (a vote) is in time until the end of the fourth (twenty-first) day after it.",
+   "reason": "Whole days, as in the ten-day rule of Article I, Section 7; the other counts end the time earlier by less than one day or by one day.",
+   "theorems": [
+    "Succession.can_repeat",
+    "Succession.can_repeat_without_limit",
+    "Succession.contests_return_to_normal",
+    "Succession.four_days_no_answer",
+    "Succession.longest_without_a_vote",
+    "Succession.longest_without_a_vote_bound",
+    "Succession.longest_without_a_vote_general",
+    "Succession.president_can_ask_again",
+    "Succession.run_append",
+    "Succession.run_clock_bounds",
+    "Succession.run_days_congress",
+    "Succession.run_days_fourDays",
+    "Succession.run_days_normal",
+    "Succession.run_keeps_clock",
+    "Succession.section_3_ends_at_once",
+    "Succession.section_4_does_not_end_at_once",
+    "Succession.step_keeps_clock",
+    "Succession.twenty_one_days_no_decision",
+    "Succession.with_two_thirds_vice_president_continues",
+    "Succession.without_two_thirds_president_resumes"
+   ],
+   "courts": []
+  },
+  {
+   "id": "DEV-05",
+   "prov": "a1_s2",
+   "cites": [
+    "ceiling_and_floor"
+   ],
+   "lean": {
+    "file": "USC/Model/Apportionment.lean",
+    "defs": [
+     "Allowed"
+    ]
+   },
+   "doc_anchor": "here the floor does not win over the ceiling",
+   "text_reading": "\"but each State shall have at Least one\": the floor is an exception to the ceiling, so a State always has one Representative.",
+   "our_reading": "`Allowed` tests the nation as a whole, and the floor does not win over the ceiling. The other reading is `StateAllowed`. The case ThirtyThousand states its sizes under the national reading; `per_state_at_most` proves that its largest size (11,036) is also an upper bound under the per-State reading, when each State has 30,000 persons or more.",
+   "reason": "Both readings are in the model; `Allowed` is the national reading that the case ThirtyThousand uses. The other reading has support: United States Department of Commerce v. Montana, 503 U.S. 442 (1992), quotes Washington's veto of 1792, which applied the limit to the numbers of each State (`StateAllowed`).",
+   "theorems": [
+    "Apportionment.bounds",
+    "Apportionment.every_size_between",
+    "Apportionment.first_ceiling",
+    "Apportionment.growth_keeps_it",
+    "Apportionment.possible_iff",
+    "ThirtyThousand.first_house_needed",
+    "ThirtyThousand.sizes",
+    "ThirtyThousand.what_the_words_allow"
+   ],
+   "courts": [
+    "C27"
+   ]
+  },
+  {
+   "id": "DEV-06",
+   "prov": "am22",
+   "cites": [
+    "remainder_of_term"
+   ],
+   "lean": {
+    "file": "USC/Model/Sunsets.lean",
+    "defs": [
+     "remainderApplies"
+    ]
+   },
+   "doc_anchor": "This is narrower than the words",
+   "text_reading": "The remainder clause covers any person who holds or acts in the office at any time in the term within which the article became operative.",
+   "our_reading": "`remainderApplies` needs the exempt person and the one day 27 February 1951.",
+   "reason": "The model is for the one person (Truman); for him the two readings agree.",
+   "theorems": [
+    "Sunsets.remainder_needs_both_dates",
+    "Sunsets.truman_exempt"
+   ],
+   "courts": []
+  },
+  {
+   "id": "DEV-07",
+   "prov": "am22",
+   "cites": [
+    "exemption",
+    "remainder_of_term"
+   ],
+   "lean": {
+    "file": "USC/Model/Sunsets.lean",
+    "defs": [
+     "holds"
+    ]
+   },
+   "doc_anchor": "the first day counts and the day of `finish` does not",
+   "text_reading": "A person who leaves office during a day held the office on that day.",
+   "our_reading": "Whole days: the first day counts and the day of `finish` does not; on a day on which the office passes at noon, the day goes to the new person only.",
+   "reason": "One holder for each day.",
+   "theorems": [
+    "Sunsets.exempt_of_holds_both",
+    "Sunsets.exempt_unique",
+    "Sunsets.remainder_needs_both_dates",
+    "Sunsets.truman_exempt"
+   ],
+   "courts": []
+  },
+  {
+   "id": "DEV-08",
+   "prov": "a1_s7",
+   "cites": [
+    "first_override",
+    "override_roll_call",
+    "override_names"
+   ],
+   "lean": {
+    "file": "USC/Model/Presentment.lean",
+    "defs": [
+     "overrideApproved",
+     "overrideProcedureComplies",
+     "overridePath"
+    ]
+   },
+   "doc_anchor": "are procedure, not conditions of law",
+   "text_reading": "The yeas and nays, the names in the Journal, and the sending with the objections are commands; the words do not say whether a defect defeats the override.",
+   "our_reading": "The records are procedure, not conditions of law: `overrideApproved`, not `overrideProcedureComplies`, decides the override.",
+   "reason": "The enrolled act is the usual ground: Field v. Clark, 143 U.S. 649 (1892), holds an enrolled act signed by the presiding officers and the President conclusive of passage. That case expressly left open the omission of a journal entry that the Constitution requires, so no case decides this point.",
+   "theorems": [
+    "Presentment.law_iff_three_paths",
+    "Presentment.override_approved_iff",
+    "Presentment.repassage_needs_disapproval"
+   ],
+   "courts": [
+    "C18"
+   ]
+  },
+  {
+   "id": "DEV-09",
+   "prov": "a1_s7",
+   "cites": [
+    "ten_days"
+   ],
+   "lean": {
+    "file": "USC/Model/Presentment.lean",
+    "defs": [
+     "PresidentialAction",
+     "lapsePath",
+     "outcomeOfPresentedBill"
+    ]
+   },
+   "doc_anchor": "`noAction` is the end of the ten days",
+   "text_reading": "Before the ten days end, a bill with no action is pending: it is not yet a law by lapse.",
+   "our_reading": "The outcome is the final one: `noAction` means that the President neither signed nor returned the bill within the ten days. The model has no pending outcome.",
+   "reason": "The model gives the outcome of a presentment, not the state on a given day. Disclosed on 2026-12-13 after the blind pass (E48).",
+   "theorems": [
+    "Presentment.law_iff_three_paths"
+   ],
+   "courts": []
+  },
+  {
+   "id": "DEV-10",
+   "prov": "am27",
+   "cites": [
+    "compensation_election_bar"
+   ],
+   "lean": {
+    "file": "USC/Model/Compensation.lean",
+    "defs": [
+     "electionIntervenes",
+     "hasInterveningElection",
+     "clearsTwentySeventh"
+    ]
+   },
+   "doc_anchor": "the enactment endpoint is excluded and the effect endpoint is included",
+   "text_reading": "\"until an election ... shall have intervened\": the election comes after the enactment and before the effect, also within one day.",
+   "our_reading": "Checkpoints record order only: an election at the enactment checkpoint does not count, and an election at the effect checkpoint counts.",
+   "reason": "The model has no time of day; it decides the same-day cases in this way.",
+   "theorems": [
+    "Compensation.election_at_effect_time_counts",
+    "Compensation.election_before_or_at_law_does_not_count",
+    "Compensation.later_effect_preserves",
+    "Compensation.no_immediate_effect",
+    "Compensation.nonvarying_clause_no_bar",
+    "Compensation.not_must_wait_beyond_election",
+    "Compensation.one_election_clears_all_earlier_laws",
+    "Compensation.varying_law_clears_iff"
+   ],
+   "courts": []
+  }
+ ]
+}

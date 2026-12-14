@@ -1,0 +1,46 @@
+{
+ "prov": "am1",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Congress",
+   "what": "make a law respecting an establishment of religion",
+   "q": "Congress shall make no law respecting an establishment of religion"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "to": "Persons",
+   "what": "make a law prohibiting the free exercise of religion",
+   "q": "or prohibiting the free exercise thereof"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "to": "Persons",
+   "what": "make a law abridging the freedom of speech",
+   "q": "or abridging the freedom of speech"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "to": "Persons",
+   "what": "make a law abridging the freedom of the press",
+   "q": "or of the press"
+  },
+  {
+   "k": "right",
+   "who": "The People",
+   "what": "assemble peaceably",
+   "q": "or the right of the people peaceably to assemble"
+  },
+  {
+   "k": "right",
+   "who": "The People",
+   "to": "United States",
+   "what": "petition the government for a redress of grievances",
+   "q": "and to petition the Government for a redress of grievances"
+  }
+ ],
+ "doubts": []
+}

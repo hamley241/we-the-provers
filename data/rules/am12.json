@@ -1,0 +1,240 @@
+{
+ "prov": "am12",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Electors",
+   "what": "meet in their respective states",
+   "q": "The Electors shall meet in their respective states"
+  },
+  {
+   "k": "duty",
+   "who": "Electors",
+   "what": "vote by ballot for President and Vice-President",
+   "q": "vote by ballot for President and Vice-President"
+  },
+  {
+   "k": "limit",
+   "who": "Electors",
+   "what": "vote for at least one person who is not from their own state",
+   "num": [
+    1,
+    "person at least"
+   ],
+   "q": "one of whom, at least, shall not be an inhabitant of the same state with themselves"
+  },
+  {
+   "k": "procedure",
+   "who": "Electors",
+   "what": "name in their ballots the person voted for as President",
+   "q": "they shall name in their ballots the person voted for as President"
+  },
+  {
+   "k": "procedure",
+   "who": "Electors",
+   "what": "name in distinct ballots the person voted for as Vice-President",
+   "q": "in distinct ballots the person voted for as Vice-President"
+  },
+  {
+   "k": "duty",
+   "who": "Electors",
+   "what": "make distinct lists of all persons voted for in each office",
+   "q": "they shall make distinct lists of all persons voted for as President, and of all persons voted for as Vice-President"
+  },
+  {
+   "k": "duty",
+   "who": "Electors",
+   "what": "record on the lists the number of votes for each person",
+   "q": "and of the number of votes for each"
+  },
+  {
+   "k": "duty",
+   "who": "Electors",
+   "what": "sign and certify the lists",
+   "q": "which lists they shall sign and certify"
+  },
+  {
+   "k": "duty",
+   "who": "Electors",
+   "to": "President of the Senate",
+   "what": "transmit the lists sealed to the seat of government",
+   "q": "transmit sealed to the seat of the government of the United States, directed to the President of the Senate"
+  },
+  {
+   "k": "duty",
+   "who": "President of the Senate",
+   "to": "Congress",
+   "what": "open all the certificates in the presence of the Senate and House",
+   "q": "The President of the Senate shall, in the presence of the Senate and House of Representatives, open all the certificates"
+  },
+  {
+   "k": "procedure",
+   "who": "Congress",
+   "what": "count the votes after the certificates are opened",
+   "q": "the votes shall then be counted"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "the person with the greatest number of votes for President is President",
+   "q": "The person having the greatest Number of votes for President"
+  },
+  {
+   "k": "limit",
+   "who": "Electors",
+   "what": "that number must be a majority of all Electors appointed",
+   "num": [
+    0.5,
+    "of the Electors appointed, to be exceeded"
+   ],
+   "q": "shall be the President, if such number be a majority of the whole number of Electors appointed"
+  },
+  {
+   "k": "limit",
+   "who": "House of Representatives",
+   "what": "choose from the persons with the highest numbers, not more than three",
+   "num": [
+    3,
+    "persons at most"
+   ],
+   "q": "if no person have such majority, then from the persons having the highest numbers not exceeding three on the list of those voted for as President"
+  },
+  {
+   "k": "duty",
+   "who": "House of Representatives",
+   "what": "choose the President immediately, by ballot, if no person has a majority",
+   "if": [
+    "no person has a majority of the Electors appointed"
+   ],
+   "q": "the House of Representatives shall choose immediately, by ballot, the President"
+  },
+  {
+   "k": "procedure",
+   "who": "House of Representatives",
+   "what": "take the votes by states, each state having one vote",
+   "num": [
+    1,
+    "vote for each state"
+   ],
+   "q": "in choosing the President, the votes shall be taken by states, the representation from each state having one vote"
+  },
+  {
+   "k": "limit",
+   "who": "House of Representatives",
+   "what": "have a quorum of members from two-thirds of the states",
+   "num": [
+    0.6667,
+    "of the states"
+   ],
+   "q": "a quorum for this purpose shall consist of a member or members from two-thirds of the states"
+  },
+  {
+   "k": "limit",
+   "who": "House of Representatives",
+   "what": "make a choice only with a majority of all the states",
+   "num": [
+    0.5,
+    "of all the states, to be exceeded"
+   ],
+   "q": "a majority of all the states shall be necessary to a choice"
+  },
+  {
+   "k": "limit",
+   "who": "House of Representatives",
+   "what": "choose a President before the fourth day of March next following",
+   "num": [
+    4,
+    "day of March"
+   ],
+   "q": "if the House of Representatives shall not choose a President whenever the right of choice shall devolve upon them, before the fourth day of March next following"
+  },
+  {
+   "k": "duty",
+   "who": "Vice President",
+   "what": "act as President if the House has not chosen in time",
+   "q": "then the Vice-President shall act as President"
+  },
+  {
+   "k": "procedure",
+   "who": "Vice President",
+   "what": "act as in the case of death or disability of the President",
+   "q": "as in the case of the death or other constitutional disability of the President"
+  },
+  {
+   "k": "effect",
+   "who": "Vice President",
+   "what": "the person with the greatest number of votes as Vice-President is Vice-President",
+   "q": "The person having the greatest number of votes as Vice-President"
+  },
+  {
+   "k": "limit",
+   "who": "Electors",
+   "what": "that number must be a majority of all Electors appointed",
+   "num": [
+    0.5,
+    "of the Electors appointed, to be exceeded"
+   ],
+   "q": "shall be the Vice-President, if such number be a majority of the whole number of Electors appointed"
+  },
+  {
+   "k": "duty",
+   "who": "Senate",
+   "what": "choose the Vice-President from the two highest numbers on the list",
+   "if": [
+    "no person has a majority of the Electors appointed"
+   ],
+   "num": [
+    2,
+    "highest numbers on the list"
+   ],
+   "q": "if no person have a majority, then from the two highest numbers on the list, the Senate shall choose the Vice-President"
+  },
+  {
+   "k": "limit",
+   "who": "Senate",
+   "what": "have a quorum of two-thirds of the whole number of Senators",
+   "num": [
+    0.6667,
+    "of the whole number of Senators"
+   ],
+   "q": "a quorum for the purpose shall consist of two-thirds of the whole number of Senators"
+  },
+  {
+   "k": "limit",
+   "who": "Senate",
+   "what": "make a choice only with a majority of the whole number",
+   "num": [
+    0.5,
+    "of the whole number of Senators, to be exceeded"
+   ],
+   "q": "a majority of the whole number shall be necessary to a choice"
+  },
+  {
+   "k": "qualification",
+   "who": "Vice President",
+   "what": "be a person who is not constitutionally ineligible to be President",
+   "q": "no person constitutionally ineligible to the office of President shall be eligible to that of Vice-President of the United States"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "gap",
+   "q": "the votes shall then be counted",
+   "why": "The sentence is passive. It does not say who counts the votes or who decides a dispute about a certificate."
+  },
+  {
+   "kind": "gap",
+   "q": "from the persons having the highest numbers not exceeding three on the list",
+   "why": "The text does not say what happens when a tie for third place puts more than three persons among the highest numbers."
+  },
+  {
+   "kind": "misaligned",
+   "q": "from the two highest numbers on the list, the Senate shall choose the Vice-President",
+   "other": {
+    "prov": "am12",
+    "q": "from the persons having the highest numbers not exceeding three on the list"
+   },
+   "why": "The House chooses 'from the persons having the highest numbers'. The Senate chooses 'from the two highest numbers'. With a tie, two numbers can belong to more than two persons."
+  }
+ ]
+}

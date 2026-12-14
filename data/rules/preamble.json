@@ -1,0 +1,48 @@
+{
+ "prov": "preamble",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "The People",
+   "what": "ordain and establish the Constitution for the United States",
+   "q": "do ordain and establish this Constitution for the United States of America"
+  },
+  {
+   "k": "goal",
+   "who": "The People",
+   "what": "form a more perfect Union",
+   "q": "in Order to form a more perfect Union"
+  },
+  {
+   "k": "goal",
+   "who": "The People",
+   "what": "establish justice",
+   "q": "establish Justice"
+  },
+  {
+   "k": "goal",
+   "who": "The People",
+   "what": "insure domestic tranquility",
+   "q": "insure domestic Tranquility"
+  },
+  {
+   "k": "goal",
+   "who": "The People",
+   "what": "provide for the common defence",
+   "q": "provide for the common defence"
+  },
+  {
+   "k": "goal",
+   "who": "The People",
+   "what": "promote the general welfare",
+   "q": "promote the general Welfare"
+  },
+  {
+   "k": "goal",
+   "who": "The People",
+   "what": "secure the blessings of liberty to themselves and their posterity",
+   "q": "secure the Blessings of Liberty to ourselves and our Posterity"
+  }
+ ],
+ "doubts": []
+}

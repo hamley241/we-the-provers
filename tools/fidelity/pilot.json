@@ -1,0 +1,19 @@
+{
+ "note": "Fidelity pilot: 5 units. Each unit = clause sentences (found in data/provisions.json by an anchor) + Lean declarations (in dependency order) + a rename map that hides meaningful names. Nothing here is shown to the reviewer except the packet that packet.py writes.",
+ "units": [
+  {"id": "U1", "clauses": [["a5", "two thirds of both Houses"], ["a1_s7", "two thirds of that House shall agree"]],
+   "lean": [["USC/Model.lean", "def twoThirds"]], "rename": {"twoThirds": "f"}},
+  {"id": "U2", "clauses": [["a5", "three fourths of the several States"]],
+   "lean": [["USC/Model.lean", "def threeFourths"]], "rename": {"threeFourths": "f"}},
+  {"id": "U3", "clauses": [["a2_s1", "Each State shall appoint"], ["am23", "A number of electors of President"]],
+   "lean": [["USC/Model.lean", "def electors"]], "rename": {"electors": "f"}},
+  {"id": "U4", "clauses": [["am12", "The person having the greatest Number of votes for President"]],
+   "lean": [["USC/Model/Elections.lean", "def nth"], ["USC/Model/Elections.lean", "def majorities"],
+            ["USC/Model/Elections.lean", "inductive Outcome"], ["USC/Model/Elections.lean", "def count12"]],
+   "rename": {"nth": "g1", "majorities": "g2", "count12": "f", "Outcome": "R", "elected": "r1", "house": "r2", "houseTie": "r3"}},
+  {"id": "U5", "clauses": [["a1_s7", "If any Bill shall not be returned by the President within ten Days"]],
+   "lean": [["USC/Model/Presentment.lean", "inductive Weekday"], ["USC/Model/Presentment.lean", "def Weekday.next"],
+            ["USC/Model/Presentment.lean", "def countedDaysAfter"], ["USC/Model/Presentment.lean", "def tenDayDeadline"]],
+   "rename": {"countedDaysAfter": "g1", "tenDayDeadline": "f"}}
+ ]
+}

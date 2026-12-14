@@ -1,0 +1,364 @@
+{
+ "provisions": 53,
+ "edits": 61,
+ "mutants": 189,
+ "survivors": 1,
+ "survivors_in_force": 0,
+ "by_mutation": {
+  "drop": {
+   "mutants": 61,
+   "survivors": 0
+  },
+  "shift": {
+   "mutants": 7,
+   "survivors": 0
+  },
+  "typoOld": {
+   "mutants": 7,
+   "survivors": 0
+  },
+  "typoNew": {
+   "mutants": 53,
+   "survivors": 1
+  },
+  "twice": {
+   "mutants": 61,
+   "survivors": 0
+  }
+ },
+ "by_op": {
+  "create": 159,
+  "splice": 28,
+  "omit": 2
+ },
+ "list": [
+  {
+   "prov": "am18",
+   "edit": 0,
+   "op": "create",
+   "mutation": "typoNew",
+   "in_force": false,
+   "why": "the provision is repealed. The stored operative text is 'no text', so the replay has nothing to compare the words of the create with. A wrong letter in the text as ratified stays unseen by this check."
+  }
+ ],
+ "by_provision": [
+  {
+   "prov": "preamble",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a1_s1",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a1_s2",
+   "edits": 2,
+   "mutants": 7,
+   "survivors": 0
+  },
+  {
+   "prov": "a1_s3",
+   "edits": 3,
+   "mutants": 11,
+   "survivors": 0
+  },
+  {
+   "prov": "a1_s4",
+   "edits": 2,
+   "mutants": 7,
+   "survivors": 0
+  },
+  {
+   "prov": "a1_s5",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a1_s6",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a1_s7",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a1_s8",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a1_s9",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a1_s10",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a2_s1",
+   "edits": 2,
+   "mutants": 7,
+   "survivors": 0
+  },
+  {
+   "prov": "a2_s2",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a2_s3",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a2_s4",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a3_s1",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a3_s2",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a3_s3",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a4_s1",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a4_s2",
+   "edits": 2,
+   "mutants": 7,
+   "survivors": 0
+  },
+  {
+   "prov": "a4_s3",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a4_s4",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a5",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a6",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "a7",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "attestation",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am1",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am2",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am3",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am4",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am5",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am6",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am7",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am8",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am9",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am10",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am11",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am12",
+   "edits": 2,
+   "mutants": 7,
+   "survivors": 0
+  },
+  {
+   "prov": "am13",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am14",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am15",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am16",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am17",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am18",
+   "edits": 2,
+   "mutants": 5,
+   "survivors": 1
+  },
+  {
+   "prov": "am19",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am20",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am21",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am22",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am23",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am24",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am25",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am26",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  },
+  {
+   "prov": "am27",
+   "edits": 1,
+   "mutants": 3,
+   "survivors": 0
+  }
+ ]
+}

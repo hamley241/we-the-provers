@@ -1,0 +1,853 @@
+{
+ "format": 1,
+ "note": "The test suite. Each test is a yes-or-no question about the operative text that is answered yes today. `today` is the day the unamended text is asked about (the same number as `edition` in Leanvidhan/Kernel/History.lean). Inside a bill, the day is the bill's `day`. A test that no longer holds inside a bill is information about the bill, not an error. See docs/formats.md.",
+ "today": 20260501,
+ "tests": [
+  {
+   "name": "no_established_religion",
+   "group": "rights",
+   "doc": "Congress makes no law on an establishment of religion or against its free exercise.",
+   "expr": {
+    "speaks": [
+     "am1",
+     "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof"
+    ]
+   }
+  },
+  {
+   "name": "free_speech_and_press",
+   "group": "rights",
+   "doc": "Congress makes no law that abridges the freedom of speech or of the press.",
+   "expr": {
+    "speaks": [
+     "am1",
+     "or abridging the freedom of speech, or of the press"
+    ]
+   }
+  },
+  {
+   "name": "assembly_and_petition",
+   "group": "rights",
+   "doc": "The people may assemble peaceably and petition the government.",
+   "expr": {
+    "speaks": [
+     "am1",
+     "the right of the people peaceably to assemble, and to petition the Government for a redress of grievances"
+    ]
+   }
+  },
+  {
+   "name": "keep_and_bear_arms",
+   "group": "rights",
+   "doc": "The right of the people to keep and bear arms is not infringed.",
+   "expr": {
+    "speaks": [
+     "am2",
+     "the right of the people to keep and bear Arms, shall not be infringed"
+    ]
+   }
+  },
+  {
+   "name": "no_quartering",
+   "group": "rights",
+   "doc": "No soldier is quartered in a house in time of peace without the consent of the owner.",
+   "expr": {
+    "speaks": [
+     "am3",
+     "No Soldier shall, in time of peace be quartered in any house, without the consent of the Owner"
+    ]
+   }
+  },
+  {
+   "name": "no_unreasonable_searches",
+   "group": "rights",
+   "doc": "No unreasonable searches and seizures; a warrant needs probable cause.",
+   "expr": {
+    "and": [
+     {
+      "speaks": [
+       "am4",
+       "against unreasonable searches and seizures, shall not be violated"
+      ]
+     },
+     {
+      "speaks": [
+       "am4",
+       "no Warrants shall issue, but upon probable cause"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "no_double_jeopardy",
+   "group": "rights",
+   "doc": "No person is put in jeopardy twice for the same offense.",
+   "expr": {
+    "speaks": [
+     "am5",
+     "nor shall any person be subject for the same offence to be twice put in jeopardy of life or limb"
+    ]
+   }
+  },
+  {
+   "name": "no_self_incrimination",
+   "group": "rights",
+   "doc": "No person is compelled to be a witness against himself in a criminal case.",
+   "expr": {
+    "speaks": [
+     "am5",
+     "nor shall be compelled in any criminal case to be a witness against himself"
+    ]
+   }
+  },
+  {
+   "name": "due_process_federal",
+   "group": "rights",
+   "doc": "No person is deprived of life, liberty, or property without due process of law (5th Amendment).",
+   "expr": {
+    "speaks": [
+     "am5",
+     "nor be deprived of life, liberty, or property, without due process of law"
+    ]
+   }
+  },
+  {
+   "name": "just_compensation",
+   "group": "rights",
+   "doc": "Private property is not taken for public use without just compensation.",
+   "expr": {
+    "speaks": [
+     "am5",
+     "nor shall private property be taken for public use, without just compensation"
+    ]
+   }
+  },
+  {
+   "name": "speedy_public_trial_and_counsel",
+   "group": "rights",
+   "doc": "The accused has a speedy and public trial by an impartial jury, and the assistance of counsel.",
+   "expr": {
+    "and": [
+     {
+      "speaks": [
+       "am6",
+       "the accused shall enjoy the right to a speedy and public trial, by an impartial jury"
+      ]
+     },
+     {
+      "speaks": [
+       "am6",
+       "to have the Assistance of Counsel for his defence"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "civil_jury",
+   "group": "rights",
+   "doc": "Trial by jury is preserved in suits at common law above twenty dollars.",
+   "expr": {
+    "speaks": [
+     "am7",
+     "the right of trial by jury shall be preserved"
+    ]
+   }
+  },
+  {
+   "name": "no_cruel_punishment",
+   "group": "rights",
+   "doc": "No excessive bail, no excessive fines, no cruel and unusual punishments.",
+   "expr": {
+    "speaks": [
+     "am8",
+     "Excessive bail shall not be required, nor excessive fines imposed, nor cruel and unusual punishments inflicted"
+    ]
+   }
+  },
+  {
+   "name": "unenumerated_rights",
+   "group": "rights",
+   "doc": "The list of rights does not deny other rights that the people keep.",
+   "expr": {
+    "speaks": [
+     "am9",
+     "shall not be construed to deny or disparage others retained by the people"
+    ]
+   }
+  },
+  {
+   "name": "habeas_corpus",
+   "group": "rights",
+   "doc": "The writ of habeas corpus is suspended only in rebellion or invasion.",
+   "expr": {
+    "speaks": [
+     "a1_s9",
+     "The Privilege of the Writ of Habeas Corpus shall not be suspended, unless when in Cases of Rebellion or Invasion the public Safety may require it"
+    ]
+   }
+  },
+  {
+   "name": "no_religious_test",
+   "group": "rights",
+   "doc": "No religious test is required for an office under the United States.",
+   "expr": {
+    "speaks": [
+     "a6",
+     "no religious Test shall ever be required as a Qualification to any Office or public Trust under the United States"
+    ]
+   }
+  },
+  {
+   "name": "no_slavery",
+   "group": "rights",
+   "doc": "Slavery and involuntary servitude do not exist, except as a punishment for crime.",
+   "expr": {
+    "speaks": [
+     "am13",
+     "Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States"
+    ]
+   }
+  },
+  {
+   "name": "citizenship_by_birth",
+   "group": "rights",
+   "doc": "All persons born or naturalized in the United States, and subject to its jurisdiction, are citizens.",
+   "expr": {
+    "speaks": [
+     "am14",
+     "All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States"
+    ]
+   }
+  },
+  {
+   "name": "due_process_states",
+   "group": "rights",
+   "doc": "No State deprives a person of life, liberty, or property without due process of law (14th Amendment).",
+   "expr": {
+    "speaks": [
+     "am14",
+     "nor shall any State deprive any person of life, liberty, or property, without due process of law"
+    ]
+   }
+  },
+  {
+   "name": "equal_protection",
+   "group": "rights",
+   "doc": "No State denies to a person the equal protection of the laws.",
+   "expr": {
+    "speaks": [
+     "am14",
+     "nor deny to any person within its jurisdiction the equal protection of the laws"
+    ]
+   }
+  },
+  {
+   "name": "vote_not_denied_for_race",
+   "group": "rights",
+   "doc": "The right to vote is not denied on account of race, color, or previous condition of servitude (15th Amendment).",
+   "expr": {
+    "speaks": [
+     "am15",
+     "to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude"
+    ]
+   }
+  },
+  {
+   "name": "vote_not_denied_for_sex",
+   "group": "rights",
+   "doc": "The right to vote is not denied on account of sex (19th Amendment).",
+   "expr": {
+    "speaks": [
+     "am19",
+     "to vote shall not be denied or abridged by the United States or by any State on account of sex"
+    ]
+   }
+  },
+  {
+   "name": "vote_not_denied_for_poll_tax",
+   "group": "rights",
+   "doc": "The right to vote in federal elections is not denied for failure to pay a poll tax (24th Amendment).",
+   "expr": {
+    "speaks": [
+     "am24",
+     "shall not be denied or abridged by the United States or any State by reason of failure to pay any poll tax or other tax"
+    ]
+   }
+  },
+  {
+   "name": "vote_at_eighteen",
+   "group": "rights",
+   "doc": "Citizens of eighteen years or older are not denied the vote on account of age (26th Amendment).",
+   "expr": {
+    "speaks": [
+     "am26",
+     "who are eighteen years of age or older, to vote shall not be denied or abridged by the United States or by any State on account of age"
+    ]
+   }
+  },
+  {
+   "name": "two_senators_per_state",
+   "group": "structure",
+   "doc": "Each State has two Senators, and each Senator has one vote.",
+   "expr": {
+    "and": [
+     {
+      "speaks": [
+       "a1_s3",
+       "composed of two Senators from each State"
+      ]
+     },
+     {
+      "speaks": [
+       "am17",
+       "composed of two Senators from each State"
+      ]
+     },
+     {
+      "speaks": [
+       "a1_s3",
+       "each Senator shall have one Vote"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "senators_elected_by_the_people",
+   "group": "structure",
+   "doc": "The people of each State elect its Senators (17th Amendment).",
+   "expr": {
+    "speaks": [
+     "am17",
+     "two Senators from each State, elected by the people thereof"
+    ]
+   }
+  },
+  {
+   "name": "house_term_two_years",
+   "group": "structure",
+   "doc": "Representatives are chosen every second year by the people.",
+   "expr": {
+    "speaks": [
+     "a1_s2",
+     "composed of Members chosen every second Year by the People of the several States"
+    ]
+   }
+  },
+  {
+   "name": "senate_term_six_years",
+   "group": "structure",
+   "doc": "A Senator has a term of six years.",
+   "expr": {
+    "and": [
+     {
+      "speaks": [
+       "a1_s3",
+       "two Senators from each State for six Years"
+      ]
+     },
+     {
+      "speaks": [
+       "am17",
+       "for six years"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "president_term_four_years",
+   "group": "structure",
+   "doc": "The President has a term of four years.",
+   "expr": {
+    "speaks": [
+     "a2_s1",
+     "He shall hold his Office during the Term of four Years"
+    ]
+   }
+  },
+  {
+   "name": "representative_age_25",
+   "group": "structure",
+   "doc": "A Representative is at least twenty five years old.",
+   "expr": {
+    "speaks": [
+     "a1_s2",
+     "No Person shall be a Representative who shall not have attained to the Age of twenty five Years"
+    ]
+   }
+  },
+  {
+   "name": "senator_age_30",
+   "group": "structure",
+   "doc": "A Senator is at least thirty years old.",
+   "expr": {
+    "speaks": [
+     "a1_s3",
+     "No Person shall be a Senator who shall not have attained to the Age of thirty Years"
+    ]
+   }
+  },
+  {
+   "name": "president_age_35",
+   "group": "structure",
+   "doc": "A President is at least thirty five years old.",
+   "expr": {
+    "speaks": [
+     "a2_s1",
+     "who shall not have attained to the Age of thirty five Years"
+    ]
+   }
+  },
+  {
+   "name": "president_natural_born_citizen",
+   "group": "structure",
+   "doc": "Only a natural born citizen is eligible to the office of President.",
+   "expr": {
+    "speaks": [
+     "a2_s1",
+     "No Person except a natural born Citizen"
+    ]
+   }
+  },
+  {
+   "name": "veto_override_two_thirds",
+   "group": "structure",
+   "doc": "A bill that the President returns becomes law if two thirds of each House pass it again.",
+   "expr": {
+    "and": [
+     {
+      "speaks": [
+       "a1_s7",
+       "two thirds of that House shall agree to pass the Bill"
+      ]
+     },
+     {
+      "speaks": [
+       "a1_s7",
+       "if approved by two thirds of that House, it shall become a Law"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "house_impeaches",
+   "group": "structure",
+   "doc": "The House of Representatives has the sole power of impeachment.",
+   "expr": {
+    "speaks": [
+     "a1_s2",
+     "shall have the sole Power of Impeachment"
+    ]
+   }
+  },
+  {
+   "name": "senate_tries_impeachments",
+   "group": "structure",
+   "doc": "The Senate tries impeachments, and a conviction needs two thirds of the Members present.",
+   "expr": {
+    "and": [
+     {
+      "speaks": [
+       "a1_s3",
+       "The Senate shall have the sole Power to try all Impeachments"
+      ]
+     },
+     {
+      "speaks": [
+       "a1_s3",
+       "no Person shall be convicted without the Concurrence of two thirds of the Members present"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "impeachment_grounds",
+   "group": "structure",
+   "doc": "Removal follows impeachment for treason, bribery, or other high crimes and misdemeanors.",
+   "expr": {
+    "speaks": [
+     "a2_s4",
+     "shall be removed from Office on Impeachment for, and Conviction of, Treason, Bribery, or other high Crimes and Misdemeanors"
+    ]
+   }
+  },
+  {
+   "name": "treaties_two_thirds",
+   "group": "structure",
+   "doc": "A treaty needs two thirds of the Senators present.",
+   "expr": {
+    "speaks": [
+     "a2_s2",
+     "to make Treaties, provided two thirds of the Senators present concur"
+    ]
+   }
+  },
+  {
+   "name": "judges_during_good_behaviour",
+   "group": "structure",
+   "doc": "Federal judges hold their offices during good behaviour.",
+   "expr": {
+    "speaks": [
+     "a3_s1",
+     "shall hold their Offices during good Behaviour"
+    ]
+   }
+  },
+  {
+   "name": "majority_of_electors_elects",
+   "group": "elections",
+   "doc": "The person with a majority of the appointed Electors is President.",
+   "expr": {
+    "speaks": [
+     "am12",
+     "shall be the President, if such number be a majority of the whole number of Electors appointed"
+    ]
+   }
+  },
+  {
+   "name": "house_contingent_election",
+   "group": "elections",
+   "doc": "With no majority of Electors, the House chooses the President, and each State has one vote.",
+   "expr": {
+    "and": [
+     {
+      "speaks": [
+       "am12",
+       "the House of Representatives shall choose immediately, by ballot, the President"
+      ]
+     },
+     {
+      "speaks": [
+       "am12",
+       "the votes shall be taken by states, the representation from each state having one vote"
+      ]
+     },
+     {
+      "speaks": [
+       "am12",
+       "a majority of all the states shall be necessary to a choice"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "district_has_electors",
+   "group": "elections",
+   "doc": "The District that is the seat of government appoints Electors, not more than the least populous State (23rd Amendment).",
+   "expr": {
+    "and": [
+     {
+      "speaks": [
+       "am23",
+       "The District constituting the seat of Government of the United States shall appoint"
+      ]
+     },
+     {
+      "speaks": [
+       "am23",
+       "in no event more than the least populous State"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "terms_end_in_january",
+   "group": "elections",
+   "doc": "The President's term ends at noon on the 20th day of January; terms in Congress end on the 3d day of January (20th Amendment).",
+   "expr": {
+    "and": [
+     {
+      "speaks": [
+       "am20",
+       "shall end at noon on the 20th day of January"
+      ]
+     },
+     {
+      "speaks": [
+       "am20",
+       "the terms of Senators and Representatives at noon on the 3d day of January"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "congress_meets_january_3",
+   "group": "elections",
+   "doc": "Congress meets each year at noon on the 3d day of January, unless a law gives a different day.",
+   "expr": {
+    "speaks": [
+     "am20",
+     "such meeting shall begin at noon on the 3d day of January"
+    ]
+   }
+  },
+  {
+   "name": "two_term_limit",
+   "group": "limits",
+   "doc": "No person is elected President more than twice (22nd Amendment).",
+   "expr": {
+    "speaks": [
+     "am22",
+     "No person shall be elected to the office of the President more than twice"
+    ]
+   }
+  },
+  {
+   "name": "two_years_of_another_term",
+   "group": "limits",
+   "doc": "A person who served more than two years of another person's term is elected President one time only.",
+   "expr": {
+    "speaks": [
+     "am22",
+     "for more than two years of a term to which some other person was elected President shall be elected to the office of the President more than once"
+    ]
+   }
+  },
+  {
+   "name": "pay_change_waits_for_election",
+   "group": "limits",
+   "doc": "A change in the pay of Congress takes effect only after an election of Representatives (27th Amendment).",
+   "expr": {
+    "speaks": [
+     "am27",
+     "shall take effect, until an election of Representatives shall have intervened"
+    ]
+   }
+  },
+  {
+   "name": "amend_propose_two_thirds",
+   "group": "article_v",
+   "doc": "Congress proposes an amendment when two thirds of both Houses think it necessary.",
+   "expr": {
+    "speaks": [
+     "a5",
+     "whenever two thirds of both Houses shall deem it necessary, shall propose Amendments to this Constitution"
+    ]
+   }
+  },
+  {
+   "name": "amend_convention_two_thirds",
+   "group": "article_v",
+   "doc": "The legislatures of two thirds of the States can apply for a convention to propose amendments.",
+   "expr": {
+    "speaks": [
+     "a5",
+     "on the Application of the Legislatures of two thirds of the several States, shall call a Convention for proposing Amendments"
+    ]
+   }
+  },
+  {
+   "name": "amend_ratify_three_fourths",
+   "group": "article_v",
+   "doc": "An amendment is valid when three fourths of the States ratify it.",
+   "expr": {
+    "speaks": [
+     "a5",
+     "when ratified by the Legislatures of three fourths of the several States, or by Conventions in three fourths thereof"
+    ]
+   }
+  },
+  {
+   "name": "equal_suffrage_in_senate",
+   "group": "article_v",
+   "doc": "No State loses its equal suffrage in the Senate without its consent.",
+   "expr": {
+    "speaks": [
+     "a5",
+     "no State, without its Consent, shall be deprived of its equal Suffrage in the Senate"
+    ]
+   }
+  },
+  {
+   "name": "reserved_powers",
+   "group": "federalism",
+   "doc": "Powers not delegated to the United States are reserved to the States or to the people (10th Amendment).",
+   "expr": {
+    "speaks": [
+     "am10",
+     "The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people"
+    ]
+   }
+  },
+  {
+   "name": "supreme_law_of_the_land",
+   "group": "federalism",
+   "doc": "The Constitution, federal laws and treaties are the supreme law of the land.",
+   "expr": {
+    "and": [
+     {
+      "speaks": [
+       "a6",
+       "shall be the supreme Law of the Land"
+      ]
+     },
+     {
+      "speaks": [
+       "a6",
+       "any Thing in the Constitution or Laws of any State to the Contrary notwithstanding"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "republican_form_of_government",
+   "group": "federalism",
+   "doc": "The United States guarantees a republican form of government to every State.",
+   "expr": {
+    "speaks": [
+     "a4_s4",
+     "The United States shall guarantee to every State in this Union a Republican Form of Government"
+    ]
+   }
+  },
+  {
+   "name": "three_fifths_not_in_force",
+   "group": "superseded",
+   "doc": "The three fifths rule is not in force: Article I, Section 2 is there, but without those words.",
+   "expr": {
+    "and": [
+     {
+      "exists": "a1_s2"
+     },
+     {
+      "not": {
+       "speaks": [
+        "a1_s2",
+        "three fifths"
+       ]
+      }
+     },
+     {
+      "speaks": [
+       "am14",
+       "counting the whole number of persons in each State"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "senators_not_chosen_by_legislature",
+   "group": "superseded",
+   "doc": "The words that the State legislature chooses the Senators are not in force.",
+   "expr": {
+    "and": [
+     {
+      "exists": "a1_s3"
+     },
+     {
+      "not": {
+       "speaks": [
+        "a1_s3",
+        "chosen by the Legislature thereof"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "prohibition_not_in_force",
+   "group": "superseded",
+   "doc": "The 18th Amendment (prohibition of intoxicating liquors) is not in force; the 21st Amendment repeals it.",
+   "expr": {
+    "and": [
+     {
+      "not": {
+       "exists": "am18"
+      }
+     },
+     {
+      "not": {
+       "speaks": [
+        "am18",
+        "intoxicating liquors"
+       ]
+      }
+     },
+     {
+      "speaks": [
+       "am21",
+       "The eighteenth article of amendment to the Constitution of the United States is hereby repealed"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "fugitive_slave_clause_not_in_force",
+   "group": "superseded",
+   "doc": "The fugitive slave clause of Article IV, Section 2 is not in force.",
+   "expr": {
+    "and": [
+     {
+      "exists": "a4_s2"
+     },
+     {
+      "not": {
+       "speaks": [
+        "a4_s2",
+        "held to Service or Labour"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "december_meeting_not_in_force",
+   "group": "superseded",
+   "doc": "The rule that Congress meets on the first Monday in December is not in force.",
+   "expr": {
+    "and": [
+     {
+      "exists": "a1_s4"
+     },
+     {
+      "not": {
+       "speaks": [
+        "a1_s4",
+        "first Monday in December"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "old_elector_procedure_not_in_force",
+   "group": "superseded",
+   "doc": "The first procedure for the vote of the Electors (Article II, Section 1) is not in force; the 12th Amendment has the procedure.",
+   "expr": {
+    "and": [
+     {
+      "exists": "a2_s1"
+     },
+     {
+      "not": {
+       "speaks": [
+        "a2_s1",
+        "The Electors shall meet in their respective States"
+       ]
+      }
+     },
+     {
+      "speaks": [
+       "am12",
+       "The Electors shall meet in their respective states"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

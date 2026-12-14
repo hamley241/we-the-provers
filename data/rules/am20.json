@@ -1,0 +1,160 @@
+{
+ "prov": "am20",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "the term ends at noon on the 20th day of January",
+   "num": [
+    20,
+    "day of January"
+   ],
+   "q": "The terms of the President and Vice President shall end at noon on the 20th day of January"
+  },
+  {
+   "k": "limit",
+   "who": "Vice President",
+   "what": "the term ends at noon on the 20th day of January",
+   "num": [
+    20,
+    "day of January"
+   ],
+   "q": "the President and Vice President shall end at noon on the 20th day of January"
+  },
+  {
+   "k": "limit",
+   "who": "Members of Congress",
+   "what": "the terms end at noon on the 3d day of January",
+   "num": [
+    3,
+    "day of January"
+   ],
+   "q": "the terms of Senators and Representatives at noon on the 3d day of January"
+  },
+  {
+   "k": "procedure",
+   "who": "United States",
+   "what": "apply the new dates in the years the terms would have ended",
+   "q": "of the years in which such terms would have ended if this article had not been ratified"
+  },
+  {
+   "k": "effect",
+   "who": "United States",
+   "what": "the terms of the successors begin at that time",
+   "q": "the terms of their successors shall then begin"
+  },
+  {
+   "k": "duty",
+   "who": "Congress",
+   "what": "assemble at least once in every year",
+   "num": [
+    1,
+    "meeting in every year at least"
+   ],
+   "q": "The Congress shall assemble at least once in every year"
+  },
+  {
+   "k": "procedure",
+   "who": "Congress",
+   "what": "begin the meeting at noon on the 3d day of January",
+   "num": [
+    3,
+    "day of January"
+   ],
+   "q": "such meeting shall begin at noon on the 3d day of January"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "appoint by law a different day for the meeting",
+   "q": "unless they shall by law appoint a different day"
+  },
+  {
+   "k": "effect",
+   "who": "Vice President",
+   "what": "the Vice President elect becomes President if the President elect has died",
+   "q": "If, at the time fixed for the beginning of the term of the President, the President elect shall have died, the Vice President elect shall become President"
+  },
+  {
+   "k": "duty",
+   "who": "Vice President",
+   "what": "act, as Vice President elect, as President if no President is chosen",
+   "q": "If a President shall not have been chosen before the time fixed for the beginning of his term"
+  },
+  {
+   "k": "duty",
+   "who": "Vice President",
+   "what": "act as President until a President has qualified",
+   "q": "or if the President elect shall have failed to qualify, then the Vice President elect shall act as President until a President shall have qualified"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "provide by law for the case where neither elect has qualified",
+   "q": "the Congress may by law provide for the case wherein neither a President elect nor a Vice President elect shall have qualified"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "declare who shall then act as President",
+   "q": "declaring who shall then act as President"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "declare the manner of selection of the person who is to act",
+   "q": "or the manner in which one who is to act shall be selected"
+  },
+  {
+   "k": "limit",
+   "who": "Other",
+   "what": "such person acts until a President or Vice President has qualified",
+   "q": "such person shall act accordingly until a President or Vice President shall have qualified"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "House of Representatives",
+   "what": "provide by law for the death of a person the House may choose",
+   "q": "The Congress may by law provide for the case of the death of any of the persons from whom the House of Representatives may choose a President whenever the right of choice shall have devolved upon them"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "Senate",
+   "what": "provide by law for the death of a person the Senate may choose",
+   "q": "for the case of the death of any of the persons from whom the Senate may choose a Vice President whenever the right of choice shall have devolved upon them"
+  },
+  {
+   "k": "effect",
+   "who": "United States",
+   "what": "Sections 1 and 2 take effect on 15 October after ratification",
+   "num": [
+    15,
+    "day of October"
+   ],
+   "q": "Sections 1 and 2 shall take effect on the 15th day of October following the ratification of this article"
+  },
+  {
+   "k": "effect",
+   "who": "State legislatures",
+   "what": "the article is inoperative unless three-fourths of the State legislatures ratify it",
+   "num": [
+    0.75,
+    "of the several States"
+   ],
+   "q": "This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States"
+  },
+  {
+   "k": "limit",
+   "who": "State legislatures",
+   "what": "ratify within seven years from the date of submission",
+   "num": [
+    7,
+    "years"
+   ],
+   "q": "within seven years from the date of its submission"
+  }
+ ],
+ "doubts": []
+}

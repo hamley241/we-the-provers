@@ -1,0 +1,42 @@
+{
+ "note": "Proposed additions to data/supersession.json. NOT applied. The entry format is the same. tools/official.py checks each entry with the span rule of tools/check.py (build with the present map + these entries must give no error). Empty now: every earlier proposal was applied (see 'applied').",
+ "entries": [],
+ "not_expressible": [],
+ "applied": [
+  {
+   "was": "entries",
+   "in": "a1_s2",
+   "by": 16,
+   "kind": "modified",
+   "now": "in data/supersession.json with the same words"
+  },
+  {
+   "was": "not_expressible",
+   "in": "a1_s9",
+   "now": "in data/supersession.json as kind 'expired' (the kind was added later)"
+  },
+  {
+   "was": "not_expressible",
+   "in": "a5",
+   "now": "in data/supersession.json as kind 'expired' (the kind was added later)"
+  }
+ ],
+ "questions_on_present_entries": [
+  {
+   "entry": "strike a2_s1 by 25",
+   "question": "The National Archives says Article II, section 1 'was affected by the 25th amendment' (not 'superseded'), and the GPO print does not put the clause in brackets. The map has kind 'strike' for the full clause. The words 'the Congress may by Law provide for the Case of Removal, Death, Resignation or Inability, both of the President and Vice President' are still the base of the Presidential Succession Act. 'modified' may be more exact than 'strike'."
+  },
+  {
+   "entry": "strike a1_s3 by 17 (', chosen by the Legislature thereof,')",
+   "question": "The map agrees with the National Archives (same words). The GPO print puts the full clause 1 in brackets. No change proposed."
+  },
+  {
+   "entry": "strike a1_s4 by 20",
+   "question": "The map strikes ', and such Meeting shall be on the first Monday in December, unless they shall by Law appoint a different Day'. The National Archives marks only 'the first Monday in December'; the GPO print puts the full clause in brackets. The map is between the two. No change proposed."
+  },
+  {
+   "entry": "modified am14 by 19 ('male inhabitants of such State')",
+   "question": "No official source that was read marks these words. The entry has no official support in this comparison. It is a reading (the 19th amendment gives no rule on Section 2 of the 14th)."
+  }
+ ]
+}

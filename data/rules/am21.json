@@ -1,0 +1,43 @@
+{
+ "prov": "am21",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "United States",
+   "what": "the eighteenth article of amendment is repealed",
+   "q": "The eighteenth article of amendment to the Constitution of the United States is hereby repealed"
+  },
+  {
+   "k": "ban",
+   "who": "Persons",
+   "what": "transport or import intoxicating liquors into a State, Territory or possession",
+   "q": "The transportation or importation into any State, Territory, or possession of the United States for delivery or use therein of intoxicating liquors"
+  },
+  {
+   "k": "limit",
+   "who": "States",
+   "what": "the ban applies only where the act violates the local laws",
+   "if": [
+    "violation of the laws of that State, Territory or possession"
+   ],
+   "q": "in violation of the laws thereof, is hereby prohibited"
+  },
+  {
+   "k": "effect",
+   "who": "State conventions",
+   "what": "the article is inoperative unless conventions in the States ratify it",
+   "q": "This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by conventions in the several States, as provided in the Constitution"
+  },
+  {
+   "k": "limit",
+   "who": "State conventions",
+   "what": "ratify within seven years from submission by Congress",
+   "num": [
+    7,
+    "years"
+   ],
+   "q": "within seven years from the date of the submission hereof to the States by the Congress"
+  }
+ ],
+ "doubts": []
+}

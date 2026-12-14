@@ -1,0 +1,50 @@
+{
+ "prov": "am5",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Persons",
+   "what": "answer for a capital or infamous crime only on grand jury indictment",
+   "q": "No person shall be held to answer for a capital, or otherwise infamous crime, unless on a presentment or indictment of a Grand Jury"
+  },
+  {
+   "k": "override",
+   "who": "United States",
+   "what": "the grand jury rule does not cover the forces or militia in service",
+   "if": [
+    "actual service in time of war or public danger"
+   ],
+   "q": "except in cases arising in the land or naval forces, or in the Militia, when in actual service in time of War or public danger"
+  },
+  {
+   "k": "right",
+   "who": "Persons",
+   "what": "not be put in jeopardy twice for the same offense",
+   "num": [
+    1,
+    "jeopardy for the same offense"
+   ],
+   "q": "nor shall any person be subject for the same offence to be twice put in jeopardy of life or limb"
+  },
+  {
+   "k": "right",
+   "who": "Persons",
+   "what": "not be compelled in a criminal case to be a witness against oneself",
+   "q": "nor shall be compelled in any criminal case to be a witness against himself"
+  },
+  {
+   "k": "right",
+   "who": "Persons",
+   "what": "not be deprived of life, liberty or property without due process of law",
+   "q": "nor be deprived of life, liberty, or property, without due process of law"
+  },
+  {
+   "k": "right",
+   "who": "Persons",
+   "to": "United States",
+   "what": "receive just compensation when private property is taken for public use",
+   "q": "nor shall private property be taken for public use, without just compensation"
+  }
+ ],
+ "doubts": []
+}

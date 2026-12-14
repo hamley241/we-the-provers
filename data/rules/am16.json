@@ -1,0 +1,24 @@
+{
+ "prov": "am16",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "lay and collect taxes on incomes from any source",
+   "q": "The Congress shall have power to lay and collect taxes on incomes, from whatever source derived"
+  },
+  {
+   "k": "override",
+   "who": "Congress",
+   "what": "tax incomes without apportionment among the States",
+   "q": "without apportionment among the several States"
+  },
+  {
+   "k": "override",
+   "who": "Congress",
+   "what": "tax incomes without regard to any census or enumeration",
+   "q": "and without regard to any census or enumeration"
+  }
+ ],
+ "doubts": []
+}

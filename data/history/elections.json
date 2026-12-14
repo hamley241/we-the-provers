@@ -1,0 +1,1693 @@
+{
+ "note": "Electoral votes of each presidential election. Confirmed against the archives.gov page of each election (fetched 2026-12-11 with WebFetch) and the totals of the Wikipedia table. 'electors_appointed' is the number that the 12th Amendment text uses ('the whole number of Electors appointed'); 'electors_voting' is the number that voted. Where a value is derived and not read from a source, '..._confirmed' is false. 'rule' is 'article2' (each elector casts two votes, before the 12th Amendment) or 'am12'. 'how' is how the President was chosen: 'electors' or 'house'. 'vice_president_how': 'electors', 'senate', or 'second' (the runner-up, before 1804). 'explain' records why an election is listed as a finding.",
+ "sources": [
+  "https://www.archives.gov/electoral-college/results",
+  "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+ ],
+ "elections": [
+  {
+   "year": "1788-89",
+   "rule": "article2",
+   "electors_appointed": 72,
+   "electors_appointed_confirmed": false,
+   "electors_voting": 69,
+   "source_majority_needed": 35,
+   "president_votes": {
+    "George Washington": 69,
+    "John Adams": 34,
+    "John Jay": 9,
+    "Robert H. Harrison": 6,
+    "John Rutledge": 6,
+    "John Hancock": 4,
+    "George Clinton": 3,
+    "Samuel Huntington": 2,
+    "John Milton": 2,
+    "James Armstrong": 1,
+    "Benjamin Lincoln": 1,
+    "Edward Telfair": 1
+   },
+   "electors_appointed_alt": [
+    73
+   ],
+   "president": "George Washington",
+   "how": "electors",
+   "vice_president": "John Adams",
+   "vice_president_how": "second",
+   "notes": [
+    "Each elector cast two votes (Article II, Section 1, before the 12th Amendment).",
+    "New York (8) appointed no electors; North Carolina (7) and Rhode Island (3) had not ratified. Of 73 electors allotted to the ten voting States, one Virginia district made no return, two Maryland electors and one Virginia elector did not vote: 69 voted.",
+    "The number appointed (72 or 73) is not given by archives.gov; it is derived from the Wikipedia account, so it is marked unconfirmed."
+   ],
+   "explain": "The source gives 35 as the majority, which is a majority of the 69 electors who voted. The text says 'a Majority of the whole Number of Electors appointed' (37 of 72, or 37 of 73). Washington had 69, so the outcome is the same.",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1789",
+    "https://en.wikipedia.org/wiki/1788%E2%80%9389_United_States_presidential_election",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1792",
+   "rule": "article2",
+   "electors_appointed": 135,
+   "electors_appointed_confirmed": false,
+   "electors_voting": 132,
+   "source_majority_needed": 67,
+   "president_votes": {
+    "George Washington": 132,
+    "John Adams": 77,
+    "George Clinton": 50,
+    "Thomas Jefferson": 4,
+    "Aaron Burr": 1
+   },
+   "president": "George Washington",
+   "how": "electors",
+   "vice_president": "John Adams",
+   "vice_president_how": "second",
+   "notes": [
+    "Each elector cast two votes.",
+    "Audit (reports/V1.md): 135 Electors were appointed and 132 voted; two from Maryland and one from Vermont did not vote (Wikipedia, body text; 105 + 30 = 135). The archives.gov page gives only the 132 who voted."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1792",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true,
+   "electors_appointed_alt": [
+    132
+   ]
+  },
+  {
+   "year": "1796",
+   "rule": "article2",
+   "electors_appointed": 138,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 138,
+   "source_majority_needed": 70,
+   "president_votes": {
+    "John Adams": 71,
+    "Thomas Jefferson": 68,
+    "Thomas Pinckney": 59,
+    "Aaron Burr": 30,
+    "Samuel Adams": 15,
+    "Oliver Ellsworth": 11,
+    "George Clinton": 7,
+    "John Jay": 5,
+    "James Iredell": 3,
+    "Samuel Johnston": 2,
+    "George Washington": 2,
+    "John Henry": 2,
+    "Charles C. Pinckney": 1
+   },
+   "president": "John Adams",
+   "how": "electors",
+   "vice_president": "Thomas Jefferson",
+   "vice_president_how": "second",
+   "notes": [
+    "Each elector cast two votes. The President and the Vice President came from opposing tickets because the runner-up became Vice President."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1796",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1800",
+   "rule": "article2",
+   "electors_appointed": 138,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 138,
+   "source_majority_needed": 70,
+   "president_votes": {
+    "Thomas Jefferson": 73,
+    "Aaron Burr": 73,
+    "John Adams": 65,
+    "Charles C. Pinckney": 64,
+    "John Jay": 1
+   },
+   "president": "Thomas Jefferson",
+   "how": "house",
+   "vice_president": "Aaron Burr",
+   "vice_president_how": "second",
+   "notes": [
+    "Each elector cast two votes, and the votes did not say which was for President.",
+    "Jefferson and Burr each had 73, a majority of the 138 electors, and an equal number: the House chose between them. Result on the last ballot: 10 States for Jefferson, 4 for Burr, 2 made no choice (16 States, 9 needed)."
+   ],
+   "explain": "Tie between two persons who each had a majority. Article II, Section 1 sends this case to the House. The 12th Amendment (1804) changed the rule to separate ballots.",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1800",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1804",
+   "rule": "am12",
+   "electors_appointed": 176,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 176,
+   "source_majority_needed": 89,
+   "president_votes": {
+    "Thomas Jefferson": 162,
+    "Charles C. Pinckney": 14
+   },
+   "vice_president_votes": {
+    "George Clinton": 162,
+    "Rufus King": 14
+   },
+   "president": "Thomas Jefferson",
+   "how": "electors",
+   "vice_president": "George Clinton",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1804",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1808",
+   "rule": "am12",
+   "electors_appointed": 176,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 175,
+   "source_majority_needed": 89,
+   "president_votes": {
+    "James Madison": 122,
+    "Charles C. Pinckney": 47,
+    "George Clinton": 6
+   },
+   "vice_president_votes": {
+    "George Clinton": 113,
+    "Rufus King": 47,
+    "John Langdon": 9,
+    "James Madison": 3,
+    "James Monroe": 3
+   },
+   "president": "James Madison",
+   "how": "electors",
+   "vice_president": "George Clinton",
+   "vice_president_how": "electors",
+   "notes": [
+    "One Kentucky elector did not vote."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1808",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1812",
+   "rule": "am12",
+   "electors_appointed": 218,
+   "electors_appointed_confirmed": false,
+   "electors_voting": 217,
+   "source_majority_needed": 109,
+   "president_votes": {
+    "James Madison": 128,
+    "DeWitt Clinton": 89
+   },
+   "electors_appointed_alt": [
+    217
+   ],
+   "vice_president_votes": {
+    "Elbridge Gerry": 131,
+    "Jared Ingersoll": 86
+   },
+   "president": "James Madison",
+   "how": "electors",
+   "vice_president": "Elbridge Gerry",
+   "vice_president_how": "electors",
+   "notes": [
+    "archives.gov gives 217 as the total. Wikipedia has a footnote that one Ohio elector did not vote, which gives 218 appointed. The number 218 is derived and marked unconfirmed."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1812",
+    "https://en.wikipedia.org/wiki/1812_United_States_presidential_election",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1816",
+   "rule": "am12",
+   "electors_appointed": 221,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 217,
+   "source_majority_needed": 111,
+   "president_votes": {
+    "James Monroe": 183,
+    "Rufus King": 34
+   },
+   "vice_president_votes": {
+    "Daniel D. Tompkins": 183,
+    "John E. Howard": 22,
+    "James Ross": 5,
+    "John Marshall": 4,
+    "Robert G. Harper": 3
+   },
+   "president": "James Monroe",
+   "how": "electors",
+   "vice_president": "Daniel D. Tompkins",
+   "vice_president_how": "electors",
+   "notes": [
+    "One Delaware elector and three Maryland electors did not vote."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1816",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1820",
+   "rule": "am12",
+   "electors_appointed": 235,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 232,
+   "source_majority_needed": 118,
+   "president_votes": {
+    "James Monroe": 231,
+    "John Quincy Adams": 1
+   },
+   "vice_president_votes": {
+    "Daniel D. Tompkins": 218,
+    "Richard Stockton": 8,
+    "Daniel Rodney": 4,
+    "Robert G. Harper": 1,
+    "Richard Rush": 1
+   },
+   "president": "James Monroe",
+   "how": "electors",
+   "vice_president": "Daniel D. Tompkins",
+   "vice_president_how": "electors",
+   "notes": [
+    "Three electors (Mississippi, Pennsylvania, Tennessee) died before the vote: 235 appointed, 232 voted."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1820",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1824",
+   "rule": "am12",
+   "electors_appointed": 261,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 261,
+   "source_majority_needed": 131,
+   "president_votes": {
+    "Andrew Jackson": 99,
+    "John Quincy Adams": 84,
+    "William H. Crawford": 41,
+    "Henry Clay": 37
+   },
+   "vice_president_votes": {
+    "John C. Calhoun": 182,
+    "Nathan Sanford": 30,
+    "Nathaniel Macon": 24,
+    "Andrew Jackson": 13,
+    "Martin Van Buren": 9,
+    "Henry Clay": 2
+   },
+   "president": "John Quincy Adams",
+   "how": "house",
+   "vice_president": "John C. Calhoun",
+   "vice_president_how": "electors",
+   "notes": [
+    "No person had a majority (131). The House chose from the three highest: Adams 13 States, Jackson 7, Crawford 4 (24 States, 13 needed).",
+    "The Vice President votes on the source page sum to 260, one less than 261."
+   ],
+   "explain": "No majority of the electors. The 12th Amendment sends the choice to the House, among the three highest. Clay was fourth and thus not eligible. The House chose the person who was second in electoral votes.",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1824",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1828",
+   "rule": "am12",
+   "electors_appointed": 261,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 261,
+   "source_majority_needed": 131,
+   "president_votes": {
+    "Andrew Jackson": 178,
+    "John Quincy Adams": 83
+   },
+   "vice_president_votes": {
+    "John C. Calhoun": 171,
+    "Richard Rush": 83,
+    "William Smith": 7
+   },
+   "president": "Andrew Jackson",
+   "how": "electors",
+   "vice_president": "John C. Calhoun",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1828",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1832",
+   "rule": "am12",
+   "electors_appointed": 288,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 286,
+   "source_majority_needed": 144,
+   "president_votes": {
+    "Andrew Jackson": 219,
+    "Henry Clay": 49,
+    "John Floyd": 11,
+    "William Wirt": 7
+   },
+   "vice_president_votes": {
+    "Martin Van Buren": 189,
+    "John Sergeant": 49,
+    "William Wilkins": 30,
+    "Henry Lee": 11,
+    "Amos Ellmaker": 7
+   },
+   "president": "Andrew Jackson",
+   "how": "electors",
+   "vice_president": "Martin Van Buren",
+   "vice_president_how": "electors",
+   "notes": [
+    "Two Maryland electors did not vote: 288 appointed, 286 voted."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1832",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1836",
+   "rule": "am12",
+   "electors_appointed": 294,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 294,
+   "source_majority_needed": 148,
+   "president_votes": {
+    "Martin Van Buren": 170,
+    "William Henry Harrison": 73,
+    "Hugh L. White": 26,
+    "Daniel Webster": 14,
+    "Willie P. Mangum": 11
+   },
+   "vice_president_votes": {
+    "Richard M. Johnson": 147,
+    "Francis Granger": 77,
+    "John Tyler": 47,
+    "William Smith": 23
+   },
+   "president": "Martin Van Buren",
+   "how": "electors",
+   "vice_president": "Richard M. Johnson",
+   "vice_president_how": "senate",
+   "notes": [
+    "Johnson had 147 votes for Vice President, one less than the majority of 148. The Senate chose between the two highest: Johnson 33, Granger 16."
+   ],
+   "explain": "No majority for Vice President. The 12th Amendment sends the choice to the Senate, between the two highest. This is the only time.",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1836",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1840",
+   "rule": "am12",
+   "electors_appointed": 294,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 294,
+   "source_majority_needed": 148,
+   "president_votes": {
+    "William Henry Harrison": 234,
+    "Martin Van Buren": 60
+   },
+   "vice_president_votes": {
+    "John Tyler": 234,
+    "Richard M. Johnson": 48,
+    "Littleton W. Tazewell": 11,
+    "James K. Polk": 1
+   },
+   "president": "William Henry Harrison",
+   "how": "electors",
+   "vice_president": "John Tyler",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1840",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1844",
+   "rule": "am12",
+   "electors_appointed": 275,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 275,
+   "source_majority_needed": 138,
+   "president_votes": {
+    "James K. Polk": 170,
+    "Henry Clay": 105
+   },
+   "vice_president_votes": {
+    "George M. Dallas": 170,
+    "Theodore Frelinghuysen": 105
+   },
+   "president": "James K. Polk",
+   "how": "electors",
+   "vice_president": "George M. Dallas",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1844",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1848",
+   "rule": "am12",
+   "electors_appointed": 290,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 290,
+   "source_majority_needed": 146,
+   "president_votes": {
+    "Zachary Taylor": 163,
+    "Lewis Cass": 127
+   },
+   "vice_president_votes": {
+    "Millard Fillmore": 163,
+    "William O. Butler": 127
+   },
+   "president": "Zachary Taylor",
+   "how": "electors",
+   "vice_president": "Millard Fillmore",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1848",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1852",
+   "rule": "am12",
+   "electors_appointed": 296,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 296,
+   "source_majority_needed": 149,
+   "president_votes": {
+    "Franklin Pierce": 254,
+    "Winfield Scott": 42
+   },
+   "vice_president_votes": {
+    "William R. King": 254,
+    "William A. Graham": 42
+   },
+   "president": "Franklin Pierce",
+   "how": "electors",
+   "vice_president": "William R. King",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1852",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1856",
+   "rule": "am12",
+   "electors_appointed": 296,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 296,
+   "source_majority_needed": 149,
+   "president_votes": {
+    "James Buchanan": 174,
+    "John C. Fremont": 114,
+    "Millard Fillmore": 8
+   },
+   "vice_president_votes": {
+    "John C. Breckinridge": 174,
+    "William L. Dayton": 114,
+    "Andrew J. Donelson": 8
+   },
+   "president": "James Buchanan",
+   "how": "electors",
+   "vice_president": "John C. Breckinridge",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1856",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1860",
+   "rule": "am12",
+   "electors_appointed": 303,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 303,
+   "source_majority_needed": 152,
+   "president_votes": {
+    "Abraham Lincoln": 180,
+    "John C. Breckinridge": 72,
+    "John Bell": 39,
+    "Stephen A. Douglas": 12
+   },
+   "vice_president_votes": {
+    "Hannibal Hamlin": 180,
+    "Joseph Lane": 72,
+    "Edward Everett": 39,
+    "Herschel V. Johnson": 12
+   },
+   "president": "Abraham Lincoln",
+   "how": "electors",
+   "vice_president": "Hannibal Hamlin",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1860",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1864",
+   "rule": "am12",
+   "electors_appointed": 234,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 233,
+   "source_majority_needed": 117,
+   "president_votes": {
+    "Abraham Lincoln": 212,
+    "George B. McClellan": 21
+   },
+   "vice_president_votes": {
+    "Andrew Johnson": 212,
+    "George H. Pendleton": 21
+   },
+   "president": "Abraham Lincoln",
+   "how": "electors",
+   "vice_president": "Andrew Johnson",
+   "vice_president_how": "electors",
+   "notes": [
+    "Eleven States that had seceded appointed no electors. One Nevada elector did not vote: 234 appointed, 233 voted."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1864",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1868",
+   "rule": "am12",
+   "electors_appointed": 294,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 294,
+   "source_majority_needed": 148,
+   "president_votes": {
+    "Ulysses S. Grant": 214,
+    "Horatio Seymour": 80
+   },
+   "electors_appointed_alt": [
+    285
+   ],
+   "vice_president_votes": {
+    "Schuyler Colfax": 214,
+    "Francis P. Blair Jr.": 80
+   },
+   "president": "Ulysses S. Grant",
+   "how": "electors",
+   "vice_president": "Schuyler Colfax",
+   "vice_president_how": "electors",
+   "notes": [
+    "Mississippi, Texas and Virginia were not yet readmitted and did not take part. The two Houses did not agree whether to count the 9 votes of Georgia; the result was announced both ways (294 with Georgia, 285 without)."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1868",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1872",
+   "rule": "am12",
+   "electors_appointed": 366,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 352,
+   "source_majority_needed": 177,
+   "president_votes": {
+    "Ulysses S. Grant": 286,
+    "Thomas A. Hendricks": 42,
+    "B. Gratz Brown": 18,
+    "Horace Greeley": 3,
+    "Charles J. Jenkins": 2,
+    "David Davis": 1
+   },
+   "president_votes_counted": {
+    "Ulysses S. Grant": 286,
+    "Thomas A. Hendricks": 42,
+    "B. Gratz Brown": 18,
+    "Charles J. Jenkins": 2,
+    "David Davis": 1
+   },
+   "electors_appointed_alt": [
+    352,
+    349
+   ],
+   "vice_president_votes": {
+    "Henry Wilson": 286,
+    "B. Gratz Brown": 47,
+    "Alfred H. Colquitt": 5,
+    "George W. Julian": 5,
+    "Thomas E. Bramlette": 3,
+    "John M. Palmer": 3,
+    "Nathaniel P. Banks": 1,
+    "William S. Groesbeck": 1,
+    "Willis B. Machen": 1
+   },
+   "president": "Ulysses S. Grant",
+   "how": "electors",
+   "vice_president": "Henry Wilson",
+   "vice_president_how": "electors",
+   "notes": [
+    "Horace Greeley died on 29 November 1872, after the popular vote and before the electors met. His electors voted for four other persons; three Georgia electors voted for Greeley, and Congress did not count those three votes.",
+    "Congress did not count the votes of Arkansas (6) and Louisiana (8). The State table has 366 electors; 352 votes were accepted for Vice President and 349 for President."
+   ],
+   "explain": "A candidate died before the electors voted. The text has no rule for that case (the 20th Amendment, Section 4, later let Congress make one for the House stage only). The source gives 177 as the majority (of 352). A majority of 366 is 184. Grant had 286, so the outcome is the same for each count.",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1872",
+    "https://en.wikipedia.org/wiki/1872_United_States_presidential_election",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1876",
+   "rule": "am12",
+   "electors_appointed": 369,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 369,
+   "source_majority_needed": 185,
+   "president_votes": {
+    "Rutherford B. Hayes": 185,
+    "Samuel J. Tilden": 184
+   },
+   "vice_president_votes": {
+    "William A. Wheeler": 185,
+    "Thomas A. Hendricks": 184
+   },
+   "president": "Rutherford B. Hayes",
+   "how": "electors",
+   "vice_president": "William A. Wheeler",
+   "vice_president_how": "electors",
+   "notes": [
+    "The votes of Florida, Louisiana, Oregon and South Carolina were disputed (more than one return). Congress made an Electoral Commission by statute; its decisions gave all disputed votes to Hayes: 185 to 184."
+   ],
+   "explain": "The model takes the counted votes as input: 185 is a majority of 369 by one vote. The dispute was about which returns to count. The text says only that 'the votes shall then be counted'; it does not say who decides between two returns. The model does not decide that question.",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1876",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1880",
+   "rule": "am12",
+   "electors_appointed": 369,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 369,
+   "source_majority_needed": 185,
+   "president_votes": {
+    "James A. Garfield": 214,
+    "Winfield S. Hancock": 155
+   },
+   "vice_president_votes": {
+    "Chester A. Arthur": 214,
+    "William H. English": 155
+   },
+   "president": "James A. Garfield",
+   "how": "electors",
+   "vice_president": "Chester A. Arthur",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1880",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1884",
+   "rule": "am12",
+   "electors_appointed": 401,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 401,
+   "source_majority_needed": 201,
+   "president_votes": {
+    "Grover Cleveland": 219,
+    "James G. Blaine": 182
+   },
+   "vice_president_votes": {
+    "Thomas A. Hendricks": 219,
+    "John A. Logan": 182
+   },
+   "president": "Grover Cleveland",
+   "how": "electors",
+   "vice_president": "Thomas A. Hendricks",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1884",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1888",
+   "rule": "am12",
+   "electors_appointed": 401,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 401,
+   "source_majority_needed": 201,
+   "president_votes": {
+    "Benjamin Harrison": 233,
+    "Grover Cleveland": 168
+   },
+   "vice_president_votes": {
+    "Levi P. Morton": 233,
+    "Allen G. Thurman": 168
+   },
+   "president": "Benjamin Harrison",
+   "how": "electors",
+   "vice_president": "Levi P. Morton",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1888",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1892",
+   "rule": "am12",
+   "electors_appointed": 444,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 444,
+   "source_majority_needed": 223,
+   "president_votes": {
+    "Grover Cleveland": 277,
+    "Benjamin Harrison": 145,
+    "James B. Weaver": 22
+   },
+   "vice_president_votes": {
+    "Adlai E. Stevenson": 277,
+    "Whitelaw Reid": 145,
+    "James G. Field": 22
+   },
+   "president": "Grover Cleveland",
+   "how": "electors",
+   "vice_president": "Adlai E. Stevenson",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1892",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1896",
+   "rule": "am12",
+   "electors_appointed": 447,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 447,
+   "source_majority_needed": 224,
+   "president_votes": {
+    "William McKinley": 271,
+    "William J. Bryan": 176
+   },
+   "vice_president_votes": {
+    "Garret A. Hobart": 271,
+    "Arthur Sewall": 149,
+    "Thomas E. Watson": 27
+   },
+   "president": "William McKinley",
+   "how": "electors",
+   "vice_president": "Garret A. Hobart",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1896",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1900",
+   "rule": "am12",
+   "electors_appointed": 447,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 447,
+   "source_majority_needed": 224,
+   "president_votes": {
+    "William McKinley": 292,
+    "William J. Bryan": 155
+   },
+   "vice_president_votes": {
+    "Theodore Roosevelt": 292,
+    "Adlai E. Stevenson": 155
+   },
+   "president": "William McKinley",
+   "how": "electors",
+   "vice_president": "Theodore Roosevelt",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1900",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1904",
+   "rule": "am12",
+   "electors_appointed": 476,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 476,
+   "source_majority_needed": 239,
+   "president_votes": {
+    "Theodore Roosevelt": 336,
+    "Alton B. Parker": 140
+   },
+   "vice_president_votes": {
+    "Charles W. Fairbanks": 336,
+    "Henry G. Davis": 140
+   },
+   "president": "Theodore Roosevelt",
+   "how": "electors",
+   "vice_president": "Charles W. Fairbanks",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1904",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1908",
+   "rule": "am12",
+   "electors_appointed": 483,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 483,
+   "source_majority_needed": 242,
+   "president_votes": {
+    "William Howard Taft": 321,
+    "William J. Bryan": 162
+   },
+   "vice_president_votes": {
+    "James S. Sherman": 321,
+    "John W. Kern": 162
+   },
+   "president": "William Howard Taft",
+   "how": "electors",
+   "vice_president": "James S. Sherman",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1908",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1912",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Woodrow Wilson": 435,
+    "Theodore Roosevelt": 88,
+    "William Howard Taft": 8
+   },
+   "vice_president_votes": {
+    "Thomas R. Marshall": 435,
+    "Hiram W. Johnson": 88,
+    "Nicholas M. Butler": 8
+   },
+   "president": "Woodrow Wilson",
+   "how": "electors",
+   "vice_president": "Thomas R. Marshall",
+   "vice_president_how": "electors",
+   "notes": [
+    "Vice President James S. Sherman, a candidate, died on 30 October 1912. The 8 electors of his ticket voted for Nicholas M. Butler."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1912",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1916",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Woodrow Wilson": 277,
+    "Charles E. Hughes": 254
+   },
+   "vice_president_votes": {
+    "Thomas R. Marshall": 277,
+    "Charles W. Fairbanks": 254
+   },
+   "president": "Woodrow Wilson",
+   "how": "electors",
+   "vice_president": "Thomas R. Marshall",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1916",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1920",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Warren G. Harding": 404,
+    "James M. Cox": 127
+   },
+   "vice_president_votes": {
+    "Calvin Coolidge": 404,
+    "Franklin D. Roosevelt": 127
+   },
+   "president": "Warren G. Harding",
+   "how": "electors",
+   "vice_president": "Calvin Coolidge",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1920",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1924",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Calvin Coolidge": 382,
+    "John W. Davis": 136,
+    "Robert M. La Follette": 13
+   },
+   "vice_president_votes": {
+    "Charles G. Dawes": 382,
+    "Charles W. Bryan": 136,
+    "Burton K. Wheeler": 13
+   },
+   "president": "Calvin Coolidge",
+   "how": "electors",
+   "vice_president": "Charles G. Dawes",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1924",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1928",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Herbert Hoover": 444,
+    "Alfred E. Smith": 87
+   },
+   "vice_president_votes": {
+    "Charles Curtis": 444,
+    "Joseph T. Robinson": 87
+   },
+   "president": "Herbert Hoover",
+   "how": "electors",
+   "vice_president": "Charles Curtis",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1928",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1932",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Franklin D. Roosevelt": 472,
+    "Herbert Hoover": 59
+   },
+   "vice_president_votes": {
+    "John N. Garner": 472,
+    "Charles Curtis": 59
+   },
+   "president": "Franklin D. Roosevelt",
+   "how": "electors",
+   "vice_president": "John N. Garner",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1932",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1936",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Franklin D. Roosevelt": 523,
+    "Alfred M. Landon": 8
+   },
+   "vice_president_votes": {
+    "John N. Garner": 523,
+    "Frank Knox": 8
+   },
+   "president": "Franklin D. Roosevelt",
+   "how": "electors",
+   "vice_president": "John N. Garner",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1936",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1940",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Franklin D. Roosevelt": 449,
+    "Wendell L. Willkie": 82
+   },
+   "vice_president_votes": {
+    "Henry A. Wallace": 449,
+    "Charles L. McNary": 82
+   },
+   "president": "Franklin D. Roosevelt",
+   "how": "electors",
+   "vice_president": "Henry A. Wallace",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1940",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1944",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Franklin D. Roosevelt": 432,
+    "Thomas E. Dewey": 99
+   },
+   "vice_president_votes": {
+    "Harry S. Truman": 432,
+    "John W. Bricker": 99
+   },
+   "president": "Franklin D. Roosevelt",
+   "how": "electors",
+   "vice_president": "Harry S. Truman",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1944",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1948",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Harry S. Truman": 303,
+    "Thomas E. Dewey": 189,
+    "Strom Thurmond": 39
+   },
+   "vice_president_votes": {
+    "Alben W. Barkley": 303,
+    "Earl Warren": 189,
+    "Fielding L. Wright": 39
+   },
+   "president": "Harry S. Truman",
+   "how": "electors",
+   "vice_president": "Alben W. Barkley",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1948",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1952",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Dwight D. Eisenhower": 442,
+    "Adlai Stevenson": 89
+   },
+   "vice_president_votes": {
+    "Richard Nixon": 442,
+    "John Sparkman": 89
+   },
+   "president": "Dwight D. Eisenhower",
+   "how": "electors",
+   "vice_president": "Richard Nixon",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1952",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1956",
+   "rule": "am12",
+   "electors_appointed": 531,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 531,
+   "source_majority_needed": 266,
+   "president_votes": {
+    "Dwight D. Eisenhower": 457,
+    "Adlai Stevenson": 73,
+    "Walter B. Jones": 1
+   },
+   "vice_president_votes": {
+    "Richard Nixon": 457,
+    "Estes Kefauver": 73,
+    "Herman Talmadge": 1
+   },
+   "president": "Dwight D. Eisenhower",
+   "how": "electors",
+   "vice_president": "Richard Nixon",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1956",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1960",
+   "rule": "am12",
+   "electors_appointed": 537,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 537,
+   "source_majority_needed": 269,
+   "president_votes": {
+    "John F. Kennedy": 303,
+    "Richard Nixon": 219,
+    "Harry F. Byrd": 15
+   },
+   "vice_president_votes": {
+    "Lyndon B. Johnson": 303,
+    "Henry Cabot Lodge": 219,
+    "Strom Thurmond": 14,
+    "Barry Goldwater": 1
+   },
+   "president": "John F. Kennedy",
+   "how": "electors",
+   "vice_president": "Lyndon B. Johnson",
+   "vice_president_how": "electors",
+   "notes": [
+    "537 electors: Alaska and Hawaii were new States and the House had 437 members for a time; the 23rd Amendment was not yet in force. Hawaii sent two returns; Congress counted the Democratic one."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/1960",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1964",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Lyndon B. Johnson": 486,
+    "Barry Goldwater": 52
+   },
+   "vice_president_votes": {
+    "Hubert H. Humphrey": 486,
+    "William E. Miller": 52
+   },
+   "president": "Lyndon B. Johnson",
+   "how": "electors",
+   "vice_president": "Hubert H. Humphrey",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1964",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1968",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Richard Nixon": 301,
+    "Hubert H. Humphrey": 191,
+    "George C. Wallace": 46
+   },
+   "vice_president_votes": {
+    "Spiro T. Agnew": 301,
+    "Edmund Muskie": 191,
+    "Curtis E. LeMay": 46
+   },
+   "president": "Richard Nixon",
+   "how": "electors",
+   "vice_president": "Spiro T. Agnew",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1968",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1972",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Richard Nixon": 520,
+    "George S. McGovern": 17,
+    "John Hospers": 1
+   },
+   "vice_president_votes": {
+    "Spiro T. Agnew": 520,
+    "R. Sargent Shriver": 17,
+    "Theodora Nathan": 1
+   },
+   "president": "Richard Nixon",
+   "how": "electors",
+   "vice_president": "Spiro T. Agnew",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1972",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1976",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Jimmy Carter": 297,
+    "Gerald Ford": 240,
+    "Ronald Reagan": 1
+   },
+   "vice_president_votes": {
+    "Walter F. Mondale": 297,
+    "Robert Dole": 241
+   },
+   "president": "Jimmy Carter",
+   "how": "electors",
+   "vice_president": "Walter F. Mondale",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1976",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1980",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Ronald Reagan": 489,
+    "Jimmy Carter": 49
+   },
+   "vice_president_votes": {
+    "George H. W. Bush": 489,
+    "Walter F. Mondale": 49
+   },
+   "president": "Ronald Reagan",
+   "how": "electors",
+   "vice_president": "George H. W. Bush",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1980",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1984",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Ronald Reagan": 525,
+    "Walter F. Mondale": 13
+   },
+   "vice_president_votes": {
+    "George H. W. Bush": 525,
+    "Geraldine A. Ferraro": 13
+   },
+   "president": "Ronald Reagan",
+   "how": "electors",
+   "vice_president": "George H. W. Bush",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1984",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1988",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "George H. W. Bush": 426,
+    "Michael S. Dukakis": 111,
+    "Lloyd Bentsen": 1
+   },
+   "vice_president_votes": {
+    "Dan Quayle": 426,
+    "Lloyd Bentsen": 111,
+    "Michael S. Dukakis": 1
+   },
+   "president": "George H. W. Bush",
+   "how": "electors",
+   "vice_president": "Dan Quayle",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1988",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1992",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Bill Clinton": 370,
+    "George H. W. Bush": 168
+   },
+   "vice_president_votes": {
+    "Al Gore": 370,
+    "Dan Quayle": 168
+   },
+   "president": "Bill Clinton",
+   "how": "electors",
+   "vice_president": "Al Gore",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1992",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "1996",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Bill Clinton": 379,
+    "Bob Dole": 159
+   },
+   "vice_president_votes": {
+    "Al Gore": 379,
+    "Jack Kemp": 159
+   },
+   "president": "Bill Clinton",
+   "how": "electors",
+   "vice_president": "Al Gore",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/1996",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "2000",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 537,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "George W. Bush": 271,
+    "Al Gore": 266
+   },
+   "vice_president_votes": {
+    "Dick Cheney": 271,
+    "Joseph Lieberman": 266
+   },
+   "president": "George W. Bush",
+   "how": "electors",
+   "vice_president": "Dick Cheney",
+   "vice_president_how": "electors",
+   "notes": [
+    "One District of Columbia elector cast a blank ballot: 538 appointed, 537 voted."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/2000",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "2004",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "George W. Bush": 286,
+    "John F. Kerry": 251,
+    "John Edwards": 1
+   },
+   "vice_president_votes": {
+    "Dick Cheney": 286,
+    "John Edwards": 252
+   },
+   "president": "George W. Bush",
+   "how": "electors",
+   "vice_president": "Dick Cheney",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/2004",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "2008",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Barack Obama": 365,
+    "John McCain": 173
+   },
+   "vice_president_votes": {
+    "Joe Biden": 365,
+    "Sarah Palin": 173
+   },
+   "president": "Barack Obama",
+   "how": "electors",
+   "vice_president": "Joe Biden",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/2008",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "2012",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Barack Obama": 332,
+    "Mitt Romney": 206
+   },
+   "vice_president_votes": {
+    "Joe Biden": 332,
+    "Paul Ryan": 206
+   },
+   "president": "Barack Obama",
+   "how": "electors",
+   "vice_president": "Joe Biden",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/2012",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "2016",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Donald Trump": 304,
+    "Hillary Clinton": 227,
+    "Colin Powell": 3,
+    "Bernie Sanders": 1,
+    "Ron Paul": 1,
+    "John Kasich": 1,
+    "Faith Spotted Eagle": 1
+   },
+   "vice_president_votes": {
+    "Mike Pence": 305,
+    "Tim Kaine": 227,
+    "Elizabeth Warren": 2,
+    "Carly Fiorina": 1,
+    "Susan Collins": 1,
+    "Maria Cantwell": 1,
+    "Winona LaDuke": 1
+   },
+   "president": "Donald Trump",
+   "how": "electors",
+   "vice_president": "Mike Pence",
+   "vice_president_how": "electors",
+   "notes": [
+    "Seven electors voted for a person other than the candidate of their party for President."
+   ],
+   "sources": [
+    "https://www.archives.gov/electoral-college/2016",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "2020",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Joe Biden": 306,
+    "Donald Trump": 232
+   },
+   "vice_president_votes": {
+    "Kamala Harris": 306,
+    "Mike Pence": 232
+   },
+   "president": "Joe Biden",
+   "how": "electors",
+   "vice_president": "Kamala Harris",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/2020",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  },
+  {
+   "year": "2024",
+   "rule": "am12",
+   "electors_appointed": 538,
+   "electors_appointed_confirmed": true,
+   "electors_voting": 538,
+   "source_majority_needed": 270,
+   "president_votes": {
+    "Donald Trump": 312,
+    "Kamala Harris": 226
+   },
+   "vice_president_votes": {
+    "JD Vance": 312,
+    "Tim Walz": 226
+   },
+   "president": "Donald Trump",
+   "how": "electors",
+   "vice_president": "JD Vance",
+   "vice_president_how": "electors",
+   "sources": [
+    "https://www.archives.gov/electoral-college/2024",
+    "https://en.wikipedia.org/wiki/List_of_United_States_presidential_elections_by_Electoral_College_margin"
+   ],
+   "confirmed": true
+  }
+ ]
+}

@@ -1,0 +1,996 @@
+{
+ "note": "Ratification of the 27 amendments and the six proposals that Congress sent to the States without ratification. Dates and the completing State: GPO Constitution Annotated 1992 (ratification footnotes), checked against the Wikipedia list and CRS report 97-922 (all fetched 2026-12-11 with WebFetch). 'needed' is three fourths of the States, rounded up. 'ratified_at_completion' is the count that completed ratification on the official date. 'ratified_before_completion_day' and 'ratified_by_end_of_completion_day' are given only where an ordered list in a source confirms them. 'explain' records why an amendment is listed as a finding.",
+ "sources": [
+  "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+  "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+  "https://www.everycrsreport.com/reports/97-922.html",
+  "https://en.wikipedia.org/wiki/List_of_U.S._states_by_date_of_admission_to_the_Union"
+ ],
+ "admissions_source": "https://en.wikipedia.org/wiki/List_of_U.S._states_by_date_of_admission_to_the_Union",
+ "admissions": [
+  {
+   "state": "Delaware",
+   "date": "1787-12-07"
+  },
+  {
+   "state": "Pennsylvania",
+   "date": "1787-12-12"
+  },
+  {
+   "state": "New Jersey",
+   "date": "1787-12-18"
+  },
+  {
+   "state": "Georgia",
+   "date": "1788-01-02"
+  },
+  {
+   "state": "Connecticut",
+   "date": "1788-01-09"
+  },
+  {
+   "state": "Massachusetts",
+   "date": "1788-02-06"
+  },
+  {
+   "state": "Maryland",
+   "date": "1788-04-28"
+  },
+  {
+   "state": "South Carolina",
+   "date": "1788-05-23"
+  },
+  {
+   "state": "New Hampshire",
+   "date": "1788-06-21"
+  },
+  {
+   "state": "Virginia",
+   "date": "1788-06-25"
+  },
+  {
+   "state": "New York",
+   "date": "1788-07-26"
+  },
+  {
+   "state": "North Carolina",
+   "date": "1789-11-21"
+  },
+  {
+   "state": "Rhode Island",
+   "date": "1790-05-29"
+  },
+  {
+   "state": "Vermont",
+   "date": "1791-03-04"
+  },
+  {
+   "state": "Kentucky",
+   "date": "1792-06-01"
+  },
+  {
+   "state": "Tennessee",
+   "date": "1796-06-01"
+  },
+  {
+   "state": "Ohio",
+   "date": "1803-03-01"
+  },
+  {
+   "state": "Louisiana",
+   "date": "1812-04-30"
+  },
+  {
+   "state": "Indiana",
+   "date": "1816-12-11"
+  },
+  {
+   "state": "Mississippi",
+   "date": "1817-12-10"
+  },
+  {
+   "state": "Illinois",
+   "date": "1818-12-03"
+  },
+  {
+   "state": "Alabama",
+   "date": "1819-12-14"
+  },
+  {
+   "state": "Maine",
+   "date": "1820-03-15"
+  },
+  {
+   "state": "Missouri",
+   "date": "1821-08-10"
+  },
+  {
+   "state": "Arkansas",
+   "date": "1836-06-15"
+  },
+  {
+   "state": "Michigan",
+   "date": "1837-01-26"
+  },
+  {
+   "state": "Florida",
+   "date": "1845-03-03"
+  },
+  {
+   "state": "Texas",
+   "date": "1845-12-29"
+  },
+  {
+   "state": "Iowa",
+   "date": "1846-12-28"
+  },
+  {
+   "state": "Wisconsin",
+   "date": "1848-05-29"
+  },
+  {
+   "state": "California",
+   "date": "1850-09-09"
+  },
+  {
+   "state": "Minnesota",
+   "date": "1858-05-11"
+  },
+  {
+   "state": "Oregon",
+   "date": "1859-02-14"
+  },
+  {
+   "state": "Kansas",
+   "date": "1861-01-29"
+  },
+  {
+   "state": "West Virginia",
+   "date": "1863-06-20"
+  },
+  {
+   "state": "Nevada",
+   "date": "1864-10-31"
+  },
+  {
+   "state": "Nebraska",
+   "date": "1867-03-01"
+  },
+  {
+   "state": "Colorado",
+   "date": "1876-08-01"
+  },
+  {
+   "state": "North Dakota",
+   "date": "1889-11-02"
+  },
+  {
+   "state": "South Dakota",
+   "date": "1889-11-02"
+  },
+  {
+   "state": "Montana",
+   "date": "1889-11-08"
+  },
+  {
+   "state": "Washington",
+   "date": "1889-11-11"
+  },
+  {
+   "state": "Idaho",
+   "date": "1890-07-03"
+  },
+  {
+   "state": "Wyoming",
+   "date": "1890-07-10"
+  },
+  {
+   "state": "Utah",
+   "date": "1896-01-04"
+  },
+  {
+   "state": "Oklahoma",
+   "date": "1907-11-16"
+  },
+  {
+   "state": "New Mexico",
+   "date": "1912-01-06"
+  },
+  {
+   "state": "Arizona",
+   "date": "1912-02-14"
+  },
+  {
+   "state": "Alaska",
+   "date": "1959-01-03"
+  },
+  {
+   "state": "Hawaii",
+   "date": "1959-08-21"
+  }
+ ],
+ "amendments": [
+  {
+   "amendment": 1,
+   "proposed": "1789-09-25",
+   "completed": "1791-12-15",
+   "states_in_union": 14,
+   "needed": 11,
+   "ratified_at_completion": 11,
+   "completing_state": "Virginia",
+   "ratified_before_completion_day": 10,
+   "ratified_by_end_of_completion_day": 11,
+   "notes": [
+    "Connecticut, Georgia and Massachusetts ratified in 1939."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 2,
+   "proposed": "1789-09-25",
+   "completed": "1791-12-15",
+   "states_in_union": 14,
+   "needed": 11,
+   "ratified_at_completion": 11,
+   "completing_state": "Virginia",
+   "ratified_before_completion_day": 10,
+   "ratified_by_end_of_completion_day": 11,
+   "notes": [
+    "Connecticut, Georgia and Massachusetts ratified in 1939."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 3,
+   "proposed": "1789-09-25",
+   "completed": "1791-12-15",
+   "states_in_union": 14,
+   "needed": 11,
+   "ratified_at_completion": 11,
+   "completing_state": "Virginia",
+   "ratified_before_completion_day": 10,
+   "ratified_by_end_of_completion_day": 11,
+   "notes": [
+    "Connecticut, Georgia and Massachusetts ratified in 1939."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 4,
+   "proposed": "1789-09-25",
+   "completed": "1791-12-15",
+   "states_in_union": 14,
+   "needed": 11,
+   "ratified_at_completion": 11,
+   "completing_state": "Virginia",
+   "ratified_before_completion_day": 10,
+   "ratified_by_end_of_completion_day": 11,
+   "notes": [
+    "Connecticut, Georgia and Massachusetts ratified in 1939."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 5,
+   "proposed": "1789-09-25",
+   "completed": "1791-12-15",
+   "states_in_union": 14,
+   "needed": 11,
+   "ratified_at_completion": 11,
+   "completing_state": "Virginia",
+   "ratified_before_completion_day": 10,
+   "ratified_by_end_of_completion_day": 11,
+   "notes": [
+    "Connecticut, Georgia and Massachusetts ratified in 1939."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 6,
+   "proposed": "1789-09-25",
+   "completed": "1791-12-15",
+   "states_in_union": 14,
+   "needed": 11,
+   "ratified_at_completion": 11,
+   "completing_state": "Virginia",
+   "ratified_before_completion_day": 10,
+   "ratified_by_end_of_completion_day": 11,
+   "notes": [
+    "Connecticut, Georgia and Massachusetts ratified in 1939."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 7,
+   "proposed": "1789-09-25",
+   "completed": "1791-12-15",
+   "states_in_union": 14,
+   "needed": 11,
+   "ratified_at_completion": 11,
+   "completing_state": "Virginia",
+   "ratified_before_completion_day": 10,
+   "ratified_by_end_of_completion_day": 11,
+   "notes": [
+    "Connecticut, Georgia and Massachusetts ratified in 1939."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 8,
+   "proposed": "1789-09-25",
+   "completed": "1791-12-15",
+   "states_in_union": 14,
+   "needed": 11,
+   "ratified_at_completion": 11,
+   "completing_state": "Virginia",
+   "ratified_before_completion_day": 10,
+   "ratified_by_end_of_completion_day": 11,
+   "notes": [
+    "Connecticut, Georgia and Massachusetts ratified in 1939."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 9,
+   "proposed": "1789-09-25",
+   "completed": "1791-12-15",
+   "states_in_union": 14,
+   "needed": 11,
+   "ratified_at_completion": 11,
+   "completing_state": "Virginia",
+   "ratified_before_completion_day": 10,
+   "ratified_by_end_of_completion_day": 11,
+   "notes": [
+    "Connecticut, Georgia and Massachusetts ratified in 1939."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 10,
+   "proposed": "1789-09-25",
+   "completed": "1791-12-15",
+   "states_in_union": 14,
+   "needed": 11,
+   "ratified_at_completion": 11,
+   "completing_state": "Virginia",
+   "ratified_before_completion_day": 10,
+   "ratified_by_end_of_completion_day": 11,
+   "notes": [
+    "Connecticut, Georgia and Massachusetts ratified in 1939."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 11,
+   "proposed": "1794-03-04",
+   "completed": "1795-02-07",
+   "states_in_union": 15,
+   "needed": 12,
+   "ratified_at_completion": 12,
+   "completing_state": "North Carolina",
+   "ratified_before_completion_day": 11,
+   "ratified_by_end_of_completion_day": 12,
+   "notes": [
+    "The President told Congress of the ratification on 8 January 1798."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 12,
+   "proposed": "1803-12-09",
+   "completed": "1804-06-15",
+   "states_in_union": 17,
+   "needed": 13,
+   "ratified_at_completion": 13,
+   "completing_state": "New Hampshire",
+   "ratified_before_completion_day": 12,
+   "ratified_by_end_of_completion_day": 13,
+   "notes": [
+    "The governor of New Hampshire vetoed the act of ratification. If that veto counted, Tennessee (27 July 1804) was the thirteenth State. Delaware and Connecticut rejected the amendment."
+   ],
+   "explain": "The completion date depends on whether a governor can veto a ratification. Article V says 'ratified by the Legislatures'. The usual date, 15 June 1804, takes the New Hampshire legislature's act as enough.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 13,
+   "proposed": "1865-01-31",
+   "completed": "1865-12-06",
+   "states_in_union": 36,
+   "needed": 27,
+   "ratified_at_completion": 27,
+   "completing_state": "Georgia",
+   "ratified_before_completion_day": 26,
+   "ratified_by_end_of_completion_day": 27,
+   "notes": [
+    "The 36 States include the States that had seceded; ratifications of those States were counted."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 14,
+   "proposed": "1866-06-13",
+   "completed": "1868-07-09",
+   "states_in_union": 37,
+   "needed": 28,
+   "ratified_at_completion": 28,
+   "completing_state": "South Carolina",
+   "states_on_completion_day": [
+    "Louisiana",
+    "South Carolina"
+   ],
+   "ratified_before_completion_day": 26,
+   "ratified_by_end_of_completion_day": 28,
+   "counts": {
+    "with_rescinded_states": 28,
+    "without_rescinded_states": 26,
+    "rescinded_before_completion": [
+     "Ohio (1868-01-13)",
+     "New Jersey (1868)"
+    ],
+    "next_ratifications": [
+     "Alabama 1868-07-13",
+     "Georgia 1868-07-21"
+    ]
+   },
+   "notes": [
+    "Ohio and New Jersey ratified and then voted to rescind before 9 July 1868. With them the count on 9 July 1868 is 28. Without them it is 26, and the 28th State is Georgia on 21 July 1868.",
+    "The Secretary of State certified on 20 July 1868 that the amendment was adopted if the rescissions were not valid, and on 28 July 1868 without that condition. Congress declared it ratified on 21 July 1868."
+   ],
+   "explain": "The date 9 July 1868 counts two States that had voted to take back their ratification. Article V has no words on rescission. Without those two States the threshold of 28 was reached on 21 July 1868.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html",
+    "https://en.wikipedia.org/wiki/Fourteenth_Amendment_to_the_United_States_Constitution"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 15,
+   "proposed": "1869-02-26",
+   "completed": "1870-02-03",
+   "states_in_union": 37,
+   "needed": 28,
+   "ratified_at_completion": 28,
+   "completing_state": "Iowa",
+   "ratified_before_completion_day": 27,
+   "ratified_by_end_of_completion_day": 28,
+   "counts": {
+    "with_rescinded_states": 28,
+    "without_rescinded_states": 27,
+    "rescinded_before_completion": [
+     "New York (1870-01-05)"
+    ],
+    "next_ratifications": [
+     "Nebraska 1870-02-17",
+     "Texas 1870-02-18"
+    ]
+   },
+   "notes": [
+    "New York ratified on 14 April 1869 and voted to rescind on 5 January 1870. With New York, Iowa is the 28th State on 3 February 1870. Without New York, Nebraska is the 28th on 17 February 1870."
+   ],
+   "explain": "The date 3 February 1870 counts one State that had voted to take back its ratification. Article V has no words on rescission.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html",
+    "https://en.wikipedia.org/wiki/Fifteenth_Amendment_to_the_United_States_Constitution"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 16,
+   "proposed": "1909-07-12",
+   "completed": "1913-02-03",
+   "states_in_union": 48,
+   "needed": 36,
+   "ratified_at_completion": 36,
+   "completing_state": "Delaware, Wyoming or New Mexico",
+   "states_on_completion_day": [
+    "Delaware",
+    "Wyoming",
+    "New Mexico"
+   ],
+   "notes": [
+    "Three States ratified on the completion day; the source does not say which was the 36th."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 17,
+   "proposed": "1912-05-13",
+   "completed": "1913-04-08",
+   "states_in_union": 48,
+   "needed": 36,
+   "ratified_at_completion": 36,
+   "completing_state": "Connecticut",
+   "ratified_before_completion_day": 35,
+   "ratified_by_end_of_completion_day": 36,
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 18,
+   "proposed": "1917-12-18",
+   "completed": "1919-01-16",
+   "states_in_union": 48,
+   "needed": 36,
+   "ratified_at_completion": 36,
+   "completing_state": "Nebraska",
+   "states_on_completion_day": [
+    "Nebraska",
+    "North Carolina",
+    "Utah",
+    "Missouri",
+    "Wyoming"
+   ],
+   "deadline_in_text_years": 7,
+   "notes": [
+    "Five States ratified on the completion day. The source says only that the 36th State ratified on that day; Nebraska as the 36th is the usual account and is not confirmed here from a primary source."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 19,
+   "proposed": "1919-06-04",
+   "completed": "1920-08-18",
+   "states_in_union": 48,
+   "needed": 36,
+   "ratified_at_completion": 36,
+   "completing_state": "Tennessee",
+   "ratified_before_completion_day": 35,
+   "ratified_by_end_of_completion_day": 36,
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 20,
+   "proposed": "1932-03-02",
+   "completed": "1933-01-23",
+   "states_in_union": 48,
+   "needed": 36,
+   "ratified_at_completion": 36,
+   "completing_state": "Georgia, Missouri, Ohio or Utah",
+   "states_on_completion_day": [
+    "Georgia",
+    "Missouri",
+    "Ohio",
+    "Utah"
+   ],
+   "deadline_in_text_years": 7,
+   "notes": [
+    "Four States ratified on the completion day; the source does not say which was the 36th."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 21,
+   "proposed": "1933-02-20",
+   "completed": "1933-12-05",
+   "states_in_union": 48,
+   "needed": 36,
+   "ratified_at_completion": 36,
+   "completing_state": "Utah",
+   "states_on_completion_day": [
+    "Ohio",
+    "Pennsylvania",
+    "Utah"
+   ],
+   "ratified_before_completion_day": 33,
+   "ratified_by_end_of_completion_day": 36,
+   "deadline_in_text_years": 7,
+   "notes": [
+    "Ratified by conventions in the States, the only amendment to use that mode. South Carolina's convention rejected it."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 22,
+   "proposed": "1947-03-21",
+   "completed": "1951-02-27",
+   "states_in_union": 48,
+   "needed": 36,
+   "ratified_at_completion": 36,
+   "completing_state": "Minnesota",
+   "proposed_alt": [
+    "1947-03-24"
+   ],
+   "ratified_before_completion_day": 35,
+   "ratified_by_end_of_completion_day": 36,
+   "deadline_in_text_years": 7,
+   "notes": [
+    "Sources give 21 March 1947 (Wikipedia, CRS) and 24 March 1947 (GPO) for the proposal date."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 23,
+   "proposed": "1960-06-16",
+   "completed": "1961-03-29",
+   "states_in_union": 50,
+   "needed": 38,
+   "ratified_at_completion": 38,
+   "completing_state": "Ohio",
+   "proposed_alt": [
+    "1960-06-17"
+   ],
+   "states_on_completion_day": [
+    "Ohio",
+    "Kansas"
+   ],
+   "notes": [
+    "CRS gives 17 June 1960 for the proposal date."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 24,
+   "proposed": "1962-08-27",
+   "completed": "1964-01-23",
+   "states_in_union": 50,
+   "needed": 38,
+   "ratified_at_completion": 38,
+   "completing_state": "South Dakota",
+   "proposed_alt": [
+    "1962-09-14"
+   ],
+   "ratified_before_completion_day": 37,
+   "ratified_by_end_of_completion_day": 38,
+   "notes": [
+    "Sources give 27 August 1962 (CRS) and 14 September 1962 (GPO, Wikipedia) for the proposal date."
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 25,
+   "proposed": "1965-07-06",
+   "completed": "1967-02-10",
+   "states_in_union": 50,
+   "needed": 38,
+   "ratified_at_completion": 38,
+   "completing_state": "Nevada",
+   "states_on_completion_day": [
+    "Minnesota",
+    "Nevada"
+   ],
+   "ratified_before_completion_day": 36,
+   "ratified_by_end_of_completion_day": 38,
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html",
+    "https://en.wikipedia.org/wiki/Twenty-fifth_Amendment_to_the_United_States_Constitution"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 26,
+   "proposed": "1971-03-23",
+   "completed": "1971-07-01",
+   "states_in_union": 50,
+   "needed": 38,
+   "ratified_at_completion": 38,
+   "completing_state": "North Carolina",
+   "states_on_completion_day": [
+    "North Carolina",
+    "Oklahoma"
+   ],
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "amendment": 27,
+   "proposed": "1789-09-25",
+   "completed": "1992-05-07",
+   "states_in_union": 50,
+   "needed": 38,
+   "ratified_at_completion": 38,
+   "completing_state": "Michigan",
+   "states_on_completion_day": [
+    "Michigan",
+    "New Jersey"
+   ],
+   "counts": {
+    "as_certified_before_completion_day": 37,
+    "with_kentucky_1792_before_completion_day": 38,
+    "with_kentucky_1792_end_of_day": 40
+   },
+   "notes": [
+    "Proposed with the Bill of Rights in 1789. Six States ratified by 1791. The Archivist certified the ratification on 18 May 1992 with Michigan (7 May 1992) as the 38th State.",
+    "It was found later that Kentucky had ratified in June 1792. With Kentucky, the 38th State was Alabama on 5 May 1992, two days before the official date."
+   ],
+   "explain": "The official date counts 38 States with Michigan as the last. With the Kentucky ratification of 1792, which was not known in 1992, three fourths was reached on 5 May 1992. The amendment has no time limit in its text, so ratifications 202 years apart were counted together.",
+   "sources": [
+    "https://www.govinfo.gov/content/pkg/GPO-CONAN-1992/html/GPO-CONAN-1992-7.htm",
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html",
+    "https://en.wikipedia.org/wiki/Twenty-seventh_Amendment_to_the_United_States_Constitution"
+   ],
+   "confirmed": true
+  }
+ ],
+ "unratified": [
+  {
+   "title": "Congressional Apportionment Amendment",
+   "proposed": "1789-09-25",
+   "ratified": 11,
+   "ratified_alt": [
+    10
+   ],
+   "deadline": null,
+   "thresholds": [
+    {
+     "on": "1791-12-15",
+     "states_in_union": 14,
+     "needed": 11,
+     "ratified": 10
+    },
+    {
+     "on": "1792-06-27",
+     "states_in_union": 15,
+     "needed": 12,
+     "ratified": 11
+    }
+   ],
+   "notes": [
+    "Ten States had ratified at the end of 1791, when 11 of 14 were needed. Kentucky ratified in June 1792 (the 11th), but Kentucky's admission had made the number of States 15, so 12 were needed.",
+    "Wikipedia counts 11 ratifications (with Kentucky); the CRS report counts 10."
+   ],
+   "status": "pending",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": false
+  },
+  {
+   "title": "Titles of Nobility Amendment",
+   "proposed": "1810-05-01",
+   "ratified": 12,
+   "deadline": null,
+   "thresholds": [
+    {
+     "on": "1810-05-01",
+     "states_in_union": 17,
+     "needed": 13,
+     "ratified": 0
+    },
+    {
+     "on": "1812-12-31",
+     "states_in_union": 18,
+     "needed": 14,
+     "ratified": 12
+    }
+   ],
+   "notes": [
+    "Twelve States ratified, the last in 1812. Thirteen were needed with 17 States, and 14 after Louisiana was admitted in April 1812."
+   ],
+   "status": "pending",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "title": "Corwin Amendment",
+   "proposed": "1861-03-02",
+   "ratified": 5,
+   "ratified_alt": [
+    2
+   ],
+   "deadline": null,
+   "thresholds": [
+    {
+     "on": "1863-12-31",
+     "states_in_union": 35,
+     "needed": 27,
+     "ratified": 5
+    }
+   ],
+   "notes": [
+    "Wikipedia counts 5 ratifications, some later rescinded; the CRS report counts 2. The count is not confirmed."
+   ],
+   "status": "pending",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": false
+  },
+  {
+   "title": "Child Labor Amendment",
+   "proposed": "1924-06-02",
+   "ratified": 28,
+   "deadline": null,
+   "thresholds": [
+    {
+     "on": "1937-12-31",
+     "states_in_union": 48,
+     "needed": 36,
+     "ratified": 28
+    }
+   ],
+   "notes": [
+    "28 States ratified, the last in 1937. No deadline, so the proposal is still pending; with 50 States it needs 38."
+   ],
+   "status": "pending",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "title": "Equal Rights Amendment",
+   "proposed": "1972-03-22",
+   "ratified": 35,
+   "deadline": "1979-03-22",
+   "deadline_extended": "1982-06-30",
+   "deadline_where": "proposing clause of the joint resolution, not the text of the article",
+   "late_ratifications": 3,
+   "rescissions_claimed": 5,
+   "thresholds": [
+    {
+     "on": "1982-06-30",
+     "states_in_union": 50,
+     "needed": 38,
+     "ratified": 35
+    },
+    {
+     "on": "2020-01-27",
+     "states_in_union": 50,
+     "needed": 38,
+     "ratified": 38
+    }
+   ],
+   "notes": [
+    "35 States ratified before the deadline that Congress set in the proposing clause (seven years, later extended to 30 June 1982). Three more ratified in 2017, 2018 and 2020, which gives 38 if the deadline and the rescissions of five States are not counted. The Archivist has not certified it.",
+    "The count of rescissions differs between sources (5 or 6)."
+   ],
+   "explain": "By the arithmetic of Article V alone, 38 of 50 is three fourths. Whether a deadline outside the text of the article binds, and whether a State can rescind, are not answered by the words of Article V. The model reports both counts and takes no position.",
+   "status": "not certified",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  },
+  {
+   "title": "District of Columbia Voting Rights Amendment",
+   "proposed": "1978-08-22",
+   "ratified": 16,
+   "deadline": "1985-08-22",
+   "deadline_where": "text of the proposed article (section 4)",
+   "thresholds": [
+    {
+     "on": "1985-08-22",
+     "states_in_union": 50,
+     "needed": 38,
+     "ratified": 16
+    }
+   ],
+   "notes": [
+    "16 States ratified before the seven-year deadline in the text of the proposed article."
+   ],
+   "status": "expired",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "https://www.everycrsreport.com/reports/97-922.html"
+   ],
+   "confirmed": true
+  }
+ ]
+}

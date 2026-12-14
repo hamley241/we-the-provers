@@ -1,0 +1,76 @@
+{
+  "code_computes": "g1 swaps House and Senate. g2 returns true exactly when the supplied denominator is positive and yes is no greater than that denominator. g3 additionally returns true exactly when 3 × yes is at least 2 × denominator. f1 returns true exactly when the first vote is assigned to origin, the second vote is assigned to the other chamber, and both supplied tallies pass g3. It does not check transmission, voting method, journal entries, or objection records. f2 returns true exactly when f1 is true and every supplied procedural Boolean is true, including objectionsEntered.",
+  "encodes": "f1 encodes chamber order and successful two-thirds tallies in both Houses. f2 adds transmission with the objections, yea-and-nay voting, entry of voter names, and an additional objectionsEntered condition. g1, g2, and g3 are helper predicates for the other House, minimal tally validity, and the two-thirds threshold.",
+  "mismatches": [
+    {
+      "call": "f2 Chamber.house { first := { chamber := Chamber.house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := Chamber.senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := false, sentWithObjections := true }",
+      "text_result": "The bill becomes a Law, assuming the represented votes followed the required reconsiderations. Each House has exactly two thirds, the bill was sent with the objections, and the specified yea-and-nay and journal requirements were satisfied. The quoted words do not require a separate entry of the objections.",
+      "code_result": "false. For each vote, g2 = decide (0 < 3 ∧ 2 ≤ 3) = true, and the threshold is 2 × 3 ≤ 3 × 2, i.e. 6 ≤ 6, so each g3 = true. Both chamber comparisons are true, hence f1 = true. Then f2 begins true && false because objectionsEntered = false, so f2 = false.",
+      "why": "The code makes objectionsEntered a necessary condition, but the quoted clause only requires that the objections accompany the bill when it is sent. Any separate requirement to enter the objections comes from text outside the supplied clause, not from these words."
+    }
+  ],
+  "reading_choices": [
+    {
+      "point": "Which group supplies the denominator for “two thirds of that House.”",
+      "code_takes": "The caller-supplied denominator is treated as authoritative. The code does not establish whether it represents the full membership, members present, or members actually casting yea-or-nay votes.",
+      "other_readings": [
+        "The entire authorized membership.",
+        "Members present, provided a quorum exists.",
+        "Members actually voting yea or nay, provided a quorum exists."
+      ],
+      "court_controlled": true,
+      "note": "Missouri Pacific Railway Co. v. Kansas (1919) rejected a full-membership requirement; settled congressional practice generally uses two thirds of members voting, with a quorum present. The code can model that practice only if the caller chooses the corresponding denominator."
+    },
+    {
+      "point": "Whether failure to use recorded yeas and nays or enter voters’ names prevents an otherwise approved bill from becoming law.",
+      "code_takes": "It is a condition of validity: f2 is false whenever any voting-method or namesEntered Boolean is false.",
+      "other_readings": [
+        "Noncompliance prevents the bill from becoming law.",
+        "Noncompliance violates a mandatory legislative duty but does not invalidate a properly authenticated enacted law."
+      ],
+      "court_controlled": true,
+      "note": "Field v. Clark (1892) generally prevents courts from using legislative journals to contradict a properly authenticated enrolled law, although the express journal duty remains."
+    },
+    {
+      "point": "Whether “all such Cases” requires recording an unsuccessful first-House reconsideration vote.",
+      "code_takes": "For purposes of f2, the record fields affect the result only after f1 has established successful votes in both Houses. The code therefore does not recognize a separate recording obligation for an unsuccessful attempt.",
+      "other_readings": [
+        "Every reconsideration vote under the process must be recorded, including an unsuccessful first-House vote.",
+        "The recording command applies only to cases proceeding through votes in both Houses."
+      ],
+      "court_controlled": false,
+      "note": "Legislative practice records unsuccessful override votes, favoring the broader reading."
+    }
+  ],
+  "domain_issues": [
+    {
+      "call": "f1 Chamber.house { first := { chamber := Chamber.house, yes := 0, denominator := 0, yeasAndNays := true, namesEntered := true }, second := { chamber := Chamber.senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "code_result": "false. For the first vote, g2 = decide (0 < 0 ∧ 0 ≤ 0) = false. Although its raw threshold is 0 ≤ 0, g3 = false && true = false, so f1 = false.",
+      "why_impossible": "A constitutional House or valid voting denominator cannot contain zero members; ordinary quorum requirements also preclude valid action. The same reasoning applies if the zero denominator is placed in the second vote."
+    },
+    {
+      "call": "f1 Chamber.house { first := { chamber := Chamber.house, yes := 4, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := Chamber.senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "code_result": "false. For the first vote, g2 = decide (0 < 3 ∧ 4 ≤ 3) = false. The raw threshold 2 × 3 ≤ 3 × 4 is 6 ≤ 12 and is true, but g3 = false && true = false, so f1 = false.",
+      "why_impossible": "Four yea votes cannot come from a voting denominator of three. The same reasoning applies if the overcount is placed in the second vote."
+    }
+  ],
+  "unused_inputs": [
+    "f1 does not use a.objectionsEntered.",
+    "f1 does not use a.sentWithObjections.",
+    "f1 does not use a.first.yeasAndNays or a.first.namesEntered.",
+    "f1 does not use a.second.yeasAndNays or a.second.namesEntered.",
+    "g2 and g3 do not use v.chamber, v.yeasAndNays, or v.namesEntered.",
+    "f2 uses origin and every field of OverrideAttempt; no field is unused by the code as a whole."
+  ],
+  "out_of_scope": [
+    "Whether either House actually reconsidered the bill.",
+    "The temporal sequence of first-House reconsideration, transmission, second-House reconsideration, and second-House approval.",
+    "The independent duty to send the bill and objections immediately after the first House reaches two thirds, even if the process never produces a completed override.",
+    "How the legally correct denominator is derived from membership, presence, abstentions, yea-and-nay voters, and quorum facts.",
+    "Actual nay counts and whether every vote was genuinely classified as a yea or nay.",
+    "The identities of voters, which names were entered, the journals in which they were entered, and whether both supporters and opponents were completely recorded.",
+    "The contents and identity of the bill and objections and whether the transmitted materials were the correct ones.",
+    "The legal state transition by which the bill becomes law; the functions return only Boolean predicates."
+  ],
+  "verdict": "mismatch"
+}

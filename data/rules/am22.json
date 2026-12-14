@@ -1,0 +1,68 @@
+{
+ "prov": "am22",
+ "rules": [
+  {
+   "k": "qualification",
+   "who": "President",
+   "what": "not be elected President more than twice",
+   "num": [
+    2,
+    "elections"
+   ],
+   "q": "No person shall be elected to the office of the President more than twice"
+  },
+  {
+   "k": "definition",
+   "who": "President",
+   "what": "a person who served more than two years of another's term",
+   "num": [
+    2,
+    "years of a term of another person"
+   ],
+   "q": "no person who has held the office of President, or acted as President, for more than two years of a term to which some other person was elected President"
+  },
+  {
+   "k": "qualification",
+   "who": "President",
+   "what": "such a person may not be elected President more than once",
+   "num": [
+    1,
+    "election"
+   ],
+   "q": "shall be elected to the office of the President more than once"
+  },
+  {
+   "k": "saving",
+   "who": "President",
+   "what": "the article does not apply to the President in office when proposed",
+   "q": "this Article shall not apply to any person holding the office of President when this Article was proposed by the Congress"
+  },
+  {
+   "k": "saving",
+   "who": "President",
+   "what": "the holder when the article becomes operative may finish that term",
+   "q": "shall not prevent any person who may be holding the office of President, or acting as President, during the term within which this Article becomes operative from holding the office of President or acting as President during the remainder of such term"
+  },
+  {
+   "k": "effect",
+   "who": "State legislatures",
+   "what": "the article is inoperative unless three-fourths of the State legislatures ratify it",
+   "num": [
+    0.75,
+    "of the several states"
+   ],
+   "q": "This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States"
+  },
+  {
+   "k": "limit",
+   "who": "State legislatures",
+   "what": "ratify within seven years from submission by Congress",
+   "num": [
+    7,
+    "years"
+   ],
+   "q": "several States within seven years from the date of its submission to the States by the Congress"
+  }
+ ],
+ "doubts": []
+}

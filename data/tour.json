@@ -1,0 +1,337 @@
+{
+ "schema": 1,
+ "note": "The Guided tour: the only copy of its prose. Checked by `python3 tools/tour.py`. Prose has no numerals and no number words: each number is a {fact} placeholder, and tools/tour.py checks each fact with the Python mirrors of tools/cases.py. A quote is a reference to an entry of data/model_cites.json (Lean file and cite name); the site resolves its words, provision and day. Each theorem must occur once in data/model_checks.json with the same Lean file.",
+ "stories": [
+  {
+   "id": "ten-years",
+   "title": "The extra {years_word} years hiding in “more than”",
+   "hook": "If a President may be elected {elections_normal:times} to terms of {term_years:word} years, why is the modeled maximum {max_years:word} years rather than {naive_years:word}?",
+   "answer": [
+    "The {amendment} limits how many times a person may be elected President: normally {elections_normal:times}, but only {elections_after:times} after more than {served_years:word} years of another person's term.",
+    "Exactly {served_years:word} years is not more than {served_years:word} years, so a person who serves that long and then wins {elections_normal:word} elections to terms of {term_years:word} years reaches {max_years:word} years in the model, not {naive_years:word}.",
+    "{short_days:Word} day more crosses the line: only {elections_after:word} election remains, and the modeled total is {short_years:word} years and {short_days:word} day.",
+    "The model counts each year as {year_days} days, so the boundary is between {served_exact_days} and {served_more_days} days of time served.",
+    "The rule limits elections; it does not by itself limit every way to hold or act as President."
+   ],
+   "quotes": [
+    {"file": "USC/Cases/TenYears.lean", "name": "elected_twice"},
+    {"file": "USC/Cases/TenYears.lean", "name": "held_or_acted"}
+   ],
+   "theorems": [
+    {"name": "Model.tenure_le_ten_years", "file": "USC/Model.lean",
+     "says": "For any year length, if the time served in another person's term is at most {term_years:word} years, the modeled tenure is at most {max_years:word} years."},
+    {"name": "Model.ten_years_possible", "file": "USC/Model.lean",
+     "says": "For any year length, exactly {served_years:word} years of another person's term gives a modeled tenure of exactly {max_years:word} years."},
+    {"name": "TenYears.two_years_exactly", "file": "USC/Cases/TenYears.lean",
+     "says": "For any year length, exactly {served_years:word} years leaves {elections_normal:word} elections, and {short_days:word} day more leaves {elections_after:word}."},
+    {"name": "TenYears.one_day_more_costs_four_years", "file": "USC/Cases/TenYears.lean",
+     "says": "For any year length, {short_days:word} day more than {served_years:word} years gives a modeled tenure of {short_years:word} years and {short_days:word} day."},
+    {"name": "TenYears.the_word_is_elected", "file": "USC/Cases/TenYears.lean",
+     "says": "The engine finds that the operative text of the {amendment} limits election and does not use the words eligible or serve."},
+    {"name": "Sunsets.truman_exempt", "file": "USC/Model/Sunsets.lean",
+     "says": "For the dates and the definition of the model, the tenure from {truman_took_office} to {truman_left_office} satisfies remainderApplies."}
+   ],
+   "scope": "The theorems are about the path in the tenure model: time served in another person's term, then full elected terms, with a uniform year.",
+   "not_conclude": [
+    "Lean does not prove that nobody can hold or act as President for more than {max_years:word} years by another route: the tenure model covers the election path only.",
+    "The tenure model omits other routes and the exemption for the person who held the office when the {amendment} was proposed.",
+    "Faithfulness audit row {audit_row}: the definition remainderApplies is narrower than the words. The words cover any person who holds or acts as President during the term in which the {amendment} became operative; the model requires that person to hold the office on {operative_day}. truman_exempt agrees under either reading; the general definition does not."
+   ],
+   "interaction": {"kind": "tenure", "uses": ["year_days", "slider_max_days", "served_exact_days", "served_more_days", "elections_normal", "elections_after"]},
+   "facts": {
+    "amendment": "22nd Amendment",
+    "year_days": 365,
+    "served_years": 2,
+    "years_word": "two",
+    "served_exact_days": 730,
+    "served_more_days": 731,
+    "slider_max_days": 1460,
+    "term_years": 4,
+    "elections_normal": 2,
+    "elections_after": 1,
+    "naive_years": 8,
+    "max_years": 10,
+    "short_years": 6,
+    "short_days": 1,
+    "truman_took_office": "1945-04-12",
+    "truman_left_office": "1953-01-20",
+    "operative_day": "1951-02-27",
+    "audit_row": 26
+   }
+  },
+  {
+   "id": "electors-tie",
+   "title": "A perfect tie does not finish the election",
+   "hook": "What happens if the {appointed} Electors appointed split {each_side} to {each_side}?",
+   "answer": [
+    "A candidate needs a majority of the Electors appointed, which is {majority} of {appointed}, so {each_side} is not enough.",
+    "With no majority, the House of Representatives chooses, and it votes by States, with {state_vote:word} vote for each State.",
+    "With {states} States, a choice needs {house_majority} States, so a House divided {house_short} to {house_short} chooses nobody.",
+    "If the Senate has chosen a Vice President, the Vice President elect acts as President; if neither has qualified, Congress may provide by law who acts.",
+    "This is a possible path through the rules, not a prediction."
+   ],
+   "quotes": [
+    {"file": "USC/Cases/ElectorsTie.lean", "name": "one_vote_each"},
+    {"file": "USC/Cases/ElectorsTie.lean", "name": "acts_until_qualified"},
+    {"file": "USC/Model/Elections.lean", "name": "neither_qualified"}
+   ],
+   "theorems": [
+    {"name": "ElectorsTie.tie", "file": "USC/Cases/ElectorsTie.lean",
+     "says": "With {representatives} Representatives, {senators} Senators and {district:word} electors for the District, there are {appointed} Electors; {each_side} is not a majority of {appointed}, and {majority} is."},
+    {"name": "ElectorsTie.tie_goes_to_the_house", "file": "USC/Cases/ElectorsTie.lean",
+     "says": "A modeled count of {each_side} votes to {each_side} among {appointed} Electors sends the choice to the House."},
+    {"name": "ElectorsTie.twenty_six", "file": "USC/Cases/ElectorsTie.lean",
+     "says": "Every modeled House choice among {states} States has at least {house_majority} State votes, and {house_majority} with all {states} States present is enough."},
+    {"name": "ElectorsTie.house_tie", "file": "USC/Cases/ElectorsTie.lean",
+     "says": "In the fixed examples with all {states} States present, {house_short} or {house_short_less} State votes give no House choice."},
+    {"name": "ElectorsTie.then_the_vice_president_elect", "file": "USC/Cases/ElectorsTie.lean",
+     "says": "If no President has qualified and a Vice President elect has, the model gives that the Vice President elect acts; with {senators} Senators, {senate_majority} Senate votes choose and {senate_short} do not."}
+   ],
+   "scope": "The theorems are about fixed present-day numbers and about the modeled count of votes that are already counted.",
+   "not_conclude": [
+    "The Constitution does not contain the numbers {representatives}, {appointed} or {states}; they are present-day parameters.",
+    "The model takes counted votes as input; it does not resolve disputed votes or who counts them.",
+    "The threshold uses Electors appointed, not only Electors who cast a ballot."
+   ],
+   "interaction": {"kind": "electors", "uses": ["appointed", "majority", "states", "house_majority"]},
+   "facts": {
+    "representatives": 435,
+    "senators": 100,
+    "district": 3,
+    "appointed": 538,
+    "each_side": 269,
+    "majority": 270,
+    "state_vote": 1,
+    "states": 50,
+    "house_majority": 26,
+    "house_short": 25,
+    "house_short_less": 24,
+    "senate_majority": 51,
+    "senate_short": 50
+   }
+  },
+  {
+   "id": "thirteen-block",
+   "title": "{blockers_word} States can stop {ratify_short}",
+   "hook": "With {states} States, how many States that do not ratify are enough to stop an amendment?",
+   "answer": [
+    "Article V makes an amendment valid when {fraction} of the States ratify it.",
+    "With {states} States, {ratify_min} ratifications meet that threshold and {ratify_short} do not.",
+    "So {blockers} States that do not ratify leave only {ratify_short} and block the amendment, while {not_blockers} leave exactly {ratify_min} and do not.",
+    "The result assumes exactly {states} States and treats exactly {fraction} as enough."
+   ],
+   "quotes": [
+    {"file": "USC/Cases/OneShort.lean", "name": "three_fourths"}
+   ],
+   "theorems": [
+    {"name": "Model.ratify_50", "file": "USC/Model.lean",
+     "says": "For every number of ratifying States, {fraction} of {states} is met exactly when at least {ratify_min} ratify."},
+    {"name": "Model.thirteen_block", "file": "USC/Model.lean",
+     "says": "Ratifications by {states} minus {blockers} States do not meet {fraction} of {states}, and ratifications by {states} minus {not_blockers} States do."},
+    {"name": "Model.blocking", "file": "USC/Model.lean",
+     "says": "For any number of States, if the States that do not ratify are more than the share that {fraction} leaves, ratification fails."}
+   ],
+   "scope": "The theorems are about the arithmetic of the ratification threshold, with the number of States as a parameter.",
+   "not_conclude": [
+    "This is the threshold for ratification, not for proposal or for a call for a convention.",
+    "The model has no rescission operation, so a State cannot withdraw a ratification in the model; Article V does not mention rescission.",
+    "The number {states} is a parameter from outside the text."
+   ],
+   "interaction": {"kind": "ratification", "uses": ["states", "ratify_min", "blockers"]},
+   "facts": {
+    "fraction": "three fourths",
+    "states": 50,
+    "ratify_min": 38,
+    "ratify_short": 37,
+    "blockers": 13,
+    "blockers_word": "Thirteen",
+    "not_blockers": 12
+   }
+  },
+  {
+   "id": "four-days",
+   "title": "Who has the powers during the {days_word}-day “unless”?",
+   "hook": "When a President declares that no inability exists, who has the powers of the office during the next {days_timely:word} days?",
+   "answer": [
+    "The {amendment} says that the President resumes the powers unless the Vice President and a majority of the officers answer within {days_timely:word} days.",
+    "The model takes the reading that the Vice President remains Acting President during those days; a competing reading gives the President the powers immediately.",
+    "From the start of the clock, an answer is still timely after {days_timely:word} days end; after {day_lapse:word} days end with no answer, the model returns to normal.",
+    "A timely answer starts a clock of {congress_days} days for Congress.",
+    "With Congress in session, a modeled contest therefore has at most {bound} days without a vote, counted by the ends of days."
+   ],
+   "quotes": [
+    {"file": "USC/Model/Succession.lean", "name": "s4_four_days"},
+    {"file": "USC/Model/Succession.lean", "name": "s4_twenty_one_days"}
+   ],
+   "theorems": [
+    {"name": "Succession.four_days_no_answer", "file": "USC/Model/Succession.lean",
+     "says": "From the start, {days_timely:word} ends of days leave the clock at {days_timely:word}, {day_lapse:word} return the model to normal, and an answer on day {days_timely:word} starts the Congress clock."},
+    {"name": "Succession.run_days_fourDays", "file": "USC/Model/Succession.lean",
+     "says": "From any clock value up to {days_timely:word}, ends of days advance the clock while it stays at most {days_timely:word}, and then return the model to normal."},
+    {"name": "Succession.longest_without_a_vote_bound", "file": "USC/Model/Succession.lean",
+     "says": "In a specified contest, if the answer comes within {days_timely:word} modeled days and the Vice President still acts after the following days with no vote, the total is at most {bound}."},
+    {"name": "Succession.run_clock_bounds", "file": "USC/Model/Succession.lean",
+     "says": "From normal, every sequence of events keeps the clock for an answer at most {days_timely:word} and the Congress clock at most {congress_days}."}
+   ],
+   "scope": "The theorems are about the state machine of the model, which counts ends of days, for the reading that the model takes.",
+   "not_conclude": [
+    "Lean does not choose the legally correct reading of the words; the competing reading gives the President the powers immediately.",
+    "The repository attributes its chosen reading to committee reports, but no source for that attribution is recorded, so it is unconfirmed.",
+    "The bound of {bound} days is for a Congress already in session; the model omits the start when Congress is not in session and must assemble."
+   ],
+   "interaction": {"kind": "succession", "uses": ["days_timely", "day_lapse", "congress_days"]},
+   "facts": {
+    "amendment": "25th Amendment",
+    "days_word": "four",
+    "days_timely": 4,
+    "day_lapse": 5,
+    "congress_days": 21,
+    "bound": 25
+   }
+  },
+  {
+   "id": "two-step",
+   "title": "The lock can be removed before the door",
+   "hook": "Can an amendment remove the Article V protection of equal suffrage in the Senate, and a later amendment then remove equal suffrage itself?",
+   "answer": [
+    "Article V protects the equal suffrage of each State in the Senate, but its words do not say that the protecting proviso itself cannot be amended.",
+    "Under the words-alone reading, an earlier step removes the proviso while equal suffrage stands, and a later step removes equal suffrage after the bar is gone.",
+    "So {steps:word} steps reach a constitution without equal suffrage.",
+    "Under the implied reading, the proviso protects itself, and no sequence removes the protected feature.",
+    "These are results inside an abstract feature model, not judgments that either amendment would be valid law."
+   ],
+   "quotes": [
+    {"file": "USC/Model/Entrenchment.lean", "name": "proviso_suffrage"}
+   ],
+   "theorems": [
+    {"name": "Entrenchment.provisos_do_not_name_article_v", "file": "USC/Model/Entrenchment.lean",
+     "says": "The engine finds that the Article V text does not contain “{self_words}” or “{self_ordinal}” and does contain “{names_article_one}”."},
+    {"name": "Entrenchment.two_step", "file": "USC/Model/Entrenchment.lean",
+     "says": "For any decidable feature type, limit and doctrine, if the doctrine does not protect its own limit, a sequence of {steps:word} lawful changes goes from the whole constitution to the constitution with no features."},
+    {"name": "Entrenchment.first_step_keeps_suffrage", "file": "USC/Model/Entrenchment.lean",
+     "says": "In the Article V instance, the constitution after the step that removes the provisos still has equal suffrage."},
+    {"name": "Entrenchment.words_alone_fall", "file": "USC/Model/Entrenchment.lean",
+     "says": "The words-alone doctrine, in its form after the time-limited proviso lapsed, does not stand."},
+    {"name": "Entrenchment.words1788_falls_in_two_steps", "file": "USC/Model/Entrenchment.lean",
+     "says": "The words doctrine, in its form before the time-limited proviso lapsed, also leaves the provisos unprotected and reaches the constitution with no features."},
+    {"name": "Entrenchment.implied_stands", "file": "USC/Model/Entrenchment.lean",
+     "says": "When the provisos protect themselves, the protected features stand through every modeled sequence."}
+   ],
+   "scope": "The theorems are about an abstract relation Lawful on a model with {features:word} features, under each reading.",
+   "not_conclude": [
+    "The relation Lawful models only a bar on substance; it omits the proposal and ratification procedure of Article V.",
+    "The abstraction with {features:word} features merges the provisos into a feature and merges all other provisions into another feature.",
+    "The result does not establish legal validity, or how Congress, the States or a court would treat either amendment."
+   ],
+   "interaction": {"kind": "entrenchment", "uses": ["words_alone_stands", "implied_stands", "words_step1_suffrage", "words_step2_ruin"]},
+   "facts": {
+    "features": 5,
+    "steps": 2,
+    "self_words": "this Article",
+    "self_ordinal": "fifth Article",
+    "names_article_one": "the first Article",
+    "words_alone_stands": false,
+    "implied_stands": true,
+    "words_step1_suffrage": true,
+    "words_step2_ruin": true
+   }
+  },
+  {
+   "id": "twelve-days",
+   "title": "Why “{counted_days:word} Days” can mean {deadline_max:word} calendar days",
+   "hook": "The President has {counted_days:word} Days (Sundays excepted) to return a bill. On which calendar day after presentment does that time end?",
+   "answer": [
+    "The model counts whole calendar days after the day of presentment and skips each Sunday, until the count reaches {counted_days:word}.",
+    "When {sundays_min:word} Sunday falls in the period, the count reaches {counted_days:word} on the day that is {deadline_min:word} calendar days after presentment.",
+    "When {sundays_max:word} Sundays fall in it, as for a bill presented on a {max_weekday}, the boundary is {deadline_max:word} calendar days after presentment.",
+    "So the boundary can be {deadline_max:word} calendar days after presentment, but it is not always: for a bill presented on a Sunday, Monday or Tuesday it is {deadline_min:word}.",
+    "A bill that is neither signed nor returned by the boundary becomes a law, unless an adjournment of Congress prevents its return."
+   ],
+   "quotes": [
+    {"file": "USC/Model/Presentment.lean", "name": "ten_days"},
+    {"file": "USC/Model/Presentment.lean", "name": "preventing_adjournment"}
+   ],
+   "theorems": [
+    {"name": "Presentment.ten_day_deadline_boundary", "file": "USC/Model/Presentment.lean",
+     "says": "For each weekday of presentment, the count of days after presentment (Sundays excepted) is short of {counted_days:word} on the day before the boundary and reaches {counted_days:word} on the boundary."},
+    {"name": "Presentment.maximum_calendar_deadline", "file": "USC/Model/Presentment.lean",
+     "says": "The boundary is {deadline_max:word} calendar days after a presentment on a {max_weekday}, and it is never more than {deadline_max:word} calendar days after presentment on any weekday."},
+    {"name": "Presentment.not_always_ten_calendar_days", "file": "USC/Model/Presentment.lean",
+     "says": "The reading “always {counted_days:word} calendar days” is false in the model: a presentment on a {max_weekday} is a counterexample."},
+    {"name": "Presentment.law_iff_three_paths", "file": "USC/Model/Presentment.lean",
+     "says": "A presented bill becomes a law exactly when it is signed by the boundary, or returned by the boundary with an approved override, or neither signed nor returned by the boundary while no adjournment prevents its return."}
+   ],
+   "scope": "The theorems are about a model of the presentment clauses, with the weekday of presentment as the input and whole calendar days as the unit of time.",
+   "not_conclude": [
+    "The model excludes the presentation day, counts whole calendar days, and skips only Sundays; a reading that counts the presentation day, or that skips other days, gives other boundaries.",
+    "The value of {deadline_max:word} calendar days is a maximum over the weekdays of presentment, not the result for every presentation: the President does not always have {deadline_max:word} calendar days.",
+    "The model records no time of day: it says nothing about the hour of presentment, of signature or of return.",
+    "The model does not decide whether any particular adjournment of Congress prevents the return of a bill (the pocket veto): that is an input of the model.",
+    "It makes no conclusion about intra-session versus sine die adjournments, or about court decisions on the pocket veto."
+   ],
+   "interaction": {"kind": "presentment", "uses": ["weekdays", "deadlines", "counted_days", "max_weekday"]},
+   "facts": {
+    "counted_days": 10,
+    "deadline_min": 11,
+    "deadline_max": 12,
+    "sundays_min": 1,
+    "sundays_max": 2,
+    "max_weekday": "Wednesday",
+    "weekdays": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "deadlines": [11, 11, 11, 12, 12, 12, 12]
+   }
+  },
+  {
+   "id": "many-laws",
+   "title": "An election can clear many pay laws",
+   "hook": "The {amendment} says that no law that varies the compensation of Senators and Representatives takes effect until an election of Representatives has intervened. Can an election clear many such laws at the same time?",
+   "answer": [
+    "In the model, a law that varies the compensation clears the {amendment} exactly when some supplied election is strictly after its enactment and at or before its effect checkpoint.",
+    "So such a law can never clear at the checkpoint of its own enactment.",
+    "Take {laws:word} example laws, enacted at checkpoints {first_law:word} to {last_law:word}, and an election at checkpoint {election:word}.",
+    "With the effect checkpoint at {before_point:word}, before the election, the count of laws that clear is {before_count:word}; with the effect checkpoint at {election:word} or at {after_point:word}, the count is {at_count:word}.",
+    "The theorem, not the example, gives the result for any number of laws: an election clears each law enacted before it, when the election is at or before the effect checkpoint."
+   ],
+   "quotes": [
+    {"file": "USC/Model/Compensation.lean", "name": "compensation_election_bar"}
+   ],
+   "theorems": [
+    {"name": "Compensation.varying_law_clears_iff", "file": "USC/Model/Compensation.lean",
+     "says": "A law that varies the compensation clears the {amendment} exactly when some supplied election is strictly after its enactment and at or before its effect checkpoint."},
+    {"name": "Compensation.no_immediate_effect", "file": "USC/Model/Compensation.lean",
+     "says": "A law that varies the compensation cannot clear the {amendment} at its enactment checkpoint, for any list of elections."},
+    {"name": "Compensation.one_election_clears_all_earlier_laws", "file": "USC/Model/Compensation.lean",
+     "says": "An election clears every law that varies the compensation and was enacted before it, for a list of enactments of any length, when the election is at or before the common effect checkpoint."},
+    {"name": "Compensation.election_at_effect_time_counts", "file": "USC/Model/Compensation.lean",
+     "says": "An election at the effect checkpoint counts: a law enacted before the election can clear at the checkpoint of the election."},
+    {"name": "Compensation.not_must_wait_beyond_election", "file": "USC/Model/Compensation.lean",
+     "says": "The reading “a law that varies the compensation must wait for a checkpoint after the election” is false in the model."}
+   ],
+   "scope": "The theorems are about a model of the {amendment}, with checkpoints as ordered positions, the list of qualifying elections as an input, and the classification of a law as a law that varies the compensation as an input.",
+   "not_conclude": [
+    "The model does not decide what qualifies as “an election of Representatives”: the list of elections is an input.",
+    "The checkpoints are ordered positions, not calendar dates or times of day.",
+    "Counting an election at the effect checkpoint is a disclosed reading choice; a reading that requires the election strictly before the effect checkpoint gives other results.",
+    "That a law clears means only that the {amendment} supplies no remaining timing bar; it does not say that the law is valid or that it takes effect.",
+    "The model does not decide whether compensation actually changes, whether members have been seated, or whether a new term has begun.",
+    "Whether a law varies the compensation is an input; automatic adjustments and pay amounts are not classified.",
+    "The story makes no claim about historical practice or judicial doctrine."
+   ],
+   "interaction": {"kind": "compensation", "uses": ["enactments", "election", "effect_points", "clear_counts", "laws"]},
+   "facts": {
+    "amendment": "27th Amendment",
+    "enactments": [0, 1, 2],
+    "election": 3,
+    "effect_points": [2, 3, 4],
+    "clear_counts": [0, 3, 3],
+    "laws": 3,
+    "first_law": 0,
+    "last_law": 2,
+    "before_point": 2,
+    "before_count": 0,
+    "after_point": 4,
+    "at_count": 3
+   }
+  }
+ ]
+}

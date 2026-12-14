@@ -1,0 +1,61 @@
+{
+ "prov": "a4_s3",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "States",
+   "what": "admit new States into the Union",
+   "q": "New States may be admitted by the Congress into this Union"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "to": "States",
+   "what": "form a new State within the jurisdiction of another State",
+   "q": "no new State shall be formed or erected within the Jurisdiction of any other State"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "to": "States",
+   "what": "form a State by joining two or more States or parts of States",
+   "unless": [
+    "consent of the legislatures concerned and of Congress"
+   ],
+   "q": "nor any State be formed by the Junction of two or more States, or Parts of States"
+  },
+  {
+   "k": "procedure",
+   "who": "State legislatures",
+   "what": "give consent, together with Congress, to such a formation",
+   "q": "without the Consent of the Legislatures of the States concerned as well as of the Congress"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "dispose of the territory or other property of the United States",
+   "q": "The Congress shall have Power to dispose of"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "make all needful rules for the territory or other property",
+   "q": "make all needful Rules and Regulations respecting the Territory or other Property belonging to the United States"
+  },
+  {
+   "k": "saving",
+   "who": "United States",
+   "to": "States",
+   "what": "keep claims of the United States or a State free from prejudice",
+   "q": "nothing in this Constitution shall be so construed as to Prejudice any Claims of the United States, or of any particular State"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "grammar",
+   "q": "no new State shall be formed or erected within the Jurisdiction of any other State; nor any State be formed by the Junction of two or more States, or Parts of States, without the Consent",
+   "why": "A semicolon separates the first ban from the second. The text does not show whether the words 'without the Consent' also qualify the first ban, or whether the first ban is absolute."
+  }
+ ]
+}

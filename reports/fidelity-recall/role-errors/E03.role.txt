@@ -1,0 +1,1 @@
+f is the test of the words "a majority": `yes` of `n` is a majority.

@@ -1,0 +1,35 @@
+{
+ "note": "Places where our text differs from the majority of the witness copies, and stays. tools/textvote.py fails if this list and the vote differ.",
+ "accepted": [
+  {
+   "prov": "a1_s7",
+   "ours": "yeas",
+   "majority": "Yeas",
+   "reason": "the witnesses that keep the 18th-century spelling are not unanimous: 3 of 5 have the majority reading"
+  },
+  {
+   "prov": "a2_s1",
+   "ours": "follows\nEach",
+   "majority": "follows:\nEach",
+   "reason": "the witnesses that keep the 18th-century spelling are not unanimous: 3 of 5 have the majority reading"
+  },
+  {
+   "prov": "attestation",
+   "ours": "done",
+   "majority": "Done",
+   "reason": "the witnesses that keep the 18th-century spelling are not unanimous: 3 of 4 have the majority reading"
+  },
+  {
+   "prov": "attestation",
+   "ours": "the Independence of",
+   "majority": "the Independance of",
+   "reason": "the vote does not decide this place: 1 witnesses in 1 families have this reading, 6 have another"
+  },
+  {
+   "prov": "attestation",
+   "ours": "witness",
+   "majority": "Witness",
+   "reason": "the witnesses that keep the 18th-century spelling are not unanimous: 3 of 4 have the majority reading"
+  }
+ ]
+}

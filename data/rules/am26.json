@@ -1,0 +1,36 @@
+{
+ "prov": "am26",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Citizens",
+   "what": "vote, from eighteen years of age, without denial on account of age",
+   "num": [
+    18,
+    "years of age"
+   ],
+   "q": "The right of citizens of the United States, who are eighteen years of age or older, to vote shall not be denied or abridged"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "to": "Citizens",
+   "what": "deny or abridge the vote on account of age",
+   "q": "by the United States or by any State on account of age"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "to": "Citizens",
+   "what": "deny or abridge the vote on account of age",
+   "q": "or by any State on account of age"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "enforce this article by appropriate legislation",
+   "q": "The Congress shall have power to enforce this article by appropriate legislation"
+  }
+ ],
+ "doubts": []
+}

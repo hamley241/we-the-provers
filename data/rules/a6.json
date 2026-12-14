@@ -1,0 +1,69 @@
+{
+ "prov": "a6",
+ "rules": [
+  {
+   "k": "saving",
+   "who": "United States",
+   "what": "debts and engagements from before adoption stay valid as under the Confederation",
+   "q": "All Debts contracted and Engagements entered into, before the Adoption of this Constitution, shall be as valid against the United States under this Constitution, as under the Confederation"
+  },
+  {
+   "k": "override",
+   "who": "United States",
+   "to": "States",
+   "what": "the Constitution and federal laws made under it are supreme law",
+   "q": "This Constitution, and the Laws of the United States which shall be made in Pursuance thereof"
+  },
+  {
+   "k": "override",
+   "who": "United States",
+   "to": "States",
+   "what": "treaties made under United States authority are supreme law of the land",
+   "q": "all Treaties made, or which shall be made, under the Authority of the United States, shall be the supreme Law of the Land"
+  },
+  {
+   "k": "duty",
+   "who": "State courts",
+   "what": "be bound by the supreme law",
+   "q": "the Judges in every State shall be bound thereby"
+  },
+  {
+   "k": "override",
+   "who": "State courts",
+   "what": "apply the supreme law notwithstanding a contrary State constitution or law",
+   "q": "any Thing in the Constitution or Laws of any State to the Contrary notwithstanding"
+  },
+  {
+   "k": "duty",
+   "who": "Members of Congress",
+   "what": "be bound by oath or affirmation to support the Constitution",
+   "q": "The Senators and Representatives before mentioned"
+  },
+  {
+   "k": "duty",
+   "who": "State legislatures",
+   "what": "be bound, as members, by oath or affirmation to support the Constitution",
+   "q": "the Members of the several State Legislatures"
+  },
+  {
+   "k": "duty",
+   "who": "Officers of the United States",
+   "what": "be bound by oath or affirmation to support the Constitution",
+   "q": "all executive and judicial Officers, both of the United States"
+  },
+  {
+   "k": "duty",
+   "who": "States",
+   "what": "have executive and judicial officers bound by oath to support the Constitution",
+   "q": "and of the several States, shall be bound by Oath or Affirmation, to support this Constitution"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "to": "Persons",
+   "what": "require a religious test for any federal office or public trust",
+   "q": "no religious Test shall ever be required as a Qualification to any Office or public Trust under the United States"
+  }
+ ],
+ "doubts": []
+}

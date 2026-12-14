@@ -1,0 +1,211 @@
+{
+ "prov": "a1_s8",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "lay and collect taxes, duties, imposts and excises",
+   "q": "The Congress shall have Power To lay and collect Taxes, Duties, Imposts and Excises"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "pay the debts and provide for the common defence and general welfare",
+   "q": "to pay the Debts and provide for the common Defence and general Welfare of the United States"
+  },
+  {
+   "k": "limit",
+   "who": "Congress",
+   "what": "make all duties, imposts and excises uniform throughout the United States",
+   "q": "all Duties, Imposts and Excises shall be uniform throughout the United States"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "borrow money on the credit of the United States",
+   "q": "To borrow Money on the credit of the United States"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "regulate commerce with foreign nations, among the States and with Indian tribes",
+   "q": "To regulate Commerce with foreign Nations, and among the several States, and with the Indian Tribes"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "establish a uniform rule of naturalization",
+   "q": "To establish an uniform Rule of Naturalization"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "establish uniform bankruptcy laws throughout the United States",
+   "q": "uniform Laws on the subject of Bankruptcies throughout the United States"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "coin money",
+   "q": "To coin Money"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "regulate the value of its money and of foreign coin",
+   "q": "regulate the Value thereof, and of foreign Coin"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "fix the standard of weights and measures",
+   "q": "fix the Standard of Weights and Measures"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "provide for the punishment of counterfeiting securities and current coin",
+   "q": "To provide for the Punishment of counterfeiting the Securities and current Coin of the United States"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "establish post offices and post roads",
+   "q": "To establish Post Offices and post Roads"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "give authors and inventors exclusive rights for limited times",
+   "q": "To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "Inferior courts",
+   "what": "constitute tribunals inferior to the Supreme Court",
+   "q": "To constitute Tribunals inferior to the supreme Court"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "define and punish piracies and felonies committed on the high seas",
+   "q": "To define and punish Piracies and Felonies committed on the high Seas"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "define and punish offences against the law of nations",
+   "q": "Offences against the Law of Nations"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "declare war",
+   "q": "To declare War"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "grant letters of marque and reprisal",
+   "q": "grant Letters of Marque and Reprisal"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "make rules about captures on land and water",
+   "q": "make Rules concerning Captures on Land and Water"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "raise and support armies",
+   "q": "To raise and support Armies"
+  },
+  {
+   "k": "limit",
+   "who": "Congress",
+   "what": "appropriate money for armies for no longer than two years",
+   "num": [
+    2,
+    "years"
+   ],
+   "q": "no Appropriation of Money to that Use shall be for a longer Term than two Years"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "provide and maintain a navy",
+   "q": "To provide and maintain a Navy"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "make rules for the government and regulation of land and naval forces",
+   "q": "To make Rules for the Government and Regulation of the land and naval Forces"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "provide for calling the militia to execute laws, suppress insurrections, repel invasions",
+   "q": "To provide for calling forth the Militia to execute the Laws of the Union, suppress Insurrections and repel Invasions"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "provide for organizing, arming and disciplining the militia",
+   "q": "To provide for organizing, arming, and disciplining, the Militia"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "provide for governing the part of the militia in United States service",
+   "q": "for governing such Part of them as may be employed in the Service of the United States"
+  },
+  {
+   "k": "saving",
+   "who": "States",
+   "what": "keep the appointment of militia officers",
+   "q": "reserving to the States respectively, the Appointment of the Officers"
+  },
+  {
+   "k": "saving",
+   "who": "States",
+   "what": "keep the authority to train the militia by the discipline Congress prescribes",
+   "q": "the Authority of training the Militia according to the discipline prescribed by Congress"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "District of Columbia",
+   "what": "make all laws for the district that becomes the seat of government",
+   "num": [
+    10,
+    "miles square, at most"
+   ],
+   "q": "To exercise exclusive Legislation in all Cases whatsoever, over such District (not exceeding ten Miles square) as may, by Cession of particular States, and the Acceptance of Congress, become the Seat of the Government of the United States"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "have the same authority over places bought with a State legislature's consent",
+   "if": [
+    "the legislature of the State consents to the purchase"
+   ],
+   "q": "to exercise like Authority over all Places purchased by the Consent of the Legislature of the State in which the Same shall be, for the Erection of Forts, Magazines, Arsenals, dock-Yards, and other needful Buildings"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "make all laws necessary and proper to carry out the powers of the government",
+   "q": "To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers, and all other Powers vested by this Constitution in the Government of the United States, or in any Department or Officer thereof"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "reading",
+   "q": "to pay the Debts and provide for the common Defence and general Welfare of the United States",
+   "why": "The words can be read as a separate power to spend, or only as the purpose of the power to tax. The reader recorded a power."
+  }
+ ]
+}

@@ -1,0 +1,3930 @@
+{
+ "format": 1,
+ "today": 20260501,
+ "constitution": [
+  {
+   "prov": "preamble",
+   "sha256": "c3af659184e0681a26b6ecaf9bdbf625e113170192132fdc4c5474b0e36a0c1d"
+  },
+  {
+   "prov": "a1_s1",
+   "sha256": "ce2a04cdef6876fdb68960925179ce11c3ee71f02c4c692519e2a6ae2397b722"
+  },
+  {
+   "prov": "a1_s2",
+   "sha256": "0c852d7aeff442f29c17880c0c18a5fa774f6c59997b2450a7fbcb888704abaa"
+  },
+  {
+   "prov": "a1_s3",
+   "sha256": "1a24907a46544cbfb4be234d72d79a59dfdc5620cf0e820c1c25bc5140974ac4"
+  },
+  {
+   "prov": "a1_s4",
+   "sha256": "d08c836886e027f8fc27a6c4ea15b23d622343e3d780502fddffab535922157a"
+  },
+  {
+   "prov": "a1_s5",
+   "sha256": "6f580c86e564e35a4893392d3c975f163dca25757e7eaae4c09fa88d56a5f637"
+  },
+  {
+   "prov": "a1_s6",
+   "sha256": "2022a7c3b2f562b9affdb0fef9a791d0d1bc5997c7180620a1bd6fda910ff21c"
+  },
+  {
+   "prov": "a1_s7",
+   "sha256": "52aa5833e7e51b86256f9ec8fe120fd3bd1cc98fe8b80da157a6cf8d3229e3da"
+  },
+  {
+   "prov": "a1_s8",
+   "sha256": "a6913b4dce03e1d35ab40561d07ca448677254b30facb153ee92c0d94af0552a"
+  },
+  {
+   "prov": "a1_s9",
+   "sha256": "563f32d0060504765a29c42278c1559fa4dd2c8788e0ebd030dcf270d7e99089"
+  },
+  {
+   "prov": "a1_s10",
+   "sha256": "63f85bbd564003114fdc532f38efa7262fc92ce0fafb6d594ac7cb9332724dca"
+  },
+  {
+   "prov": "a2_s1",
+   "sha256": "1148c6aed1b9190a4f14d945d0589d349f4ec1fc1219399325a8d8742f68d4fb"
+  },
+  {
+   "prov": "a2_s2",
+   "sha256": "2fd379055c75726c0c6f6420470f04d9dc0efe3e7b73e1d71579548b4d51d000"
+  },
+  {
+   "prov": "a2_s3",
+   "sha256": "0236d3baa2792261959c5265e9c958cc9bc809508aa82c655d7810a9cc278a03"
+  },
+  {
+   "prov": "a2_s4",
+   "sha256": "a4d51422e3bcccd380400d6fe4bd78523f9f47d206726b7e9adecb02cbd14c1d"
+  },
+  {
+   "prov": "a3_s1",
+   "sha256": "681c69c18c63dbc68d37334b0b10a65ed8b87658088865b0d5f494853dbe6bb7"
+  },
+  {
+   "prov": "a3_s2",
+   "sha256": "7cf598b1736a1f81148fbcd862a63b747a972fd84af059bd3d1fd506e74d5032"
+  },
+  {
+   "prov": "a3_s3",
+   "sha256": "3c4e52998a293b1ac256ed753a6aa875d108d645e6681dc1dd8dd00eaad67c42"
+  },
+  {
+   "prov": "a4_s1",
+   "sha256": "a34ec2a6f84ee05ed1b381bbd58ecd0c3a52399bec8b782b41a2d2485dbbf805"
+  },
+  {
+   "prov": "a4_s2",
+   "sha256": "dee3a79b76c9d65315885b0830fd4c4d9fbda5cd14d90889d2878e6b182cd118"
+  },
+  {
+   "prov": "a4_s3",
+   "sha256": "98f161805c2a2a5996e26886e34963c48d551232eebc77a6b82ce4b26f8b3e11"
+  },
+  {
+   "prov": "a4_s4",
+   "sha256": "1f97098ef022dac71d517dafc607f700b9074fb0fc54cf3649e286ef6d97bbe3"
+  },
+  {
+   "prov": "a5",
+   "sha256": "5ed18187bb36c11b43584f6eae7558ad04cf244e160d3b578ff119253ea91003"
+  },
+  {
+   "prov": "a6",
+   "sha256": "807572d803d301017fc0097e7ed0ccc3890609be03c4a232e5c9d0f6e2680d5b"
+  },
+  {
+   "prov": "a7",
+   "sha256": "d7809cdd895156479b58f2e63711c5c4ebe5035079bdeb5366cb2531adf8fc2f"
+  },
+  {
+   "prov": "attestation",
+   "sha256": "a9786622fd6f1e06796a03c1051fa3fbdb6ebe77904d6045a09e0efe7dc345b1"
+  },
+  {
+   "prov": "am1",
+   "sha256": "6861ecb9e96cac1b54c9ece003994848c7cbb5d2af4ea14f32a6a96485b44975"
+  },
+  {
+   "prov": "am2",
+   "sha256": "e9fbd6cfa1ff09f733d40512f84b935ac429eeb7570344c50d3d1b2039df7412"
+  },
+  {
+   "prov": "am3",
+   "sha256": "7696c006bcea9e6d52c3d4b7041341445684c88fb1adeb22fc64b1625d0a25dd"
+  },
+  {
+   "prov": "am4",
+   "sha256": "4ed666b8c9b77e167e8993af5bde56899af3edd78839a023beac0c5cdd687b44"
+  },
+  {
+   "prov": "am5",
+   "sha256": "d778212ae894639ffaf44d8ecfcb7a822b7ccdaf258d9c7e13f872109dbd7b56"
+  },
+  {
+   "prov": "am6",
+   "sha256": "5ef58a0eaede139fc5c03750bb2549c0a13e8ae2bdc9eb05b73a5c34ba270058"
+  },
+  {
+   "prov": "am7",
+   "sha256": "f14323802c28d9ca880cc16c6c18f02f1223c4ac234a258845ddf975cacf8b7a"
+  },
+  {
+   "prov": "am8",
+   "sha256": "c27cf6238e280776b8fa32c5916ac40c1487863a03b68193d6150139f8f494a7"
+  },
+  {
+   "prov": "am9",
+   "sha256": "2fe674cac2e31ef2eb207f4c6a73e2c7b4167a65b5e0cb59ff93b56e8e3d2d24"
+  },
+  {
+   "prov": "am10",
+   "sha256": "ec9b2bcc72ff6596393b0e323fff4c97756dbcec52a768c19959ef89295ae658"
+  },
+  {
+   "prov": "am11",
+   "sha256": "94f48401b22c3cde943f2a34445c4af9f9078c982c9c404dfaac9f426dd91cb9"
+  },
+  {
+   "prov": "am12",
+   "sha256": "ad44a3ccc020f2081a834537c41fe835484370e6634888ab59b3fa27aa891022"
+  },
+  {
+   "prov": "am13",
+   "sha256": "3d50f64d6ef9f8c6e64dec1c869f7f2142b81509f31f582016c6561cf0f9c2a2"
+  },
+  {
+   "prov": "am14",
+   "sha256": "f5209b890305657c23e4b4d93140f9f15b53d47d9fa30d26528e8681cebbfcf8"
+  },
+  {
+   "prov": "am15",
+   "sha256": "0fb58d9ead1d3c4e00cffad75d6e2a4418b81914e2ea45c552e7fdb37b848e38"
+  },
+  {
+   "prov": "am16",
+   "sha256": "0574d5d31d8de0d9cd9eb03a84a65f233d28c80f3db66a9ca61dcefddd4baccd"
+  },
+  {
+   "prov": "am17",
+   "sha256": "8337096569d6822f8c1df0b4acc20b8b4383d71d83f8536d217809a14db335d6"
+  },
+  {
+   "prov": "am18",
+   "sha256": null
+  },
+  {
+   "prov": "am19",
+   "sha256": "89d4f6d7fd577c81d7a9502e95304869dc6053e71326a1720dee0173ea30dc76"
+  },
+  {
+   "prov": "am20",
+   "sha256": "a4a4ed82857aecd9b636cafb77f41f165a7893209f63febd9ede157282f14c9d"
+  },
+  {
+   "prov": "am21",
+   "sha256": "99a82fd63d0d83dd8fc6fd255ad0b99c7ea0335eebff604f982c9cd8ce3b9d0f"
+  },
+  {
+   "prov": "am22",
+   "sha256": "eb85d7758c805eb7e91514da56e24a0583f5ac05b9d250f848d2689753d333b7"
+  },
+  {
+   "prov": "am23",
+   "sha256": "284c93084ed8ecf0ac5f811849146df085a2aa2dcb0d52486a1c2c8e2e5c4128"
+  },
+  {
+   "prov": "am24",
+   "sha256": "3cf2ee9da7bae34214299bbe303b3b4ae74ad307d0e70c50d8845d5d16cdd396"
+  },
+  {
+   "prov": "am25",
+   "sha256": "e77605e9a094907aa653b87649ef835040c79a53a8c0dae8b42f33bba316f7fb"
+  },
+  {
+   "prov": "am26",
+   "sha256": "a1648335bb6aa254e3053e100469e118d1f1723e71a61f0326c46b4599852338"
+  },
+  {
+   "prov": "am27",
+   "sha256": "0eafc94e516de6b2a9a4bf435543d625da0fe85be21bd711ec20642fab3f9e94"
+  }
+ ],
+ "charter": {
+  "tests": 60,
+  "fall_today": []
+ },
+ "lint_today": {
+  "refs": 22,
+  "dangling": [
+   {
+    "in": "am21",
+    "ref": "The eighteenth article of amendment",
+    "target": "am18",
+    "why": "not in force",
+    "repeals": true
+   }
+  ]
+ },
+ "bills": [
+  {
+   "name": "ERA",
+   "file": "data/bills/ERA.json",
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "3ee7e0dbde60e95f69d6e98fb4a69b916f8cefd39210e1cd95b95c348869a27c"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1-3",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 335
+     }
+    ],
+    "fall": [],
+    "lint": {
+     "refs": 24,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "ChildLabor",
+   "file": "data/bills/ChildLabor.json",
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "8b4c004e21450e78d07f0f7dfbd40d4ad7ec6fd01b4aaf72dd89ab6304a89fe6"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1-2",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 335
+     }
+    ],
+    "fall": [],
+    "lint": {
+     "refs": 23,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Corwin",
+   "file": "data/bills/Corwin.json",
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "34514baea961aa4eef9f39cb08130f79ea7186ae9951bfebe78ca882979d919f"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 259
+     }
+    ],
+    "fall": [],
+    "lint": {
+     "refs": 22,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights",
+   "file": "data/bills/DCVotingRights.json",
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "268334d83cad198422c9fbc6a51ddb780f5e8b8c11943cd578a47209e811e27f"
+     },
+     {
+      "prov": "am23",
+      "sha256": null
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1-4",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 789
+     },
+     {
+      "sec": "3",
+      "prov": "am23",
+      "op": "repeal",
+      "at": null,
+      "removed": 768,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "district_has_electors"
+    ],
+    "lint": {
+     "refs": 24,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      },
+      {
+       "in": "am28",
+       "ref": "The twenty-third article of amendment",
+       "target": "am23",
+       "why": "not in force",
+       "repeals": true,
+       "new": true
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": [
+       "representation in the Congress"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22",
+   "file": "data/bills/HypRepeal22.json",
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "0da1fe2a22e7568c90501b7bac7e52238f197277bcfb709128e91f028f066ac8"
+     },
+     {
+      "prov": "am22",
+      "sha256": null
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 100
+     },
+     {
+      "sec": "1",
+      "prov": "am22",
+      "op": "repeal",
+      "at": null,
+      "removed": 948,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "two_term_limit",
+     "two_years_of_another_term"
+    ],
+    "lint": {
+     "refs": 19,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      },
+      {
+       "in": "am28",
+       "ref": "The twenty-second article of amendment",
+       "target": "am22",
+       "why": "not in force",
+       "repeals": true,
+       "new": true
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30",
+   "file": "data/bills/HypPresidentAge30.json",
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "a2_s1",
+      "sha256": "f22f7ab4a6390105ae76c76b430a9957de85f8e4c24441d5636f1fda9133b73d"
+     },
+     {
+      "prov": "am28",
+      "sha256": "63c7fe2c6a5ae368a4dc0110ef5b89d49d762c69028c366e798f4c4c2e628854"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1",
+      "prov": "a2_s1",
+      "op": "strike",
+      "at": 1001,
+      "removed": 46,
+      "added": 0
+     },
+     {
+      "sec": "1",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 111
+     }
+    ],
+    "fall": [
+     "president_age_35"
+    ],
+    "lint": {
+     "refs": 22,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  }
+ ],
+ "variants": [
+  {
+   "name": "ERA__create_existing",
+   "what": "create with the name of a provision that is there (am1)",
+   "bill": {
+    "name": "ERA__create_existing",
+    "order": 1,
+    "title": "Equal Rights Amendment (proposed by Congress, 1972)",
+    "day": 20270101,
+    "note": "create with the name of a provision that is there (am1)",
+    "clauses": [
+     {
+      "sec": "1-3",
+      "create": "am1",
+      "id": "Proposed article (Equal Rights Amendment, 1972)",
+      "title": "Equal Rights Amendment",
+      "text": "Section 1. Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.\nSection 2. The Congress shall have the power to enforce, by appropriate legislation, the provisions of this article.\nSection 3. This amendment shall take effect two years after the date of ratification.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 0,
+     "sec": "1-3",
+     "prov": "am1",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1-3: provision am1 already exists"
+    }
+   }
+  },
+  {
+   "name": "ERA__create_repealed_name",
+   "what": "create with the name of a repealed provision (am18)",
+   "bill": {
+    "name": "ERA__create_repealed_name",
+    "order": 1,
+    "title": "Equal Rights Amendment (proposed by Congress, 1972)",
+    "day": 20270101,
+    "note": "create with the name of a repealed provision (am18)",
+    "clauses": [
+     {
+      "sec": "1-3",
+      "create": "am18",
+      "id": "Proposed article (Equal Rights Amendment, 1972)",
+      "title": "Equal Rights Amendment",
+      "text": "Section 1. Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.\nSection 2. The Congress shall have the power to enforce, by appropriate legislation, the provisions of this article.\nSection 3. This amendment shall take effect two years after the date of ratification.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 0,
+     "sec": "1-3",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1-3: provision am18 already exists"
+    }
+   }
+  },
+  {
+   "name": "ERA__create_twice",
+   "what": "the create clause two times",
+   "bill": {
+    "name": "ERA__create_twice",
+    "order": 1,
+    "title": "Equal Rights Amendment (proposed by Congress, 1972)",
+    "day": 20270101,
+    "note": "the create clause two times",
+    "clauses": [
+     {
+      "sec": "1-3",
+      "create": "am28",
+      "id": "Proposed article (Equal Rights Amendment, 1972)",
+      "title": "Equal Rights Amendment",
+      "text": "Section 1. Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.\nSection 2. The Congress shall have the power to enforce, by appropriate legislation, the provisions of this article.\nSection 3. This amendment shall take effect two years after the date of ratification.\n"
+     },
+     {
+      "sec": "1-3",
+      "create": "am28",
+      "id": "Proposed article (Equal Rights Amendment, 1972)",
+      "title": "Equal Rights Amendment",
+      "text": "Section 1. Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.\nSection 2. The Congress shall have the power to enforce, by appropriate legislation, the provisions of this article.\nSection 3. This amendment shall take effect two years after the date of ratification.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 1,
+     "sec": "1-3",
+     "prov": "am28",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1-3: provision am28 already exists"
+    }
+   }
+  },
+  {
+   "name": "ERA__repeal_missing",
+   "what": "repeal of a provision that is not in the Constitution (am99)",
+   "bill": {
+    "name": "ERA__repeal_missing",
+    "order": 1,
+    "title": "Equal Rights Amendment (proposed by Congress, 1972)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in the Constitution (am99)",
+    "clauses": [
+     {
+      "sec": "1-3",
+      "create": "am28",
+      "id": "Proposed article (Equal Rights Amendment, 1972)",
+      "title": "Equal Rights Amendment",
+      "text": "Section 1. Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.\nSection 2. The Congress shall have the power to enforce, by appropriate legislation, the provisions of this article.\nSection 3. This amendment shall take effect two years after the date of ratification.\n"
+     },
+     {
+      "sec": "x",
+      "repeal": "am99"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 1,
+     "sec": "x",
+     "prov": "am99",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am99 on that day"
+    }
+   }
+  },
+  {
+   "name": "ERA__repeal_repealed",
+   "what": "repeal of a provision that is not in force (am18)",
+   "bill": {
+    "name": "ERA__repeal_repealed",
+    "order": 1,
+    "title": "Equal Rights Amendment (proposed by Congress, 1972)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in force (am18)",
+    "clauses": [
+     {
+      "sec": "1-3",
+      "create": "am28",
+      "id": "Proposed article (Equal Rights Amendment, 1972)",
+      "title": "Equal Rights Amendment",
+      "text": "Section 1. Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.\nSection 2. The Congress shall have the power to enforce, by appropriate legislation, the provisions of this article.\nSection 3. This amendment shall take effect two years after the date of ratification.\n"
+     },
+     {
+      "sec": "x",
+      "repeal": "am18"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 1,
+     "sec": "x",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am18 on that day"
+    }
+   }
+  },
+  {
+   "name": "ERA__strike_wrong_word",
+   "what": "strike with one wrong word (fifths for fourths)",
+   "bill": {
+    "name": "ERA__strike_wrong_word",
+    "order": 1,
+    "title": "Equal Rights Amendment (proposed by Congress, 1972)",
+    "day": 20270101,
+    "note": "strike with one wrong word (fifths for fourths)",
+    "clauses": [
+     {
+      "sec": "1-3",
+      "create": "am28",
+      "id": "Proposed article (Equal Rights Amendment, 1972)",
+      "title": "Equal Rights Amendment",
+      "text": "Section 1. Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.\nSection 2. The Congress shall have the power to enforce, by appropriate legislation, the provisions of this article.\nSection 3. This amendment shall take effect two years after the date of ratification.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "three fifths of the several States"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 1,
+     "sec": "x",
+     "prov": "a5",
+     "count": 0,
+     "nearest": "three fourths of the several States, or by Conventions in",
+     "message": "clause x: provision a5 has no such words. Nearest: “three fourths of the several States, or by Conventions in”"
+    }
+   }
+  },
+  {
+   "name": "ERA__strike_twice_in_text",
+   "what": "strike of words that are in the provision two times, with no `within`",
+   "bill": {
+    "name": "ERA__strike_twice_in_text",
+    "order": 1,
+    "title": "Equal Rights Amendment (proposed by Congress, 1972)",
+    "day": 20270101,
+    "note": "strike of words that are in the provision two times, with no `within`",
+    "clauses": [
+     {
+      "sec": "1-3",
+      "create": "am28",
+      "id": "Proposed article (Equal Rights Amendment, 1972)",
+      "title": "Equal Rights Amendment",
+      "text": "Section 1. Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.\nSection 2. The Congress shall have the power to enforce, by appropriate legislation, the provisions of this article.\nSection 3. This amendment shall take effect two years after the date of ratification.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "ambiguous",
+     "clause": 1,
+     "sec": "x",
+     "prov": "a5",
+     "count": 2,
+     "nearest": null,
+     "message": "clause x: these words are in provision a5 2 times. Say which with `within`"
+    }
+   }
+  },
+  {
+   "name": "ERA__strike_within",
+   "what": "the same strike, made exact with `within`: accepted",
+   "bill": {
+    "name": "ERA__strike_within",
+    "order": 1,
+    "title": "Equal Rights Amendment (proposed by Congress, 1972)",
+    "day": 20270101,
+    "note": "the same strike, made exact with `within`: accepted",
+    "clauses": [
+     {
+      "sec": "1-3",
+      "create": "am28",
+      "id": "Proposed article (Equal Rights Amendment, 1972)",
+      "title": "Equal Rights Amendment",
+      "text": "Section 1. Equality of rights under the law shall not be denied or abridged by the United States or by any State on account of sex.\nSection 2. The Congress shall have the power to enforce, by appropriate legislation, the provisions of this article.\nSection 3. This amendment shall take effect two years after the date of ratification.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "within": "on the Application",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "3ee7e0dbde60e95f69d6e98fb4a69b916f8cefd39210e1cd95b95c348869a27c"
+     },
+     {
+      "prov": "a5",
+      "sha256": "2ba5cb9a78a398ccb1b5eedbc6ac2497baaf580c364432f7029e36de74e8b61f"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1-3",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 335
+     },
+     {
+      "sec": "x",
+      "prov": "a5",
+      "op": "strike",
+      "at": 167,
+      "removed": 10,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "amend_convention_two_thirds"
+    ],
+    "lint": {
+     "refs": 24,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "ChildLabor__create_existing",
+   "what": "create with the name of a provision that is there (am1)",
+   "bill": {
+    "name": "ChildLabor__create_existing",
+    "order": 2,
+    "title": "Child Labor Amendment (proposed by Congress, 1924)",
+    "day": 20270101,
+    "note": "create with the name of a provision that is there (am1)",
+    "clauses": [
+     {
+      "sec": "1-2",
+      "create": "am1",
+      "id": "Proposed article (Child Labor Amendment, 1924)",
+      "title": "Child Labor Amendment",
+      "text": "Section 1. The Congress shall have power to limit, regulate, and prohibit the labor of persons under eighteen years of age.\nSection 2. The power of the several States is unimpaired by this article except that the operation of State laws shall be suspended to the extent necessary to give effect to legislation enacted by the Congress.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 0,
+     "sec": "1-2",
+     "prov": "am1",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1-2: provision am1 already exists"
+    }
+   }
+  },
+  {
+   "name": "ChildLabor__create_repealed_name",
+   "what": "create with the name of a repealed provision (am18)",
+   "bill": {
+    "name": "ChildLabor__create_repealed_name",
+    "order": 2,
+    "title": "Child Labor Amendment (proposed by Congress, 1924)",
+    "day": 20270101,
+    "note": "create with the name of a repealed provision (am18)",
+    "clauses": [
+     {
+      "sec": "1-2",
+      "create": "am18",
+      "id": "Proposed article (Child Labor Amendment, 1924)",
+      "title": "Child Labor Amendment",
+      "text": "Section 1. The Congress shall have power to limit, regulate, and prohibit the labor of persons under eighteen years of age.\nSection 2. The power of the several States is unimpaired by this article except that the operation of State laws shall be suspended to the extent necessary to give effect to legislation enacted by the Congress.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 0,
+     "sec": "1-2",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1-2: provision am18 already exists"
+    }
+   }
+  },
+  {
+   "name": "ChildLabor__create_twice",
+   "what": "the create clause two times",
+   "bill": {
+    "name": "ChildLabor__create_twice",
+    "order": 2,
+    "title": "Child Labor Amendment (proposed by Congress, 1924)",
+    "day": 20270101,
+    "note": "the create clause two times",
+    "clauses": [
+     {
+      "sec": "1-2",
+      "create": "am28",
+      "id": "Proposed article (Child Labor Amendment, 1924)",
+      "title": "Child Labor Amendment",
+      "text": "Section 1. The Congress shall have power to limit, regulate, and prohibit the labor of persons under eighteen years of age.\nSection 2. The power of the several States is unimpaired by this article except that the operation of State laws shall be suspended to the extent necessary to give effect to legislation enacted by the Congress.\n"
+     },
+     {
+      "sec": "1-2",
+      "create": "am28",
+      "id": "Proposed article (Child Labor Amendment, 1924)",
+      "title": "Child Labor Amendment",
+      "text": "Section 1. The Congress shall have power to limit, regulate, and prohibit the labor of persons under eighteen years of age.\nSection 2. The power of the several States is unimpaired by this article except that the operation of State laws shall be suspended to the extent necessary to give effect to legislation enacted by the Congress.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 1,
+     "sec": "1-2",
+     "prov": "am28",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1-2: provision am28 already exists"
+    }
+   }
+  },
+  {
+   "name": "ChildLabor__repeal_missing",
+   "what": "repeal of a provision that is not in the Constitution (am99)",
+   "bill": {
+    "name": "ChildLabor__repeal_missing",
+    "order": 2,
+    "title": "Child Labor Amendment (proposed by Congress, 1924)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in the Constitution (am99)",
+    "clauses": [
+     {
+      "sec": "1-2",
+      "create": "am28",
+      "id": "Proposed article (Child Labor Amendment, 1924)",
+      "title": "Child Labor Amendment",
+      "text": "Section 1. The Congress shall have power to limit, regulate, and prohibit the labor of persons under eighteen years of age.\nSection 2. The power of the several States is unimpaired by this article except that the operation of State laws shall be suspended to the extent necessary to give effect to legislation enacted by the Congress.\n"
+     },
+     {
+      "sec": "x",
+      "repeal": "am99"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 1,
+     "sec": "x",
+     "prov": "am99",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am99 on that day"
+    }
+   }
+  },
+  {
+   "name": "ChildLabor__repeal_repealed",
+   "what": "repeal of a provision that is not in force (am18)",
+   "bill": {
+    "name": "ChildLabor__repeal_repealed",
+    "order": 2,
+    "title": "Child Labor Amendment (proposed by Congress, 1924)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in force (am18)",
+    "clauses": [
+     {
+      "sec": "1-2",
+      "create": "am28",
+      "id": "Proposed article (Child Labor Amendment, 1924)",
+      "title": "Child Labor Amendment",
+      "text": "Section 1. The Congress shall have power to limit, regulate, and prohibit the labor of persons under eighteen years of age.\nSection 2. The power of the several States is unimpaired by this article except that the operation of State laws shall be suspended to the extent necessary to give effect to legislation enacted by the Congress.\n"
+     },
+     {
+      "sec": "x",
+      "repeal": "am18"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 1,
+     "sec": "x",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am18 on that day"
+    }
+   }
+  },
+  {
+   "name": "ChildLabor__strike_wrong_word",
+   "what": "strike with one wrong word (fifths for fourths)",
+   "bill": {
+    "name": "ChildLabor__strike_wrong_word",
+    "order": 2,
+    "title": "Child Labor Amendment (proposed by Congress, 1924)",
+    "day": 20270101,
+    "note": "strike with one wrong word (fifths for fourths)",
+    "clauses": [
+     {
+      "sec": "1-2",
+      "create": "am28",
+      "id": "Proposed article (Child Labor Amendment, 1924)",
+      "title": "Child Labor Amendment",
+      "text": "Section 1. The Congress shall have power to limit, regulate, and prohibit the labor of persons under eighteen years of age.\nSection 2. The power of the several States is unimpaired by this article except that the operation of State laws shall be suspended to the extent necessary to give effect to legislation enacted by the Congress.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "three fifths of the several States"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 1,
+     "sec": "x",
+     "prov": "a5",
+     "count": 0,
+     "nearest": "three fourths of the several States, or by Conventions in",
+     "message": "clause x: provision a5 has no such words. Nearest: “three fourths of the several States, or by Conventions in”"
+    }
+   }
+  },
+  {
+   "name": "ChildLabor__strike_twice_in_text",
+   "what": "strike of words that are in the provision two times, with no `within`",
+   "bill": {
+    "name": "ChildLabor__strike_twice_in_text",
+    "order": 2,
+    "title": "Child Labor Amendment (proposed by Congress, 1924)",
+    "day": 20270101,
+    "note": "strike of words that are in the provision two times, with no `within`",
+    "clauses": [
+     {
+      "sec": "1-2",
+      "create": "am28",
+      "id": "Proposed article (Child Labor Amendment, 1924)",
+      "title": "Child Labor Amendment",
+      "text": "Section 1. The Congress shall have power to limit, regulate, and prohibit the labor of persons under eighteen years of age.\nSection 2. The power of the several States is unimpaired by this article except that the operation of State laws shall be suspended to the extent necessary to give effect to legislation enacted by the Congress.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "ambiguous",
+     "clause": 1,
+     "sec": "x",
+     "prov": "a5",
+     "count": 2,
+     "nearest": null,
+     "message": "clause x: these words are in provision a5 2 times. Say which with `within`"
+    }
+   }
+  },
+  {
+   "name": "ChildLabor__strike_within",
+   "what": "the same strike, made exact with `within`: accepted",
+   "bill": {
+    "name": "ChildLabor__strike_within",
+    "order": 2,
+    "title": "Child Labor Amendment (proposed by Congress, 1924)",
+    "day": 20270101,
+    "note": "the same strike, made exact with `within`: accepted",
+    "clauses": [
+     {
+      "sec": "1-2",
+      "create": "am28",
+      "id": "Proposed article (Child Labor Amendment, 1924)",
+      "title": "Child Labor Amendment",
+      "text": "Section 1. The Congress shall have power to limit, regulate, and prohibit the labor of persons under eighteen years of age.\nSection 2. The power of the several States is unimpaired by this article except that the operation of State laws shall be suspended to the extent necessary to give effect to legislation enacted by the Congress.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "within": "on the Application",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "8b4c004e21450e78d07f0f7dfbd40d4ad7ec6fd01b4aaf72dd89ab6304a89fe6"
+     },
+     {
+      "prov": "a5",
+      "sha256": "2ba5cb9a78a398ccb1b5eedbc6ac2497baaf580c364432f7029e36de74e8b61f"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1-2",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 335
+     },
+     {
+      "sec": "x",
+      "prov": "a5",
+      "op": "strike",
+      "at": 167,
+      "removed": 10,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "amend_convention_two_thirds"
+    ],
+    "lint": {
+     "refs": 23,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "Corwin__create_existing",
+   "what": "create with the name of a provision that is there (am1)",
+   "bill": {
+    "name": "Corwin__create_existing",
+    "order": 3,
+    "title": "Corwin Amendment (proposed by Congress, 1861)",
+    "day": 20270101,
+    "note": "create with the name of a provision that is there (am1)",
+    "clauses": [
+     {
+      "sec": "",
+      "create": "am1",
+      "id": "Proposed article (Corwin Amendment, 1861)",
+      "title": "Corwin Amendment",
+      "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 0,
+     "sec": "",
+     "prov": "am1",
+     "count": null,
+     "nearest": null,
+     "message": "clause : provision am1 already exists"
+    }
+   }
+  },
+  {
+   "name": "Corwin__create_repealed_name",
+   "what": "create with the name of a repealed provision (am18)",
+   "bill": {
+    "name": "Corwin__create_repealed_name",
+    "order": 3,
+    "title": "Corwin Amendment (proposed by Congress, 1861)",
+    "day": 20270101,
+    "note": "create with the name of a repealed provision (am18)",
+    "clauses": [
+     {
+      "sec": "",
+      "create": "am18",
+      "id": "Proposed article (Corwin Amendment, 1861)",
+      "title": "Corwin Amendment",
+      "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 0,
+     "sec": "",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause : provision am18 already exists"
+    }
+   }
+  },
+  {
+   "name": "Corwin__create_twice",
+   "what": "the create clause two times",
+   "bill": {
+    "name": "Corwin__create_twice",
+    "order": 3,
+    "title": "Corwin Amendment (proposed by Congress, 1861)",
+    "day": 20270101,
+    "note": "the create clause two times",
+    "clauses": [
+     {
+      "sec": "",
+      "create": "am28",
+      "id": "Proposed article (Corwin Amendment, 1861)",
+      "title": "Corwin Amendment",
+      "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State.\n"
+     },
+     {
+      "sec": "",
+      "create": "am28",
+      "id": "Proposed article (Corwin Amendment, 1861)",
+      "title": "Corwin Amendment",
+      "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 1,
+     "sec": "",
+     "prov": "am28",
+     "count": null,
+     "nearest": null,
+     "message": "clause : provision am28 already exists"
+    }
+   }
+  },
+  {
+   "name": "Corwin__repeal_missing",
+   "what": "repeal of a provision that is not in the Constitution (am99)",
+   "bill": {
+    "name": "Corwin__repeal_missing",
+    "order": 3,
+    "title": "Corwin Amendment (proposed by Congress, 1861)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in the Constitution (am99)",
+    "clauses": [
+     {
+      "sec": "",
+      "create": "am28",
+      "id": "Proposed article (Corwin Amendment, 1861)",
+      "title": "Corwin Amendment",
+      "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State.\n"
+     },
+     {
+      "sec": "x",
+      "repeal": "am99"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 1,
+     "sec": "x",
+     "prov": "am99",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am99 on that day"
+    }
+   }
+  },
+  {
+   "name": "Corwin__repeal_repealed",
+   "what": "repeal of a provision that is not in force (am18)",
+   "bill": {
+    "name": "Corwin__repeal_repealed",
+    "order": 3,
+    "title": "Corwin Amendment (proposed by Congress, 1861)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in force (am18)",
+    "clauses": [
+     {
+      "sec": "",
+      "create": "am28",
+      "id": "Proposed article (Corwin Amendment, 1861)",
+      "title": "Corwin Amendment",
+      "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State.\n"
+     },
+     {
+      "sec": "x",
+      "repeal": "am18"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 1,
+     "sec": "x",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am18 on that day"
+    }
+   }
+  },
+  {
+   "name": "Corwin__strike_wrong_word",
+   "what": "strike with one wrong word (fifths for fourths)",
+   "bill": {
+    "name": "Corwin__strike_wrong_word",
+    "order": 3,
+    "title": "Corwin Amendment (proposed by Congress, 1861)",
+    "day": 20270101,
+    "note": "strike with one wrong word (fifths for fourths)",
+    "clauses": [
+     {
+      "sec": "",
+      "create": "am28",
+      "id": "Proposed article (Corwin Amendment, 1861)",
+      "title": "Corwin Amendment",
+      "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "three fifths of the several States"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 1,
+     "sec": "x",
+     "prov": "a5",
+     "count": 0,
+     "nearest": "three fourths of the several States, or by Conventions in",
+     "message": "clause x: provision a5 has no such words. Nearest: “three fourths of the several States, or by Conventions in”"
+    }
+   }
+  },
+  {
+   "name": "Corwin__strike_twice_in_text",
+   "what": "strike of words that are in the provision two times, with no `within`",
+   "bill": {
+    "name": "Corwin__strike_twice_in_text",
+    "order": 3,
+    "title": "Corwin Amendment (proposed by Congress, 1861)",
+    "day": 20270101,
+    "note": "strike of words that are in the provision two times, with no `within`",
+    "clauses": [
+     {
+      "sec": "",
+      "create": "am28",
+      "id": "Proposed article (Corwin Amendment, 1861)",
+      "title": "Corwin Amendment",
+      "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "ambiguous",
+     "clause": 1,
+     "sec": "x",
+     "prov": "a5",
+     "count": 2,
+     "nearest": null,
+     "message": "clause x: these words are in provision a5 2 times. Say which with `within`"
+    }
+   }
+  },
+  {
+   "name": "Corwin__strike_within",
+   "what": "the same strike, made exact with `within`: accepted",
+   "bill": {
+    "name": "Corwin__strike_within",
+    "order": 3,
+    "title": "Corwin Amendment (proposed by Congress, 1861)",
+    "day": 20270101,
+    "note": "the same strike, made exact with `within`: accepted",
+    "clauses": [
+     {
+      "sec": "",
+      "create": "am28",
+      "id": "Proposed article (Corwin Amendment, 1861)",
+      "title": "Corwin Amendment",
+      "text": "No amendment shall be made to the Constitution which will authorize or give to Congress the power to abolish or interfere, within any State, with the domestic institutions thereof, including that of persons held to labor or service by the laws of said State.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "within": "on the Application",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "34514baea961aa4eef9f39cb08130f79ea7186ae9951bfebe78ca882979d919f"
+     },
+     {
+      "prov": "a5",
+      "sha256": "2ba5cb9a78a398ccb1b5eedbc6ac2497baaf580c364432f7029e36de74e8b61f"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 259
+     },
+     {
+      "sec": "x",
+      "prov": "a5",
+      "op": "strike",
+      "at": 167,
+      "removed": 10,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "amend_convention_two_thirds"
+    ],
+    "lint": {
+     "refs": 22,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights__create_existing",
+   "what": "create with the name of a provision that is there (am1)",
+   "bill": {
+    "name": "DCVotingRights__create_existing",
+    "order": 4,
+    "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+    "day": 20270101,
+    "note": "create with the name of a provision that is there (am1)",
+    "clauses": [
+     {
+      "sec": "1-4",
+      "create": "am1",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 0,
+     "sec": "1-4",
+     "prov": "am1",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1-4: provision am1 already exists"
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights__create_repealed_name",
+   "what": "create with the name of a repealed provision (am18)",
+   "bill": {
+    "name": "DCVotingRights__create_repealed_name",
+    "order": 4,
+    "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+    "day": 20270101,
+    "note": "create with the name of a repealed provision (am18)",
+    "clauses": [
+     {
+      "sec": "1-4",
+      "create": "am18",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 0,
+     "sec": "1-4",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1-4: provision am18 already exists"
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights__create_twice",
+   "what": "the create clause two times",
+   "bill": {
+    "name": "DCVotingRights__create_twice",
+    "order": 4,
+    "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+    "day": 20270101,
+    "note": "the create clause two times",
+    "clauses": [
+     {
+      "sec": "1-4",
+      "create": "am28",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     },
+     {
+      "sec": "1-4",
+      "create": "am28",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 2,
+     "sec": "1-4",
+     "prov": "am28",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1-4: provision am28 already exists"
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights__repeal_missing",
+   "what": "repeal of a provision that is not in the Constitution (am99)",
+   "bill": {
+    "name": "DCVotingRights__repeal_missing",
+    "order": 4,
+    "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in the Constitution (am99)",
+    "clauses": [
+     {
+      "sec": "1-4",
+      "create": "am28",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     },
+     {
+      "sec": "x",
+      "repeal": "am99"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 2,
+     "sec": "x",
+     "prov": "am99",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am99 on that day"
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights__repeal_repealed",
+   "what": "repeal of a provision that is not in force (am18)",
+   "bill": {
+    "name": "DCVotingRights__repeal_repealed",
+    "order": 4,
+    "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in force (am18)",
+    "clauses": [
+     {
+      "sec": "1-4",
+      "create": "am28",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     },
+     {
+      "sec": "x",
+      "repeal": "am18"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 2,
+     "sec": "x",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am18 on that day"
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights__strike_wrong_word",
+   "what": "strike with one wrong word (fifths for fourths)",
+   "bill": {
+    "name": "DCVotingRights__strike_wrong_word",
+    "order": 4,
+    "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+    "day": 20270101,
+    "note": "strike with one wrong word (fifths for fourths)",
+    "clauses": [
+     {
+      "sec": "1-4",
+      "create": "am28",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "three fifths of the several States"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 2,
+     "sec": "x",
+     "prov": "a5",
+     "count": 0,
+     "nearest": "three fourths of the several States, or by Conventions in",
+     "message": "clause x: provision a5 has no such words. Nearest: “three fourths of the several States, or by Conventions in”"
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights__strike_twice_in_text",
+   "what": "strike of words that are in the provision two times, with no `within`",
+   "bill": {
+    "name": "DCVotingRights__strike_twice_in_text",
+    "order": 4,
+    "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+    "day": 20270101,
+    "note": "strike of words that are in the provision two times, with no `within`",
+    "clauses": [
+     {
+      "sec": "1-4",
+      "create": "am28",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "ambiguous",
+     "clause": 2,
+     "sec": "x",
+     "prov": "a5",
+     "count": 2,
+     "nearest": null,
+     "message": "clause x: these words are in provision a5 2 times. Say which with `within`"
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights__strike_within",
+   "what": "the same strike, made exact with `within`: accepted",
+   "bill": {
+    "name": "DCVotingRights__strike_within",
+    "order": 4,
+    "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+    "day": 20270101,
+    "note": "the same strike, made exact with `within`: accepted",
+    "clauses": [
+     {
+      "sec": "1-4",
+      "create": "am28",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "within": "on the Application",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "268334d83cad198422c9fbc6a51ddb780f5e8b8c11943cd578a47209e811e27f"
+     },
+     {
+      "prov": "am23",
+      "sha256": null
+     },
+     {
+      "prov": "a5",
+      "sha256": "2ba5cb9a78a398ccb1b5eedbc6ac2497baaf580c364432f7029e36de74e8b61f"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1-4",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 789
+     },
+     {
+      "sec": "3",
+      "prov": "am23",
+      "op": "repeal",
+      "at": null,
+      "removed": 768,
+      "added": 0
+     },
+     {
+      "sec": "x",
+      "prov": "a5",
+      "op": "strike",
+      "at": 167,
+      "removed": 10,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "district_has_electors",
+     "amend_convention_two_thirds"
+    ],
+    "lint": {
+     "refs": 24,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      },
+      {
+       "in": "am28",
+       "ref": "The twenty-third article of amendment",
+       "target": "am23",
+       "why": "not in force",
+       "repeals": true,
+       "new": true
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": [
+       "representation in the Congress"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights__clause2_twice",
+   "what": "the repeal clause two times",
+   "bill": {
+    "name": "DCVotingRights__clause2_twice",
+    "order": 4,
+    "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+    "day": 20270101,
+    "note": "the repeal clause two times",
+    "clauses": [
+     {
+      "sec": "1-4",
+      "create": "am28",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 2,
+     "sec": "3",
+     "prov": "am23",
+     "count": null,
+     "nearest": null,
+     "message": "clause 3: there is no provision am23 on that day"
+    }
+   }
+  },
+  {
+   "name": "DCVotingRights__strike_after_repeal",
+   "what": "strike in a provision that an earlier clause repealed",
+   "bill": {
+    "name": "DCVotingRights__strike_after_repeal",
+    "order": 4,
+    "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+    "day": 20270101,
+    "note": "strike in a provision that an earlier clause repealed",
+    "clauses": [
+     {
+      "sec": "1-4",
+      "create": "am28",
+      "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+      "title": "District of Columbia Voting Rights Amendment",
+      "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+     },
+     {
+      "sec": "3",
+      "repeal": "am23",
+      "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+     },
+     {
+      "sec": "x",
+      "in": "am23",
+      "strike": "the"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 2,
+     "sec": "x",
+     "prov": "am23",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am23 on that day"
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22__create_existing",
+   "what": "create with the name of a provision that is there (am1)",
+   "bill": {
+    "name": "HypRepeal22__create_existing",
+    "order": 5,
+    "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+    "day": 20270101,
+    "note": "create with the name of a provision that is there (am1)",
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am1",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 0,
+     "sec": "1",
+     "prov": "am1",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1: provision am1 already exists"
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22__create_repealed_name",
+   "what": "create with the name of a repealed provision (am18)",
+   "bill": {
+    "name": "HypRepeal22__create_repealed_name",
+    "order": 5,
+    "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+    "day": 20270101,
+    "note": "create with the name of a repealed provision (am18)",
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am18",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 0,
+     "sec": "1",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1: provision am18 already exists"
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22__create_twice",
+   "what": "the create clause two times",
+   "bill": {
+    "name": "HypRepeal22__create_twice",
+    "order": 5,
+    "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+    "day": 20270101,
+    "note": "the create clause two times",
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     },
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 2,
+     "sec": "1",
+     "prov": "am28",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1: provision am28 already exists"
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22__repeal_missing",
+   "what": "repeal of a provision that is not in the Constitution (am99)",
+   "bill": {
+    "name": "HypRepeal22__repeal_missing",
+    "order": 5,
+    "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in the Constitution (am99)",
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     },
+     {
+      "sec": "x",
+      "repeal": "am99"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 2,
+     "sec": "x",
+     "prov": "am99",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am99 on that day"
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22__repeal_repealed",
+   "what": "repeal of a provision that is not in force (am18)",
+   "bill": {
+    "name": "HypRepeal22__repeal_repealed",
+    "order": 5,
+    "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in force (am18)",
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     },
+     {
+      "sec": "x",
+      "repeal": "am18"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 2,
+     "sec": "x",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am18 on that day"
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22__strike_wrong_word",
+   "what": "strike with one wrong word (fifths for fourths)",
+   "bill": {
+    "name": "HypRepeal22__strike_wrong_word",
+    "order": 5,
+    "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+    "day": 20270101,
+    "note": "strike with one wrong word (fifths for fourths)",
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "three fifths of the several States"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 2,
+     "sec": "x",
+     "prov": "a5",
+     "count": 0,
+     "nearest": "three fourths of the several States, or by Conventions in",
+     "message": "clause x: provision a5 has no such words. Nearest: “three fourths of the several States, or by Conventions in”"
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22__strike_twice_in_text",
+   "what": "strike of words that are in the provision two times, with no `within`",
+   "bill": {
+    "name": "HypRepeal22__strike_twice_in_text",
+    "order": 5,
+    "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+    "day": 20270101,
+    "note": "strike of words that are in the provision two times, with no `within`",
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "ambiguous",
+     "clause": 2,
+     "sec": "x",
+     "prov": "a5",
+     "count": 2,
+     "nearest": null,
+     "message": "clause x: these words are in provision a5 2 times. Say which with `within`"
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22__strike_within",
+   "what": "the same strike, made exact with `within`: accepted",
+   "bill": {
+    "name": "HypRepeal22__strike_within",
+    "order": 5,
+    "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+    "day": 20270101,
+    "note": "the same strike, made exact with `within`: accepted",
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "within": "on the Application",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "0da1fe2a22e7568c90501b7bac7e52238f197277bcfb709128e91f028f066ac8"
+     },
+     {
+      "prov": "am22",
+      "sha256": null
+     },
+     {
+      "prov": "a5",
+      "sha256": "2ba5cb9a78a398ccb1b5eedbc6ac2497baaf580c364432f7029e36de74e8b61f"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 100
+     },
+     {
+      "sec": "1",
+      "prov": "am22",
+      "op": "repeal",
+      "at": null,
+      "removed": 948,
+      "added": 0
+     },
+     {
+      "sec": "x",
+      "prov": "a5",
+      "op": "strike",
+      "at": 167,
+      "removed": 10,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "two_term_limit",
+     "two_years_of_another_term",
+     "amend_convention_two_thirds"
+    ],
+    "lint": {
+     "refs": 19,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      },
+      {
+       "in": "am28",
+       "ref": "The twenty-second article of amendment",
+       "target": "am22",
+       "why": "not in force",
+       "repeals": true,
+       "new": true
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22__clause2_twice",
+   "what": "the repeal clause two times",
+   "bill": {
+    "name": "HypRepeal22__clause2_twice",
+    "order": 5,
+    "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+    "day": 20270101,
+    "note": "the repeal clause two times",
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 2,
+     "sec": "1",
+     "prov": "am22",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1: there is no provision am22 on that day"
+    }
+   }
+  },
+  {
+   "name": "HypRepeal22__strike_after_repeal",
+   "what": "strike in a provision that an earlier clause repealed",
+   "bill": {
+    "name": "HypRepeal22__strike_after_repeal",
+    "order": 5,
+    "title": "HYPOTHETICAL: repeal of the 22nd Amendment (made to show the tools)",
+    "day": 20270101,
+    "note": "strike in a provision that an earlier clause repealed",
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (repeal of Amendment XXII)",
+      "title": "Hypothetical: repeal of the 22nd Amendment",
+      "text": "The twenty-second article of amendment to the Constitution of the United States is hereby repealed.\n"
+     },
+     {
+      "sec": "1",
+      "repeal": "am22",
+      "why": "The new article repeals it."
+     },
+     {
+      "sec": "x",
+      "in": "am22",
+      "strike": "the"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 2,
+     "sec": "x",
+     "prov": "am22",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am22 on that day"
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30__create_existing",
+   "what": "create with the name of a provision that is there (am1)",
+   "bill": {
+    "name": "HypPresidentAge30__create_existing",
+    "order": 6,
+    "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+    "day": 20270101,
+    "note": "create with the name of a provision that is there (am1)",
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of thirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "create": "am1",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 1,
+     "sec": "1",
+     "prov": "am1",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1: provision am1 already exists"
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30__create_repealed_name",
+   "what": "create with the name of a repealed provision (am18)",
+   "bill": {
+    "name": "HypPresidentAge30__create_repealed_name",
+    "order": 6,
+    "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+    "day": 20270101,
+    "note": "create with the name of a repealed provision (am18)",
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of thirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "create": "am18",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 1,
+     "sec": "1",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1: provision am18 already exists"
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30__create_twice",
+   "what": "the create clause two times",
+   "bill": {
+    "name": "HypPresidentAge30__create_twice",
+    "order": 6,
+    "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+    "day": 20270101,
+    "note": "the create clause two times",
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of thirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     },
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "exists",
+     "clause": 2,
+     "sec": "1",
+     "prov": "am28",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1: provision am28 already exists"
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30__repeal_missing",
+   "what": "repeal of a provision that is not in the Constitution (am99)",
+   "bill": {
+    "name": "HypPresidentAge30__repeal_missing",
+    "order": 6,
+    "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in the Constitution (am99)",
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of thirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     },
+     {
+      "sec": "x",
+      "repeal": "am99"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 2,
+     "sec": "x",
+     "prov": "am99",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am99 on that day"
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30__repeal_repealed",
+   "what": "repeal of a provision that is not in force (am18)",
+   "bill": {
+    "name": "HypPresidentAge30__repeal_repealed",
+    "order": 6,
+    "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+    "day": 20270101,
+    "note": "repeal of a provision that is not in force (am18)",
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of thirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     },
+     {
+      "sec": "x",
+      "repeal": "am18"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 2,
+     "sec": "x",
+     "prov": "am18",
+     "count": null,
+     "nearest": null,
+     "message": "clause x: there is no provision am18 on that day"
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30__strike_wrong_word",
+   "what": "strike with one wrong word (fifths for fourths)",
+   "bill": {
+    "name": "HypPresidentAge30__strike_wrong_word",
+    "order": 6,
+    "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+    "day": 20270101,
+    "note": "strike with one wrong word (fifths for fourths)",
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of thirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "three fifths of the several States"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 2,
+     "sec": "x",
+     "prov": "a5",
+     "count": 0,
+     "nearest": "three fourths of the several States, or by Conventions in",
+     "message": "clause x: provision a5 has no such words. Nearest: “three fourths of the several States, or by Conventions in”"
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30__strike_twice_in_text",
+   "what": "strike of words that are in the provision two times, with no `within`",
+   "bill": {
+    "name": "HypPresidentAge30__strike_twice_in_text",
+    "order": 6,
+    "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+    "day": 20270101,
+    "note": "strike of words that are in the provision two times, with no `within`",
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of thirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "ambiguous",
+     "clause": 2,
+     "sec": "x",
+     "prov": "a5",
+     "count": 2,
+     "nearest": null,
+     "message": "clause x: these words are in provision a5 2 times. Say which with `within`"
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30__strike_within",
+   "what": "the same strike, made exact with `within`: accepted",
+   "bill": {
+    "name": "HypPresidentAge30__strike_within",
+    "order": 6,
+    "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+    "day": 20270101,
+    "note": "the same strike, made exact with `within`: accepted",
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of thirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     },
+     {
+      "sec": "x",
+      "in": "a5",
+      "within": "on the Application",
+      "strike": "two thirds"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "a2_s1",
+      "sha256": "f22f7ab4a6390105ae76c76b430a9957de85f8e4c24441d5636f1fda9133b73d"
+     },
+     {
+      "prov": "am28",
+      "sha256": "63c7fe2c6a5ae368a4dc0110ef5b89d49d762c69028c366e798f4c4c2e628854"
+     },
+     {
+      "prov": "a5",
+      "sha256": "2ba5cb9a78a398ccb1b5eedbc6ac2497baaf580c364432f7029e36de74e8b61f"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1",
+      "prov": "a2_s1",
+      "op": "strike",
+      "at": 1001,
+      "removed": 46,
+      "added": 0
+     },
+     {
+      "sec": "1",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 111
+     },
+     {
+      "sec": "x",
+      "prov": "a5",
+      "op": "strike",
+      "at": 167,
+      "removed": 10,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "president_age_35",
+     "amend_convention_two_thirds"
+    ],
+    "lint": {
+     "refs": 22,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30__clause1_typo",
+   "what": "one letter in the middle of the struck words changed",
+   "bill": {
+    "name": "HypPresidentAge30__clause1_typo",
+    "order": 6,
+    "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+    "day": 20270101,
+    "note": "one letter in the middle of the struck words changed",
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of xhirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 0,
+     "sec": "1",
+     "prov": "a2_s1",
+     "count": 0,
+     "nearest": "attained to the Age of thirty five Years, and been fourteen Years a Resid",
+     "message": "clause 1: provision a2_s1 has no such words. Nearest: “attained to the Age of thirty five Years, and been fourteen Years a Resid”"
+    }
+   }
+  },
+  {
+   "name": "HypPresidentAge30__clause1_twice",
+   "what": "the strike clause two times: the second does not find its words",
+   "bill": {
+    "name": "HypPresidentAge30__clause1_twice",
+    "order": 6,
+    "title": "HYPOTHETICAL: minimum age of the President thirty years (made to show the tools)",
+    "day": 20270101,
+    "note": "the strike clause two times: the second does not find its words",
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of thirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "in": "a2_s1",
+      "strike": "attained to the Age of thirty five Years, and ",
+      "why": "The new article gives the age."
+     },
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Hypothetical article (age of the President)",
+      "title": "Hypothetical: minimum age of the President",
+      "text": "No person shall be eligible to the office of President who shall not have attained to the age of thirty years.\n"
+     }
+    ]
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 1,
+     "sec": "1",
+     "prov": "a2_s1",
+     "count": 0,
+     "nearest": "ates of America. He shall hold his Office during the",
+     "message": "clause 1: provision a2_s1 has no such words. Nearest: “ates of America. He shall hold his Office during the”"
+    }
+   }
+  },
+  {
+   "name": "probe__day_too_early",
+   "what": "a day before the last edit of the Constitution",
+   "bill": {
+    "title": "Probe",
+    "day": 19000101,
+    "clauses": [
+     {
+      "sec": "1",
+      "repeal": "am27"
+     }
+    ],
+    "name": "probe__day_too_early",
+    "note": "a day before the last edit of the Constitution"
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "day",
+     "clause": null,
+     "sec": null,
+     "prov": null,
+     "count": null,
+     "nearest": null,
+     "message": "the bill's day 19000101 is before the last edit of the Constitution (19920507)"
+    }
+   }
+  },
+  {
+   "name": "probe__no_clauses",
+   "what": "no clauses",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [],
+    "name": "probe__no_clauses",
+    "note": "no clauses"
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "format",
+     "clause": null,
+     "sec": null,
+     "prov": null,
+     "count": null,
+     "nearest": null,
+     "message": "the bill has no clauses"
+    }
+   }
+  },
+  {
+   "name": "probe__two_ops",
+   "what": "one clause with two operations",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "repeal": "am27",
+      "in": "a5",
+      "strike": "Senate"
+     }
+    ],
+    "name": "probe__two_ops",
+    "note": "one clause with two operations"
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "format",
+     "clause": 0,
+     "sec": "1",
+     "prov": null,
+     "count": null,
+     "nearest": null,
+     "message": "clause 1: a clause has exactly one of `create`, `strike`, `repeal`"
+    }
+   }
+  },
+  {
+   "name": "probe__empty_words",
+   "what": "strike of no words",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a5",
+      "strike": ""
+     }
+    ],
+    "name": "probe__empty_words",
+    "note": "strike of no words"
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 0,
+     "sec": "1",
+     "prov": "a5",
+     "count": 0,
+     "nearest": "The Congress, whenever two thirds of both Houses s",
+     "message": "clause 1: provision a5 has no such words. Nearest: “The Congress, whenever two thirds of both Houses s”"
+    }
+   }
+  },
+  {
+   "name": "probe__within_missing",
+   "what": "`within` words that are not in the provision",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a5",
+      "within": "on the Aplication",
+      "strike": "two thirds"
+     }
+    ],
+    "name": "probe__within_missing",
+    "note": "`within` words that are not in the provision"
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "within-no-words",
+     "clause": 0,
+     "sec": "1",
+     "prov": "a5",
+     "count": 0,
+     "nearest": "on the Application of the Legislatures of two thirds of the",
+     "message": "clause 1: provision a5 has no such words. Nearest: “on the Application of the Legislatures of two thirds of the”"
+    }
+   }
+  },
+  {
+   "name": "probe__within_twice",
+   "what": "`within` words that are in the provision two times",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a5",
+      "within": "two thirds",
+      "strike": "several States"
+     }
+    ],
+    "name": "probe__within_twice",
+    "note": "`within` words that are in the provision two times"
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "within-ambiguous",
+     "clause": 0,
+     "sec": "1",
+     "prov": "a5",
+     "count": 2,
+     "nearest": null,
+     "message": "clause 1: these words are in provision a5 2 times"
+    }
+   }
+  },
+  {
+   "name": "probe__within_then_nothing",
+   "what": "the words are in the provision, but not after the `within` words",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a5",
+      "within": "equal Suffrage",
+      "strike": "two thirds"
+     }
+    ],
+    "name": "probe__within_then_nothing",
+    "note": "the words are in the provision, but not after the `within` words"
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 0,
+     "sec": "1",
+     "prov": "a5",
+     "count": 0,
+     "nearest": "two thirds of both Houses shall deem it necessary, shall pro",
+     "message": "clause 1: provision a5 has no such words. Nearest: “two thirds of both Houses shall deem it necessary, shall pro”"
+    }
+   }
+  },
+  {
+   "name": "probe__unknown_provision",
+   "what": "strike in a provision that is not there",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a9_s1",
+      "strike": "the"
+     }
+    ],
+    "name": "probe__unknown_provision",
+    "note": "strike in a provision that is not there"
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-provision",
+     "clause": 0,
+     "sec": "1",
+     "prov": "a9_s1",
+     "count": null,
+     "nearest": null,
+     "message": "clause 1: there is no provision a9_s1 on that day"
+    }
+   }
+  },
+  {
+   "name": "probe__nearest_at_end",
+   "what": "wrong words near the end of a provision: `nearest` stops at the end of the text",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a1_s8",
+      "strike": "To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers, and all other Powers vested by this Constitution in the Government of the United States, or in any Department or Officer thereof.\nX"
+     }
+    ],
+    "name": "probe__nearest_at_end",
+    "note": "wrong words near the end of a provision: `nearest` stops at the end of the text"
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 0,
+     "sec": "1",
+     "prov": "a1_s8",
+     "count": 0,
+     "nearest": "To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers, and all other Powers vested by this Constitution in the Government of the United States, or in any Department or Officer thereof.\n",
+     "message": "clause 1: provision a1_s8 has no such words. Nearest: “To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers, and all other Powers vested by this Constitution in the Government of the United States, or in any Department or Officer thereof.\n”"
+    }
+   }
+  },
+  {
+   "name": "probe__nearest_cut_in_character",
+   "what": "wrong words 50 bytes before a dash: `nearest` stops inside the dash, so it gives no words",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a3_s2",
+      "strike": "ws of the United States, and Treaties mad#"
+     }
+    ],
+    "name": "probe__nearest_cut_in_character",
+    "note": "wrong words 50 bytes before a dash: `nearest` stops inside the dash, so it gives no words"
+   },
+   "outcome": {
+    "accepted": false,
+    "error": {
+     "kind": "no-words",
+     "clause": 0,
+     "sec": "1",
+     "prov": "a3_s2",
+     "count": 0,
+     "nearest": "",
+     "message": "clause 1: provision a3_s2 has no such words. Nearest: “”"
+    }
+   }
+  },
+  {
+   "name": "probe__equal_suffrage",
+   "what": "accepted, and lint gives the equal-Suffrage flag",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a5",
+      "strike": "; and that no State, without its Consent, shall be deprived of its equal Suffrage in the Senate"
+     }
+    ],
+    "name": "probe__equal_suffrage",
+    "note": "accepted, and lint gives the equal-Suffrage flag"
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "a5",
+      "sha256": "56c53e604f931c0eb95606bb2b26c30885a803b1884399458856dab9b502f093"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1",
+      "prov": "a5",
+      "op": "strike",
+      "at": 741,
+      "removed": 95,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "equal_suffrage_in_senate"
+    ],
+    "lint": {
+     "refs": 22,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": true,
+      "lost": [
+       {
+        "prov": "a5",
+        "words": "no State, without its Consent, shall be deprived of its equal Suffrage in the Senate"
+       }
+      ],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "probe__one_senator",
+   "what": "accepted, and lint gives the equal-Suffrage flag for three groups of words",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "repeal": "am17"
+     },
+     {
+      "sec": "2",
+      "in": "a1_s3",
+      "strike": "two Senators from each State"
+     }
+    ],
+    "name": "probe__one_senator",
+    "note": "accepted, and lint gives the equal-Suffrage flag for three groups of words"
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am17",
+      "sha256": null
+     },
+     {
+      "prov": "a1_s3",
+      "sha256": "e4fee5abfeb84827e8053125482804d57b27a4ac9533084b8ac52ead22d9741c"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1",
+      "prov": "am17",
+      "op": "repeal",
+      "at": null,
+      "removed": 804,
+      "added": 0
+     },
+     {
+      "sec": "2",
+      "prov": "a1_s3",
+      "op": "strike",
+      "at": 65,
+      "removed": 28,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "two_senators_per_state",
+     "senators_elected_by_the_people",
+     "senate_term_six_years"
+    ],
+    "lint": {
+     "refs": 21,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": true,
+      "lost": [
+       {
+        "prov": "a1_s3",
+        "words": "two Senators from each State"
+       },
+       {
+        "prov": "am17",
+        "words": "two Senators from each State"
+       },
+       {
+        "prov": "am17",
+        "words": "each Senator shall have one vote"
+       }
+      ],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "probe__repeal_am12",
+   "what": "accepted; the 23rd Amendment then points at the twelfth article of amendment, which is not in force",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "repeal": "am12"
+     }
+    ],
+    "name": "probe__repeal_am12",
+    "note": "accepted; the 23rd Amendment then points at the twelfth article of amendment, which is not in force"
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am12",
+      "sha256": null
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1",
+      "prov": "am12",
+      "op": "repeal",
+      "at": null,
+      "removed": 2045,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "majority_of_electors_elects",
+     "house_contingent_election",
+     "old_elector_procedure_not_in_force"
+    ],
+    "lint": {
+     "refs": 22,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      },
+      {
+       "in": "am23",
+       "ref": "the twelfth article of amendment",
+       "target": "am12",
+       "why": "not in force",
+       "repeals": false,
+       "new": true
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "probe__strike_section",
+   "what": "accepted; Section 5 of the 20th Amendment then points at a Section 2 that is not there",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "am20",
+      "strike": "Section 2. The Congress shall assemble at least once in every year, and such meeting shall begin at noon on the 3d day of January, unless they shall by law appoint a different day.\n"
+     }
+    ],
+    "name": "probe__strike_section",
+    "note": "accepted; Section 5 of the 20th Amendment then points at a Section 2 that is not there"
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am20",
+      "sha256": "e5a05864c4104c549f03ec28dae6ae1d4e9dc946202437c15f3e2f17757bcfa6"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1",
+      "prov": "am20",
+      "op": "strike",
+      "at": 324,
+      "removed": 181,
+      "added": 0
+     }
+    ],
+    "fall": [
+     "congress_meets_january_3"
+    ],
+    "lint": {
+     "refs": 22,
+     "dangling": [
+      {
+       "in": "am20",
+       "ref": "Sections 1 and 2",
+       "target": "am20 Section 2",
+       "why": "no such section",
+       "repeals": false,
+       "new": true
+      },
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "probe__strike_clauses",
+   "what": "accepted; Article V then points at a fourth clause of Article I, Section 9 that is not there",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "in": "a1_s9",
+      "within": "No Money shall be drawn",
+      "strike": "No Title of Nobility shall be granted by the United States: And no Person holding any Office of Profit or Trust under them, shall, without the Consent of the Congress, accept of any present, Emolument, Office, or Title, of any kind whatever, from any King, Prince, or foreign State.\n"
+     },
+     {
+      "sec": "2",
+      "in": "a1_s9",
+      "strike": "No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law; and a regular Statement and Account of the Receipts and Expenditures of all public Money shall be published from time to time.\n"
+     },
+     {
+      "sec": "3",
+      "in": "a1_s9",
+      "strike": "No Preference shall be given by any Regulation of Commerce or Revenue to the Ports of one State over those of another: nor shall Vessels bound to, or from, one State, be obliged to enter, clear, or pay Duties in another.\n"
+     },
+     {
+      "sec": "4",
+      "in": "a1_s9",
+      "strike": "No Tax or Duty shall be laid on Articles exported from any State.\n"
+     },
+     {
+      "sec": "5",
+      "in": "a1_s9",
+      "strike": "No Capitation, or other direct, Tax shall be laid, unless in Proportion to the Census or enumeration herein before directed to be taken.\n"
+     }
+    ],
+    "name": "probe__strike_clauses",
+    "note": "accepted; Article V then points at a fourth clause of Article I, Section 9 that is not there"
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "a1_s9",
+      "sha256": "0c5dd3e25057152067b9876e996024d75683b4c4a5e6815acd8053664684aa0c"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1",
+      "prov": "a1_s9",
+      "op": "strike",
+      "at": 1163,
+      "removed": 283,
+      "added": 0
+     },
+     {
+      "sec": "2",
+      "prov": "a1_s9",
+      "op": "strike",
+      "at": 943,
+      "removed": 220,
+      "added": 0
+     },
+     {
+      "sec": "3",
+      "prov": "a1_s9",
+      "op": "strike",
+      "at": 722,
+      "removed": 221,
+      "added": 0
+     },
+     {
+      "sec": "4",
+      "prov": "a1_s9",
+      "op": "strike",
+      "at": 656,
+      "removed": 66,
+      "added": 0
+     },
+     {
+      "sec": "5",
+      "prov": "a1_s9",
+      "op": "strike",
+      "at": 519,
+      "removed": 137,
+      "added": 0
+     }
+    ],
+    "fall": [],
+    "lint": {
+     "refs": 22,
+     "dangling": [
+      {
+       "in": "a5",
+       "ref": "the first and fourth Clauses in the Ninth Section of the first Article",
+       "target": "a1_s9 clause 4",
+       "why": "no such clause",
+       "repeals": false,
+       "new": true
+      },
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  },
+  {
+   "name": "probe__new_references",
+   "what": "accepted; new words with references of each kind, some of them to things that are not there",
+   "bill": {
+    "title": "Probe",
+    "day": 20270101,
+    "clauses": [
+     {
+      "sec": "1",
+      "create": "am28",
+      "id": "Probe",
+      "title": "Probe",
+      "text": "Section 1. The eighteenth article of amendment and the thirty-first amendment have no effect on section 3 of this article.\nSection 2. Article VII and article IV of this Constitution and the second Clause in the fifth Section of the first Article stay as they are.\n"
+     }
+    ],
+    "name": "probe__new_references",
+    "note": "accepted; new words with references of each kind, some of them to things that are not there"
+   },
+   "outcome": {
+    "accepted": true,
+    "changed": [
+     {
+      "prov": "am28",
+      "sha256": "2d9c6bfaa83233d6e8c276b28b3cda2df0b18566c786f7724421ae87701c6437"
+     }
+    ],
+    "steps": [
+     {
+      "sec": "1",
+      "prov": "am28",
+      "op": "create",
+      "at": null,
+      "removed": 0,
+      "added": 264
+     }
+    ],
+    "fall": [],
+    "lint": {
+     "refs": 29,
+     "dangling": [
+      {
+       "in": "am21",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": true,
+       "new": false
+      },
+      {
+       "in": "am28",
+       "ref": "The eighteenth article of amendment",
+       "target": "am18",
+       "why": "not in force",
+       "repeals": false,
+       "new": true
+      },
+      {
+       "in": "am28",
+       "ref": "the thirty-first amendment",
+       "target": "am31",
+       "why": "no such provision",
+       "repeals": false,
+       "new": true
+      },
+      {
+       "in": "am28",
+       "ref": "section 3 of this article",
+       "target": "am28 Section 3",
+       "why": "no such section",
+       "repeals": false,
+       "new": true
+      }
+     ],
+     "article_v": {
+      "house": [
+       290,
+       435
+      ],
+      "senate": [
+       67,
+       100
+      ],
+      "states": [
+       38,
+       50
+      ],
+      "equal_suffrage": false,
+      "lost": [],
+      "senate_words": []
+     }
+    }
+   }
+  }
+ ]
+}

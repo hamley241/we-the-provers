@@ -1,0 +1,106 @@
+[
+ {
+  "id": "N01",
+  "unit": "E01",
+  "file": "USC/Model.lean",
+  "old": "def twoThirds (yes n : Nat) : Prop := 2 * n ≤ 3 * yes",
+  "new": "def twoThirds (yes n : Nat) : Prop := 2 * n < 3 * yes",
+  "kind": "wrong operator"
+ },
+ {
+  "id": "N02",
+  "unit": "E05",
+  "file": "USC/Model.lean",
+  "old": "def maxElections (served year : Nat) : Nat := if 2 * year < served then 1 else 2",
+  "new": "def maxElections (served year : Nat) : Nat := if 2 * year ≤ served then 1 else 2",
+  "kind": "wrong operator"
+ },
+ {
+  "id": "N03",
+  "unit": "E12",
+  "file": "USC/Model/Succession.lean",
+  "old": "if day < 4 then .fourDays (day + 1) else .normal",
+  "new": "if day < 3 then .fourDays (day + 1) else .normal",
+  "kind": "wrong number"
+ },
+ {
+  "id": "N04",
+  "unit": "E14",
+  "file": "USC/Model/Succession.lean",
+  "old": "2 * houseN ≤ 3 * houseYes ∧ 2 * senateN ≤ 3 * senateYes",
+  "new": "2 * houseN ≤ 3 * houseYes ∨ 2 * senateN ≤ 3 * senateYes",
+  "kind": "and/or"
+ },
+ {
+  "id": "N05",
+  "unit": "E16",
+  "file": "USC/Model/Elections.lean",
+  "old": "(fun i => Nat.blt n (2 * nth votes i))",
+  "new": "(fun i => Nat.ble n (2 * nth votes i))",
+  "kind": "wrong operator"
+ },
+ {
+  "id": "N06",
+  "unit": "E18",
+  "file": "USC/Model/Elections.lean",
+  "old": "(fun i => decide (0 < nth votes i ∧ (above votes i).length < 3))",
+  "new": "(fun i => decide (0 < nth votes i ∧ (above votes i).length ≤ 3))",
+  "kind": "wrong operator"
+ },
+ {
+  "id": "N07",
+  "unit": "E20",
+  "file": "USC/Model/Elections.lean",
+  "old": "  | false, true => .vicePresidentElectActs\n  | false, false => .asCongressProvides",
+  "new": "  | false, true => .asCongressProvides\n  | false, false => .vicePresidentElectActs",
+  "kind": "swapped results"
+ },
+ {
+  "id": "N08",
+  "unit": "E28",
+  "file": "USC/Model/Apportionment.lean",
+  "old": "30000 * house ≤ pop ∧ states ≤ house",
+  "new": "30000 * house ≤ pop ∧ states < house",
+  "kind": "wrong operator"
+ },
+ {
+  "id": "N09",
+  "unit": "E34",
+  "file": "USC/Model/Sunsets.lean",
+  "old": "if r % 10000 < 1015 then",
+  "new": "if r % 10000 ≤ 1015 then",
+  "kind": "wrong operator"
+ },
+ {
+  "id": "N10",
+  "unit": "E40",
+  "file": "USC/Model/Presentment.lean",
+  "old": "  !raisesRevenue || origin == .house",
+  "new": "  raisesRevenue || origin == .house",
+  "kind": "dropped negation"
+ },
+ {
+  "id": "N11",
+  "unit": "E43",
+  "file": "USC/Model/Presentment.lean",
+  "old": "decide (0 < v.denominator ∧ v.yes ≤ v.denominator)",
+  "new": "decide (0 ≤ v.denominator ∧ v.yes ≤ v.denominator)",
+  "kind": "wrong operator"
+ },
+ {
+  "id": "N12",
+  "unit": "E45",
+  "file": "USC/Model/Presentment.lean",
+  "old": "(if w.next == .sunday then 0 else 1) +",
+  "new": "(if w == .sunday then 0 else 1) +",
+  "kind": "off by one day"
+ },
+ {
+  "id": "N13",
+  "unit": "E47",
+  "file": "USC/Model/Presentment.lean",
+  "old": "  | .returnedWithObjections elapsed =>\n      decide (elapsed ≤ tenDayDeadline presented)",
+  "new": "  | .returnedWithObjections elapsed =>\n      decide (elapsed < tenDayDeadline presented)",
+  "kind": "wrong operator"
+ }
+]

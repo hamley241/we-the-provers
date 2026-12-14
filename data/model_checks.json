@@ -1,0 +1,2403 @@
+{
+ "schema": 1,
+ "note": "What each Python check of a Lean theorem tests. Written by `python3 tools/cases.py --write-manifest`; the ordinary run fails if this file differs. Lean proves each theorem for all inputs; the Python check tests only the finite bounds here. kind: exhaustive = every value in the finite domain of `bounds`; fixed = the listed cases; engine = operative text from tools/check.py; historical = rows of data/history/*.json. `bounds.python` is the source of the predicate (ast.unparse); `bounds.engine` lists the engine tests; `domains` gives the source of each named domain that a predicate uses. `definitions` classifies each top-level definition of the model files for tools/model_correspondence.py.",
+ "scope": [
+  "USC/Model.lean",
+  "USC/Model/*.lean",
+  "USC/Cases/*.lean"
+ ],
+ "domains": {
+  "N": "N = range(0, 130)",
+  "LISTS": "LISTS = [list(v) for k in range(6) for v in itertools.product(range(6), repeat=k)]",
+  "LEGAL": "LEGAL = [('normal',), ('ownDeclaration',), ('declaredByOthers',)] + [('fourDays', d) for d in range(5)] + [('congress', d) for d in range(22)]",
+  "KINDS": "KINDS = [UNABLE, ABLE, OTH, DAY, ('vote', 290, 435, 67, 100), ('vote', 0, 435, 0, 100)]",
+  "CONTEST": "CONTEST = [OTH, ABLE, OTH, ('vote', 0, 435, 0, 100)]",
+  "runs_to": "runs_to = lambda k: (list(es) for n in range(k + 1) for es in itertools.product(KINDS, repeat=n))",
+  "GRID": "GRID = sorted({x + k for x in (19450412, PROPOSED22, OPERATIVE22, 19530120) for k in (-1, 0, 1)} | {0, 19000101, 20000101})",
+  "TENURES": "TENURES = [(a, b) for a in GRID for b in GRID]",
+  "FIRST": "FIRST = [3, 8, 1, 5, 6, 4, 8, 1, 6, 10, 5, 5, 3]",
+  "POP2020": "POP2020 = 331108434",
+  "FEAT": "FEAT = ['provisos', 'importation', 'capitation', 'equalSuffrage', 'other']",
+  "words1788": "words1788 = [f in ('importation', 'capitation', 'equalSuffrage') for f in FEAT]",
+  "words1808": "words1808 = [f == 'equalSuffrage' for f in FEAT]",
+  "implied": "implied = [f in ('equalSuffrage', 'provisos') for f in FEAT]",
+  "PROPOSED22": "PROPOSED22, OPERATIVE22 = (19470321, 19510227)",
+  "OPERATIVE22": "PROPOSED22, OPERATIVE22 = (19470321, 19510227)",
+  "DAY": "DAY, OTH, ABLE, UNABLE = (('dayPasses',), ('othersDeclare',), ('presidentAble',), ('presidentUnable',))",
+  "OTH": "DAY, OTH, ABLE, UNABLE = (('dayPasses',), ('othersDeclare',), ('presidentAble',), ('presidentUnable',))",
+  "ABLE": "DAY, OTH, ABLE, UNABLE = (('dayPasses',), ('othersDeclare',), ('presidentAble',), ('presidentUnable',))",
+  "UNABLE": "DAY, OTH, ABLE, UNABLE = (('dayPasses',), ('othersDeclare',), ('presidentAble',), ('presidentUnable',))",
+  "MIN_AGE": "MIN_AGE = {'representative': 25, 'senator': 30, 'president': 35}",
+  "PROV": "PROV = 0",
+  "WEEKDAYS": "WEEKDAYS = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday']",
+  "CHAMBERS": "CHAMBERS = ['house', 'senate']",
+  "BOOLS": "BOOLS = [False, True]",
+  "MEASURE_KINDS": "MEASURE_KINDS = ['order', 'resolution', 'vote']",
+  "PRESENTMENT_TALLIES": "PRESENTMENT_TALLIES = [(y, d) for y in range(5) for d in range(5)] + [(66, 100), (67, 100), (68, 100), (289, 435), (290, 435), (291, 435)]",
+  "PRESENTMENT_VOTES": "PRESENTMENT_VOTES = [(c,) + t for c in CHAMBERS for t in PRESENTMENT_TALLIES]",
+  "TEN_DAY_DEADLINE": "TEN_DAY_DEADLINE = {'sunday': 11, 'monday': 11, 'tuesday': 11, 'wednesday': 12, 'thursday': 12, 'friday': 12, 'saturday': 12}",
+  "PRESENTMENT_CASES": "PRESENTMENT_CASES = [(w, a, p, o, t) for w in WEEKDAYS for a in PRESENTMENT_ACTIONS for p in BOOLS for o in CHAMBERS for t in PRESENTMENT_ATTEMPTS]",
+  "BILL_OUTCOMES": "BILL_OUTCOMES = ['lawBySignature', 'lawByOverride', 'lawByLapse', 'notLawReturned', 'notLawPreventedReturn']",
+  "LAW_OUTCOMES": "LAW_OUTCOMES = ['lawBySignature', 'lawByOverride', 'lawByLapse']",
+  "COMPENSATION_TIMES": "COMPENSATION_TIMES = range(9)",
+  "COMPENSATION_ELECTION_LISTS": "COMPENSATION_ELECTION_LISTS = [[], [0], [1], [2], [3], [4], [5], [6], [7], [8], [1, 2], [2, 1], [1, 1], [0, 4], [2, 4, 6], [6, 4, 2]]",
+  "COMPENSATION_CASES": "COMPENSATION_CASES = [(a, b, l) for a in COMPENSATION_TIMES for b in COMPENSATION_TIMES for l in COMPENSATION_ELECTION_LISTS]",
+  "COMPENSATION_ENACTMENT_LISTS": "COMPENSATION_ENACTMENT_LISTS = [[a] for a in COMPENSATION_TIMES] + [[a, b] for a in COMPENSATION_TIMES for b in COMPENSATION_TIMES] + [[a, b, c] for a in COMPENSATION_TIMES for b in COMPENSATION_TIMES for c in COMPENSATION_TIMES]",
+  "E": "E: data/history/elections.json, elections by year, 60 rows",
+  "A": "A: data/history/ratifications.json, amendments by number, 27 rows",
+  "RAT": "RAT: data/history/ratifications.json, 27 amendments and 6 unratified proposals",
+  "PR": "PR: data/history/presidents.json, presidents, 47 rows",
+  "votes_of": "votes_of = lambda y: sorted(E[y]['president_votes'].values(), reverse=True) (reads E: data/history/elections.json, 60 rows)",
+  "END": "END = check.END = 99999999"
+ },
+ "theorems": [
+  {
+   "theorem": "Model.ratify_50",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((three_fourths(y, 50) == (38 <= y) for y in range(1000)))"
+   }
+  },
+  {
+   "theorem": "Model.ratify_13",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((three_fourths(y, 13) == (10 <= y) for y in range(1000)))"
+   }
+  },
+  {
+   "theorem": "Model.blocking",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not three_fourths(y, n) for n in range(200) for y in range(n + 1) if n < 4 * (n - y)))"
+   }
+  },
+  {
+   "theorem": "Model.thirteen_block",
+   "lean_file": "USC/Model.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "not three_fourths(50 - 13, 50) and three_fourths(50 - 12, 50)"
+   }
+  },
+  {
+   "theorem": "Model.propose_house",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((two_thirds(y, 435) == (290 <= y) for y in range(1000)))"
+   }
+  },
+  {
+   "theorem": "Model.propose_senate",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((two_thirds(y, 100) == (67 <= y) for y in range(1000)))"
+   }
+  },
+  {
+   "theorem": "Model.convention_50",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((two_thirds(y, 50) == (34 <= y) for y in range(1000)))"
+   }
+  },
+  {
+   "theorem": "Model.one_third_blocks",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not two_thirds(y, y + no) for y in range(200) for no in range(200) if y + no < 3 * no))"
+   }
+  },
+  {
+   "theorem": "Model.electors_now",
+   "lean_file": "USC/Model.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "electors(435, 100, 3) == 538"
+   }
+  },
+  {
+   "theorem": "Model.electors_majority",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((majority(v, 538) == (270 <= v) for v in range(1000)))"
+   }
+  },
+  {
+   "theorem": "Model.electors_tie",
+   "lean_file": "USC/Model.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "269 + 269 == 538 and (not majority(269, 538))"
+   }
+  },
+  {
+   "theorem": "Model.one_winner",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not (majority(a, n) and majority(b, n)) for n in N for a in range(n + 1) for b in range(n + 1 - a)))"
+   }
+  },
+  {
+   "theorem": "Model.house_choice",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((majority(v, 50) == (26 <= v) for v in range(1000)))"
+   }
+  },
+  {
+   "theorem": "Model.house_tie",
+   "lean_file": "USC/Model.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "25 + 25 == 50 and (not majority(25, 50))"
+   }
+  },
+  {
+   "theorem": "Model.house_quorum",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((two_thirds(q, 50) == (34 <= q) for q in range(1000)))"
+   }
+  },
+  {
+   "theorem": "Model.senate_choice",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((majority(v, 100) == (51 <= v) for v in range(1000)))"
+   }
+  },
+  {
+   "theorem": "Model.tenure_le_ten_years",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((tenure(s, y) <= 10 * y for y in range(200) for s in range(4 * y + 1)))"
+   }
+  },
+  {
+   "theorem": "Model.ten_years_possible",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((tenure(2 * y, y) == 10 * y for y in range(2000)))"
+   }
+  },
+  {
+   "theorem": "Model.president_age_is_enough",
+   "lean_file": "USC/Model.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((MIN_AGE[o] <= age for o in MIN_AGE for age in range(150) if MIN_AGE['president'] <= age))"
+   }
+  },
+  {
+   "theorem": "Ribbon.lit_congr",
+   "lean_file": "USC/Model/Ribbon.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((lit(e, d) == lit(e, x) for e in ([], [5], [3, 9], [2, 6, 11]) for d in range(14) for x in range(14) if all(((p <= d) == (p <= x) for p in e))))"
+   }
+  },
+  {
+   "theorem": "Ribbon.follows_sound",
+   "lean_file": "USC/Model/Ribbon.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "the engine tests of the 10 ribbon theorems: Sunsets.importation_1808_still_printed, Sunsets.proviso_1808_still_printed, Sunsets.seven_years_18, Sunsets.seven_years_20, Sunsets.seven_years_21, Sunsets.seven_years_22, Sunsets.no_limit_27, Sunsets.effective_date_still_printed, Sunsets.exemption_still_printed, Sunsets.fourth_of_march"
+    ]
+   }
+  },
+  {
+   "theorem": "Ribbon.lit_two",
+   "lean_file": "USC/Model/Ribbon.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((lit([p, q], d) == (p <= d < q) for p in range(12) for q in range(p, 12) for d in range(14)))"
+   }
+  },
+  {
+   "theorem": "Ribbon.lit_one",
+   "lean_file": "USC/Model/Ribbon.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((lit([p], d) == (p <= d) for p in range(12) for d in range(14)))"
+   }
+  },
+  {
+   "theorem": "Entrenchment.provisos_do_not_name_article_v",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "engine",
+   "bounds": {
+    "python": "not speaks('a5', 17880621, 'this Article') and (not speaks('a5', 17880621, 'fifth Article')) and speaks('a5', 17880621, 'the first Article')",
+    "engine": [
+     "speaks('a5', 17880621, 'the first Article') == True"
+    ]
+   }
+  },
+  {
+   "theorem": "Entrenchment.article_v_never_amended",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "engine",
+   "bounds": {
+    "python": "len(P['a5']['edits']) == 1"
+   }
+  },
+  {
+   "theorem": "Entrenchment.stands_of_protects_limit",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "def general_two_step():\n    \"\"\"stands_iff, two_step, stands_of_protects_limit for each doctrine on 1 to 4 features.\"\"\"\n    ok = True\n    for n in range(1, 5):\n        F = list(range(n))\n        for limit in F:\n            for D in itertools.product([False, True], repeat=n):\n                R = reach_all(F, limit, D)\n                ruin = tuple([False] * n)\n                st = all((c[f] for c in R for f in F if D[f]))\n                if D[limit] and (not st):\n                    ok = False\n                if not D[limit] and ruin not in R:\n                    ok = False\n                if any(D) and st != D[limit]:\n                    ok = False\n    return ok"
+   }
+  },
+  {
+   "theorem": "Entrenchment.two_step",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "def general_two_step():\n    \"\"\"stands_iff, two_step, stands_of_protects_limit for each doctrine on 1 to 4 features.\"\"\"\n    ok = True\n    for n in range(1, 5):\n        F = list(range(n))\n        for limit in F:\n            for D in itertools.product([False, True], repeat=n):\n                R = reach_all(F, limit, D)\n                ruin = tuple([False] * n)\n                st = all((c[f] for c in R for f in F if D[f]))\n                if D[limit] and (not st):\n                    ok = False\n                if not D[limit] and ruin not in R:\n                    ok = False\n                if any(D) and st != D[limit]:\n                    ok = False\n    return ok"
+   }
+  },
+  {
+   "theorem": "Entrenchment.first_step_looks_harmless",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all(({g: g != l for g in range(n)}[f] is True for n in range(1, 6) for l in range(n) for f in range(n) if f != l))"
+   }
+  },
+  {
+   "theorem": "Entrenchment.stands_iff",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "def general_two_step():\n    \"\"\"stands_iff, two_step, stands_of_protects_limit for each doctrine on 1 to 4 features.\"\"\"\n    ok = True\n    for n in range(1, 5):\n        F = list(range(n))\n        for limit in F:\n            for D in itertools.product([False, True], repeat=n):\n                R = reach_all(F, limit, D)\n                ruin = tuple([False] * n)\n                st = all((c[f] for c in R for f in F if D[f]))\n                if D[limit] and (not st):\n                    ok = False\n                if not D[limit] and ruin not in R:\n                    ok = False\n                if any(D) and st != D[limit]:\n                    ok = False\n    return ok"
+   }
+  },
+  {
+   "theorem": "Entrenchment.words_alone_fall",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "not stands(FEAT, PROV, words1808)"
+   }
+  },
+  {
+   "theorem": "Entrenchment.words_alone_fell_before_1808",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "not stands(FEAT, PROV, words1788)"
+   }
+  },
+  {
+   "theorem": "Entrenchment.words1788_falls_in_two_steps",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "words1788[PROV] is False and tuple([False] * len(FEAT)) in reach_all(FEAT, PROV, words1788)"
+   }
+  },
+  {
+   "theorem": "Entrenchment.implied_stands",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "stands(FEAT, PROV, implied)"
+   }
+  },
+  {
+   "theorem": "Entrenchment.first_step_keeps_suffrage",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "FEAT.index('equalSuffrage') != PROV"
+   }
+  },
+  {
+   "theorem": "Entrenchment.readings_differ_only_on_the_limit",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((words1808[i] == implied[i] for i in range(5) if i != PROV)) and words1808[PROV] != implied[PROV]"
+   }
+  },
+  {
+   "theorem": "Entrenchment.consent_opens_it",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "(words1808[3] and (not (True and True))) is False"
+   }
+  },
+  {
+   "theorem": "Entrenchment.no_consent_keeps_it",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all(((words1808[i] and (not (False and FEAT[i] == 'equalSuffrage'))) == words1808[i] for i in range(5)))"
+   }
+  },
+  {
+   "theorem": "Sunsets.importation_1808_still_printed",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('a1_s9', d, 'shall not be prohibited by the Congress prior to the Year one thousand eight hundred and eight') == lit([17880621], d) for d in [0, 1, 17880620, 17880621, 17880622, 20261211, 99999999] + list(range(17880101, 20270101, 97))",
+     "each of [17880621] is an edit day of a1_s9"
+    ]
+   }
+  },
+  {
+   "theorem": "Sunsets.proviso_1808_still_printed",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('a5', d, 'no Amendment which may be made prior to the Year One thousand eight hundred and eight') == lit([17880621], d) for d in [0, 1, 17880620, 17880621, 17880622, 20261211, 99999999] + list(range(17880101, 20270101, 97))",
+     "each of [17880621] is an edit day of a5"
+    ]
+   }
+  },
+  {
+   "theorem": "Sunsets.limit_1808",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all(((y < 1808) == (y <= 1807) for y in range(3000)))"
+   }
+  },
+  {
+   "theorem": "Sunsets.twenty_years",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "1788 < 1808 and 1807 < 1808 and (not 1808 < 1808) and (1808 - 1788 == 20) and (len([y for y in range(1788, 3000) if y < 1808]) == 20)"
+   }
+  },
+  {
+   "theorem": "Sunsets.seven_years_18",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am18', d, 'within seven years from the date of the submission hereof to the States by the Congress') == lit([19190116, 19331205], d) for d in [0, 1, 17880620, 17880621, 19190115, 19190116, 19190117, 19331204, 19331205, 19331206, 20261211, 99999999] + list(range(17880101, 20270101, 97))",
+     "each of [19190116, 19331205] is an edit day of am18"
+    ]
+   }
+  },
+  {
+   "theorem": "Sunsets.seven_years_20",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am20', d, 'within seven years from the date of its submission') == lit([19330123], d) for d in [0, 1, 17880620, 17880621, 19330122, 19330123, 19330124, 20261211, 99999999] + list(range(17880101, 20270101, 97))",
+     "each of [19330123] is an edit day of am20"
+    ]
+   }
+  },
+  {
+   "theorem": "Sunsets.seven_years_21",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am21', d, 'within seven years from the date of the submission hereof to the States by the Congress') == lit([19331205], d) for d in [0, 1, 17880620, 17880621, 19331204, 19331205, 19331206, 20261211, 99999999] + list(range(17880101, 20270101, 97))",
+     "each of [19331205] is an edit day of am21"
+    ]
+   }
+  },
+  {
+   "theorem": "Sunsets.seven_years_22",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am22', d, 'several States within seven years from the date of its submission to the States by the Congress') == lit([19510227], d) for d in [0, 1, 17880620, 17880621, 19510226, 19510227, 19510228, 20261211, 99999999] + list(range(17880101, 20270101, 97))",
+     "each of [19510227] is an edit day of am22"
+    ]
+   }
+  },
+  {
+   "theorem": "Sunsets.no_limit_27",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am27', d, 'within seven years') == lit([], d) for d in [0, 1, 17880620, 17880621, 19920506, 19920507, 19920508, 20261211, 99999999] + list(range(17880101, 20270101, 97))",
+     "each of [] is an edit day of am27"
+    ]
+   }
+  },
+  {
+   "theorem": "Sunsets.lit_none",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not lit([], d) for d in (0, 17880621, END)))"
+   }
+  },
+  {
+   "theorem": "Sunsets.all_four_in_time",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "all((in_time(num(A[n]['proposed']), num(A[n]['completed'])) for n in (18, 20, 21, 22))) and [(num(A[n]['proposed']), num(A[n]['completed'])) for n in (18, 20, 21, 22)] == [(19171218, 19190116), (19320302, 19330123), (19330220, 19331205), (19470321, 19510227)] and all((ymd(num(A[n]['completed'])) <= ymd(num(A[n]['proposed'])).replace(year=ymd(num(A[n]['proposed'])).year + 7) for n in (18, 20, 21, 22)))"
+   }
+  },
+  {
+   "theorem": "Sunsets.nearest_22",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "19510227 - 19470321 == 39906 < 70000 and max((18, 20, 21, 22), key=lambda n: num(A[n]['completed']) - num(A[n]['proposed'])) == 22"
+   }
+  },
+  {
+   "theorem": "Sunsets.effective_date_still_printed",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am20', d, 'Sections 1 and 2 shall take effect on the 15th day of October following the ratification of this article.') == lit([19330123], d) for d in [0, 1, 17880620, 17880621, 19330122, 19330123, 19330124, 20261211, 99999999] + list(range(17880101, 20270101, 97))",
+     "each of [19330123] is an edit day of am20"
+    ]
+   }
+  },
+  {
+   "theorem": "Sunsets.sections_1_2_start",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "october_after(19330123) == 19331015"
+   }
+  },
+  {
+   "theorem": "Sunsets.october_is_after",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((r < october_after(r) for r in list(range(0, 200000)) + [y * 10000 + m * 100 + d for y in range(1788, 2101) for m in range(1, 13) for d in range(1, 32)]))"
+   }
+  },
+  {
+   "theorem": "Sunsets.october_within_a_year",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((october_after(r) <= r + 10000 for r in list(range(0, 200000)) + [y * 10000 + m * 100 + d for y in range(1788, 2101) for m in range(1, 13) for d in range(1, 32)]))"
+   }
+  },
+  {
+   "theorem": "Sunsets.days_to_wait",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "31 - 23 + 28 + 31 + 30 + 31 + 30 + 31 + 31 + 30 + 15 == 265 == (date(1933, 10, 15) - date(1933, 1, 23)).days"
+   }
+  },
+  {
+   "theorem": "Sunsets.exemption_still_printed",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am22', d, 'this Article shall not apply to any person holding the office of President when this Article was proposed by the Congress') == lit([19510227], d) for d in [0, 1, 17880620, 17880621, 19510226, 19510227, 19510228, 20261211, 99999999] + list(range(17880101, 20270101, 97))",
+     "each of [19510227] is an edit day of am22"
+    ]
+   }
+  },
+  {
+   "theorem": "Sunsets.one_person_both_clauses",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "19450412 <= 19470321 <= 19510227 < 19530120 and [(num(p['took_office']), num(p['left_office'])) for p in PR if p['name'] == 'Harry S. Truman'] == [(19450412, 19530120)]"
+   }
+  },
+  {
+   "theorem": "Sunsets.exempt_unique",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not (exempt(t) and exempt(u)) for t in TENURES for u in TENURES if t[1] <= u[0]))"
+   }
+  },
+  {
+   "theorem": "Sunsets.exempt_of_holds_both",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((holds(t, e) for t in TENURES if exempt(t) for d in GRID if holds(t, d) for e in GRID if PROPOSED22 <= e <= d))"
+   }
+  },
+  {
+   "theorem": "Sunsets.remainder_needs_both_dates",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((remainder_applies(t) == (t[0] <= PROPOSED22 and OPERATIVE22 < t[1]) for t in TENURES))"
+   }
+  },
+  {
+   "theorem": "Sunsets.truman_exempt",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "remainder_applies((19450412, 19530120)) and [(num(p['took_office']), num(p['left_office'])) for p in PR if p['name'] == 'Harry S. Truman'] == [(19450412, 19530120)] and ([p['name'] for p in PR if p['left_office'] and remainder_applies((num(p['took_office']), num(p['left_office'])))] == ['Harry S. Truman'])"
+   }
+  },
+  {
+   "theorem": "Sunsets.fourth_of_march",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am12', d, 'before the fourth day of March next following') == lit([18040615, 19330123], d) for d in [0, 1, 17880620, 17880621, 18040614, 18040615, 18040616, 19330122, 19330123, 19330124, 20261211, 99999999] + list(range(17880101, 20270101, 97))",
+     "each of [18040615, 19330123] is an edit day of am12"
+    ]
+   }
+  },
+  {
+   "theorem": "Elections.old_rule_struck",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('a2_s1', 18040614, 'vote by Ballot for two Persons') == True",
+     "speaks('a2_s1', 18040615, 'vote by Ballot for two Persons') == False"
+    ]
+   }
+  },
+  {
+   "theorem": "Elections.march_rule_struck",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am12', 19330122, 'then the Vice-President shall act as President') == True",
+     "speaks('am12', 19330123, 'then the Vice-President shall act as President') == False"
+    ]
+   }
+  },
+  {
+   "theorem": "Elections.count12_elected_has_majority",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((majority(nth(list(v), count12(list(v), n)[1]), n) for k in range(5) for v in itertools.product(range(8), repeat=k) for n in range(10) if count12(list(v), n)[0] == 'elected'))"
+   }
+  },
+  {
+   "theorem": "Elections.at_most_one_winner",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not (majority(a, n) and majority(b, n)) for n in N for a in range(n + 1) for b in range(n + 1 - a)))"
+   }
+  },
+  {
+   "theorem": "Elections.second_never_wins",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not majority(b, n) for n in N for a in range(n + 1) for b in range(min(a, n - a) + 1)))"
+   }
+  },
+  {
+   "theorem": "Elections.three_way_no_majority",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not majority((n + 2) // 3, n) for n in range(2, 5000))) and majority((1 + 2) // 3, 1)"
+   }
+  },
+  {
+   "theorem": "Elections.tie_538",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "count12([269, 269], 538) == ('house',) and 269 + 269 == 538"
+   }
+  },
+  {
+   "theorem": "Elections.tie_iff_even",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((any((a + a == n for a in range(n + 1))) == (n % 2 == 0) for n in range(600)))"
+   }
+  },
+  {
+   "theorem": "Elections.examples_majority",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "count12([270, 268], 538) == ('elected', 0) and count12([271, 266], 538) == ('elected', 0) and (count12([184, 185], 369) == ('elected', 1)) and (votes_of('2000') == [271, 266]) and (votes_of('1876') == [185, 184]) and (E['1876']['electors_appointed'] == 369)"
+   }
+  },
+  {
+   "theorem": "Elections.election_1824",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "count12([99, 84, 41, 37], 261) == ('house',) and sum([99, 84, 41, 37]) == 261 and (not majority(99, 261)) and majority(131, 261) and (not majority(130, 261)) and (votes_of('1824') == [99, 84, 41, 37]) and (E['1824']['electors_appointed'] == 261) and (E['1824']['how'] == 'house')"
+   }
+  },
+  {
+   "theorem": "Elections.fourth_is_out",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "[99, 84, 41, 37][:3] == [99, 84, 41] and 37 < 41 and (E['1824']['president_votes']['Henry Clay'] == 37)"
+   }
+  },
+  {
+   "theorem": "Elections.mem_houseList",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all(((i in house_list(v)) == (i < len(v) and 0 < nth(v, i) and (len(above(v, i)) < 3)) for v in LISTS for i in range(7)))"
+   }
+  },
+  {
+   "theorem": "Elections.nth_mem",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((nth(v, i) in v for v in LISTS for i in range(len(v))))"
+   }
+  },
+  {
+   "theorem": "Elections.nth_le_top",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((nth(v, i) <= top(v) for v in LISTS for i in range(7)))"
+   }
+  },
+  {
+   "theorem": "Elections.exists_top",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((any((nth(v, i) == top(v) for i in range(len(v)))) for v in LISTS if v))"
+   }
+  },
+  {
+   "theorem": "Elections.top_pos",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((0 < top(v) for v in LISTS if 0 < sum(v)))"
+   }
+  },
+  {
+   "theorem": "Elections.nth_inj",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((i == j for v in LISTS if len(set(v)) == len(v) for i in range(len(v)) for j in range(len(v)) if nth(v, i) == nth(v, j)))"
+   }
+  },
+  {
+   "theorem": "Elections.above_le",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((len(above(v, j)) <= len(above(v, i)) for v in LISTS for i in range(7) for j in range(7) if nth(v, i) <= nth(v, j)))"
+   }
+  },
+  {
+   "theorem": "Elections.above_lt",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((len(above(v, j)) < len(above(v, i)) for v in LISTS for i in range(7) for j in range(len(v)) if nth(v, i) < nth(v, j)))"
+   }
+  },
+  {
+   "theorem": "Elections.houseList_le_three_of_nodup",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((len(house_list(v)) <= 3 for v in LISTS if len(set(v)) == len(v)))"
+   }
+  },
+  {
+   "theorem": "Elections.houseList_up_closed",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((j in house_list(v) for v in LISTS for i in house_list(v) for j in range(len(v)) if nth(v, i) <= nth(v, j)))"
+   }
+  },
+  {
+   "theorem": "Elections.leaders_in_houseList",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((i in house_list(v) for v in LISTS for i in leaders(v) if 0 < nth(v, i)))"
+   }
+  },
+  {
+   "theorem": "Elections.houseList_from_house",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((house_list(v) for v in LISTS for n in range(13) if count12(v, n) == ('house',) and sum(v) <= n and (0 < sum(v)))) and house_list([0, 0]) == [] and (count12([0, 0], 1) == ('house',))"
+   }
+  },
+  {
+   "theorem": "Elections.houseList_1824",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "house_list([99, 84, 41, 37]) == [0, 1, 2] and votes_of('1824') == [99, 84, 41, 37] and (E['1824']['president_votes']['Henry Clay'] == 37)"
+   }
+  },
+  {
+   "theorem": "Elections.houseList_tie",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "house_list([10, 9, 8, 8]) == [0, 1, 2, 3]"
+   }
+  },
+  {
+   "theorem": "Elections.two_majorities_possible",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "majority(73, 138) and 73 + 73 <= 2 * 138 and majority(6, 10) and (6 + 6 + 6 <= 2 * 10)"
+   }
+  },
+  {
+   "theorem": "Elections.four_majorities_impossible",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not (majority(a, n) and majority(b, n) and majority(c, n) and majority(e, n)) for n in range(0, 9) for a in range(2 * n + 1) for b in range(2 * n + 1 - a) for c in range(2 * n + 1 - a - b) for e in range(2 * n + 1 - a - b - c)))"
+   }
+  },
+  {
+   "theorem": "Elections.election_1800",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "count_old([73, 73, 65, 64, 1], 138) == ('houseTie',) and sum([73, 73, 65, 64, 1]) == 2 * 138 and (leaders([73, 73, 65, 64, 1]) == [0, 1]) and (votes_of('1800') == [73, 73, 65, 64, 1]) and (E['1800']['electors_appointed'] == 138) and (E['1800']['how'] == 'house')"
+   }
+  },
+  {
+   "theorem": "Elections.one_vote_less",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "count_old([73, 72, 65, 64, 2], 138) == ('elected', 0)"
+   }
+  },
+  {
+   "theorem": "Elections.election_1796",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "count_old([71, 68, 59, 30, 15, 11, 7, 5, 3, 2, 2, 2, 1], 138) == ('elected', 0) and sum([71, 68, 59, 30, 15, 11, 7, 5, 3, 2, 2, 2, 1]) == 276 and (votes_of('1796') == [71, 68, 59, 30, 15, 11, 7, 5, 3, 2, 2, 2, 1]) and (E['1796']['president'] == 'John Adams')"
+   }
+  },
+  {
+   "theorem": "Elections.no_such_tie_after_1804",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "not 73 + 73 <= 138"
+   }
+  },
+  {
+   "theorem": "Elections.house_reads_model",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((house_chooses(s, p, v) == (two_thirds(p, s) and majority(v, s)) for s in range(60) for p in range(60) for v in range(60)))"
+   }
+  },
+  {
+   "theorem": "Elections.house_one_choice",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not (house_chooses(s, p, x) and house_chooses(s, p, y)) for s in range(56) for p in range(s + 1) for x in range(p + 1) for y in range(p + 1 - x)))"
+   }
+  },
+  {
+   "theorem": "Elections.house_50",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((house_chooses(50, p, v) == (34 <= p and 26 <= v) for p in range(120) for v in range(120)))"
+   }
+  },
+  {
+   "theorem": "Elections.absent_states_do_not_lower_it",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "house_chooses(50, 34, 26) and (not house_chooses(50, 34, 25))"
+   }
+  },
+  {
+   "theorem": "Elections.house_can_deadlock",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "not house_chooses(50, 50, 25) and (not house_chooses(50, 50, 24)) and (not house_chooses(50, 50, 20)) and (20 + 20 + 10 == 50)"
+   }
+  },
+  {
+   "theorem": "Elections.seventeen_states_stop_it",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not house_chooses(50, 33, v) for v in range(500))) and 50 - 17 == 33"
+   }
+  },
+  {
+   "theorem": "Elections.house_1801",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "not house_chooses(16, 16, 8) and house_chooses(16, 16, 10) and (8 + 6 + 2 == 16) and (10 + 4 + 2 == 16) and (sum((1 for a in RAT['admissions'] if a['date'] <= '1801-02-17')) == 16)"
+   }
+  },
+  {
+   "theorem": "Elections.house_1825",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "house_chooses(24, 24, 13) and (not house_chooses(24, 24, 12)) and (13 + 7 + 4 == 24) and (sum((1 for a in RAT['admissions'] if a['date'] <= '1825-02-09')) == 24)"
+   }
+  },
+  {
+   "theorem": "Elections.deadlock_has_an_answer",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((at_noon(False, vp) != 'president' for vp in (False, True)))"
+   }
+  },
+  {
+   "theorem": "Elections.vice_president_acts",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "at_noon(False, True) == 'vicePresidentElectActs'"
+   }
+  },
+  {
+   "theorem": "Elections.text_names_no_person",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "at_noon(False, False) == 'asCongressProvides'"
+   }
+  },
+  {
+   "theorem": "Elections.senate_100",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((senate_chooses(100, p, v) == (67 <= p and 51 <= v) for p in range(200) for v in range(200)))"
+   }
+  },
+  {
+   "theorem": "Elections.senate_1837",
+   "lean_file": "USC/Model/Elections.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "senate_chooses(52, 49, 33) and (not senate_chooses(52, 49, 16)) and (not majority(147, 294)) and majority(148, 294) and (E['1836']['vice_president_votes']['Richard M. Johnson'] == 147) and (E['1836']['electors_appointed'] == 294) and (2 * sum((1 for a in RAT['admissions'] if a['date'] <= '1837-02-08')) == 52)"
+   }
+  },
+  {
+   "theorem": "Succession.becomes_president_is_new",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am25', 19670210, 'the Vice President shall become President') == True",
+     "speaks('a2_s1', 19670209, 'shall become President') == False"
+    ]
+   }
+  },
+  {
+   "theorem": "Succession.section_1_leaves_a_vacancy",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((president_leaves((p, v))[1] is False for p in (False, True) for v in (False, True)))"
+   }
+  },
+  {
+   "theorem": "Succession.section_1_gives_a_president",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "president_leaves((True, True))[0] is True"
+   }
+  },
+  {
+   "theorem": "Succession.two_vacancies",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "president_leaves((True, False)) == (False, False)"
+   }
+  },
+  {
+   "theorem": "Succession.no_president_no_nomination",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((fill_vacancy((False, v), a, b, c, e) == (False, v) for v in (False, True) for a in range(6) for b in range(6) for c in range(6) for e in range(6)))"
+   }
+  },
+  {
+   "theorem": "Succession.both_houses_confirm",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "confirmed(218, 435, 51, 100) and (not confirmed(217, 435, 100, 100)) and (not confirmed(435, 435, 50, 100))"
+   }
+  },
+  {
+   "theorem": "Succession.confirmed_reads_model",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((confirmed(a, b, c, e) == (majority(a, b) and majority(c, e)) for a in range(9) for b in range(9) for c in range(9) for e in range(9)))"
+   }
+  },
+  {
+   "theorem": "Succession.the_two_times",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "confirmed(387, 387 + 35, 92, 92 + 3) and confirmed(287, 287 + 128, 90, 90 + 7)"
+   }
+  },
+  {
+   "theorem": "Succession.neither_elected",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "fill_vacancy(president_leaves(fill_vacancy((True, False), 387, 422, 92, 95)), 287, 415, 90, 97) == (True, True)"
+   }
+  },
+  {
+   "theorem": "Succession.fillVacancy_preserves_no_orphan",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not fill_vacancy(o, hy, hn, sy, sn)[1] or fill_vacancy(o, hy, hn, sy, sn)[0] for o in ((False, False), (True, False), (True, True)) for hy in range(8) for hn in range(8) for sy in range(8) for sn in range(8)))"
+   }
+  },
+  {
+   "theorem": "Succession.without_two_thirds_president_resumes",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((step(('congress', d), ('vote', hy, hn, sy, sn)) == ('normal',) for d in (0, 7, 21) for hy in range(12) for hn in range(12) for sy in range(12) for sn in range(12) if not (two_thirds(hy, hn) and two_thirds(sy, sn))))"
+   }
+  },
+  {
+   "theorem": "Succession.with_two_thirds_vice_president_continues",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((step(('congress', d), ('vote', hy, hn, sy, sn)) == ('declaredByOthers',) for d in (0, 7, 21) for hy in range(12) for hn in range(12) for sy in range(12) for sn in range(12) if two_thirds(hy, hn) and two_thirds(sy, sn)))"
+   }
+  },
+  {
+   "theorem": "Succession.one_house_is_enough",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "after_vote(289, 435, 100, 100) == ('normal',) and after_vote(435, 435, 66, 100) == ('normal',) and (after_vote(290, 435, 67, 100) == ('declaredByOthers',))"
+   }
+  },
+  {
+   "theorem": "Succession.section_3_ends_at_once",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "run(('normal',), [UNABLE, ABLE]) == ('normal',)"
+   }
+  },
+  {
+   "theorem": "Succession.section_4_does_not_end_at_once",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "run(('normal',), [OTH, ABLE]) == ('fourDays', 0)"
+   }
+  },
+  {
+   "theorem": "Succession.four_days_no_answer",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "run(('fourDays', 0), [DAY] * 4) == ('fourDays', 4) and run(('fourDays', 0), [DAY] * 5) == ('normal',) and (step(('fourDays', 4), OTH) == ('congress', 0))"
+   }
+  },
+  {
+   "theorem": "Succession.twenty_one_days_no_decision",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "run(('congress', 0), [DAY] * 21) == ('congress', 21) and run(('congress', 0), [DAY] * 22) == ('normal',) and (step(('congress', 21), ('vote', 290, 435, 67, 100)) == ('declaredByOthers',))"
+   }
+  },
+  {
+   "theorem": "Succession.longest_without_a_vote",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "acting(run(('fourDays', 0), [DAY] * 4 + [OTH] + [DAY] * 21)) and run(('fourDays', 0), [DAY] * 4 + [OTH] + [DAY] * 22) == ('normal',) and (max((len([1 for i in range(len(seq) + 1) if acting(run(('fourDays', 0), seq[:i]))]) for seq in [[DAY] * a + [OTH] + [DAY] * 40 for a in range(5)] + [[DAY] * 40])) == 1 + 4 + 1 + 21)"
+   }
+  },
+  {
+   "theorem": "Succession.run_append",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((run(p, xs + ys) == run(run(p, xs), ys) for p in LEGAL for xs in runs_to(2) for ys in runs_to(2)))"
+   }
+  },
+  {
+   "theorem": "Succession.run_days_normal",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((run(('normal',), [DAY] * n) == ('normal',) for n in range(80)))"
+   }
+  },
+  {
+   "theorem": "Succession.run_days_fourDays",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((run(('fourDays', d), [DAY] * n) == (('fourDays', d + n) if d + n <= 4 else ('normal',)) for d in range(5) for n in range(80)))"
+   }
+  },
+  {
+   "theorem": "Succession.run_days_congress",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((run(('congress', d), [DAY] * n) == (('congress', d + n) if d + n <= 21 else ('normal',)) for d in range(22) for n in range(80)))"
+   }
+  },
+  {
+   "theorem": "Succession.longest_without_a_vote_general",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((acting(run(('fourDays', 0), [DAY] * four + [OTH] + [DAY] * congress)) == (congress <= 21) for four in range(5) for congress in range(80)))"
+   }
+  },
+  {
+   "theorem": "Succession.longest_without_a_vote_bound",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((four + congress <= 25 for four in range(5) for congress in range(80) if acting(run(('fourDays', 0), [DAY] * four + [OTH] + [DAY] * congress)))) and acting(run(('fourDays', 0), [DAY] * 4 + [OTH] + [DAY] * 21))"
+   }
+  },
+  {
+   "theorem": "Succession.step_keeps_clock",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((clock_legal(step(p, e)) for p in LEGAL for e in KINDS))"
+   }
+  },
+  {
+   "theorem": "Succession.run_keeps_clock",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((clock_legal(run(p, es)) for p in LEGAL for es in runs_to(3)))"
+   }
+  },
+  {
+   "theorem": "Succession.run_clock_bounds",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((clock_legal(step(p, e)) for p in LEGAL for e in KINDS)) and all((clock_legal(run(('normal',), es)) for es in runs_to(6)))"
+   }
+  },
+  {
+   "theorem": "Succession.can_repeat",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "run(('normal',), [OTH, ABLE, OTH, ('vote', 0, 435, 0, 100), OTH]) == ('declaredByOthers',)"
+   }
+  },
+  {
+   "theorem": "Succession.contests_return_to_normal",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((run(('normal',), CONTEST * n) == ('normal',) for n in range(250)))"
+   }
+  },
+  {
+   "theorem": "Succession.can_repeat_without_limit",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((run(('normal',), CONTEST * n + [OTH]) == ('declaredByOthers',) for n in range(250)))"
+   }
+  },
+  {
+   "theorem": "Succession.president_can_ask_again",
+   "lean_file": "USC/Model/Succession.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "run(('congress', 3), [('vote', 290, 435, 67, 100), ABLE]) == ('fourDays', 0)"
+   }
+  },
+  {
+   "theorem": "Apportionment.ceiling_never_amended",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "engine",
+   "bounds": {
+    "python": "all((speaks('a1_s2', d, 'shall not exceed one for every thirty Thousand, but each State shall have at Least one Representative') for d in [17880621] + [e['day'] for e in P['a1_s2']['edits']] + [e['day'] - 1 for e in P['a1_s2']['edits'][1:]] + [20261211, END]))"
+   }
+  },
+  {
+   "theorem": "Apportionment.no_435",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('a1_s2', 20261211, '435') == False",
+     "speaks('a1_s2', 20261211, 'four hundred') == False"
+    ]
+   }
+  },
+  {
+   "theorem": "Apportionment.ceiling",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all(((30000 * h <= p) == (h <= p // 30000) for h in range(40) for p in range(0, 1200000, 997)))"
+   }
+  },
+  {
+   "theorem": "Apportionment.bounds",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((allowed(p, s, h) == (s <= h <= p // 30000) for s in range(8) for h in range(30) for p in range(0, 900000, 4999)))"
+   }
+  },
+  {
+   "theorem": "Apportionment.every_size_between",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((allowed(p, s, h) for s in range(8) for p in range(0, 900000, 4999) for h in range(s, p // 30000 + 1)))"
+   }
+  },
+  {
+   "theorem": "Apportionment.possible_iff",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((any((allowed(p, s, h) for h in range(60))) == (30000 * s <= p) for s in range(12) for p in range(0, 500000, 2503)))"
+   }
+  },
+  {
+   "theorem": "Apportionment.growth_keeps_it",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((allowed(p2, s, h) for s in range(5) for h in range(12) for p in range(0, 400000, 9973) for p2 in range(p, 400000, 9973) if allowed(p, s, h)))"
+   }
+  },
+  {
+   "theorem": "Apportionment.first_house",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "engine",
+   "bounds": {
+    "python": "len(FIRST) == 13 and sum(FIRST) == 65 and (first_numbers_from_text() == FIRST)"
+   }
+  },
+  {
+   "theorem": "Apportionment.first_floor",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((1 <= r for r in FIRST)) and FIRST.count(1) == 2"
+   }
+  },
+  {
+   "theorem": "Apportionment.first_electors",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "2 * len(FIRST) == 26 and sum(FIRST) + 2 * len(FIRST) == 91"
+   }
+  },
+  {
+   "theorem": "Apportionment.first_ceiling",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((allowed(p, 13, 65) == (1950000 <= p) for p in range(1900000, 2000001, 1)))"
+   }
+  },
+  {
+   "theorem": "Apportionment.first_majority",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "65 < 2 * 33 and (not 65 < 2 * 32) and (10 + 8 + 8 == 26) and (sorted(FIRST)[-3:] == [8, 8, 10])"
+   }
+  },
+  {
+   "theorem": "Apportionment.state_allowed_iff_bounds",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((state_allowed(p, r) == (1 <= r <= p // 30000) for p in range(30000, 400000, 2999) for r in range(0, 16)))"
+   }
+  },
+  {
+   "theorem": "Apportionment.sum_state_ceilings_le_national",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((sum((x // 30000 for x in ps)) <= sum(ps) // 30000 for ps in [[], [0], [29999, 29999], [59999, 1], [30000] * 5, [45000, 45000, 45000], [i * 7919 % 200000 for i in range(30)]])) and sum((x // 30000 for x in [45000, 45000])) < sum([45000, 45000]) // 30000"
+   }
+  },
+  {
+   "theorem": "Apportionment.state_total_le_national",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((sum((s[1] for s in st)) <= sum((s[0] for s in st)) // 30000 for total in (30000, 95000, 400000, 1000000) for st in STATE_ALLOCS(total))) and (not sum((s[1] for s in [(0, 1), (60000, 2)])) <= 60000 // 30000)"
+   }
+  },
+  {
+   "theorem": "Apportionment.one_is_always_allowed",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((state_allowed(p, 1) for p in range(0, 200000, 7)))"
+   }
+  },
+  {
+   "theorem": "Apportionment.small_state",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((state_allowed(p, r) == (r == 1) for p in range(0, 60000, 13) for r in range(6))) and state_allowed(60000, 2)"
+   }
+  },
+  {
+   "theorem": "Apportionment.state_most",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((r <= p // 30000 or r == 1 for p in range(0, 400000, 1009) for r in range(20) if state_allowed(p, r)))"
+   }
+  },
+  {
+   "theorem": "Presentment.ten_day_deadline_boundary",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "len(WEEKDAYS) == 7 and all((deadline_is_tenth_counted_day(w) for w in WEEKDAYS))"
+   }
+  },
+  {
+   "theorem": "Presentment.maximum_calendar_deadline",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "TEN_DAY_DEADLINE['wednesday'] == 12 and all((TEN_DAY_DEADLINE[w] <= 12 for w in WEEKDAYS)) and (sorted({TEN_DAY_DEADLINE[w] for w in WEEKDAYS}) == [11, 12]) and ([counted_days_after('wednesday', n) for n in (11, 12, 13)] == [9, 10, 11])"
+   }
+  },
+  {
+   "theorem": "Presentment.not_always_ten_calendar_days",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "[w for w in WEEKDAYS if TEN_DAY_DEADLINE[w] != 10] == WEEKDAYS and TEN_DAY_DEADLINE['wednesday'] == 12 and ([counted_days_after('wednesday', n) for n in (9, 10, 11)] == [8, 9, 9])"
+   }
+  },
+  {
+   "theorem": "Presentment.override_approved_iff",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "len(PRESENTMENT_VOTES) == 2 * len(PRESENTMENT_TALLIES) and all((override_approved(o, f, s) == override_spelled_out(o, f, s) for o in CHAMBERS for f in PRESENTMENT_VOTES for s in PRESENTMENT_VOTES)) and override_approved('house', ('house', 290, 435), ('senate', 67, 100)) and override_approved('senate', ('senate', 67, 100), ('house', 290, 435)) and override_approved('house', ('house', 2, 3), ('senate', 2, 3)) and (not override_approved('house', ('house', 289, 435), ('senate', 67, 100))) and (not override_approved('senate', ('senate', 67, 100), ('house', 289, 435))) and (not override_approved('house', ('house', 290, 435), ('senate', 66, 100))) and (not override_approved('house', ('house', 1, 3), ('senate', 2, 3))) and (not override_approved('house', ('senate', 67, 100), ('house', 290, 435))) and (not override_approved('senate', ('house', 290, 435), ('senate', 67, 100))) and (not override_approved('house', ('house', 0, 0), ('senate', 67, 100))) and (not override_approved('house', ('house', 290, 435), ('senate', 0, 0))) and two_thirds(4, 3) and (not override_approved('house', ('house', 4, 3), ('senate', 67, 100))) and (not override_approved('senate', ('senate', 67, 100), ('house', 4, 3)))"
+   }
+  },
+  {
+   "theorem": "Presentment.revenue_origin_iff",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((revenue_origin_ok(True, o) == (o == 'house') for o in CHAMBERS)) and revenue_origin_ok(True, 'house') and (not revenue_origin_ok(True, 'senate'))"
+   }
+  },
+  {
+   "theorem": "Presentment.bill_presentment_iff",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((bill_requires_presentment(h, s) == (h is True and s is True) for h in BOOLS for s in BOOLS))"
+   }
+  },
+  {
+   "theorem": "Presentment.other_measure_presentment_iff",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((other_requires_presentment(k, c, q) == (c is True and q is False) for k in MEASURE_KINDS for c in BOOLS for q in BOOLS))"
+   }
+  },
+  {
+   "theorem": "Presentment.repassage_needs_disapproval",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not other_clears(k, True, False, False, False, o, f, s) for k in MEASURE_KINDS for o in CHAMBERS for f in PRESENTMENT_VOTES for s in PRESENTMENT_VOTES)) and other_clears('resolution', True, False, False, True, 'house', ('house', 2, 3), ('senate', 67, 100)) and (not other_clears('resolution', True, False, False, False, 'house', ('house', 2, 3), ('senate', 67, 100)))"
+   }
+  },
+  {
+   "theorem": "Presentment.outcomes_exhaustive",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((bill_outcome(c) in BILL_OUTCOMES for c in PRESENTMENT_CASES)) and outcome_witnesses()"
+   }
+  },
+  {
+   "theorem": "Presentment.outcomes_exclusive",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "len(set(BILL_OUTCOMES)) == len(BILL_OUTCOMES) == 5 and outcome_witnesses()"
+   }
+  },
+  {
+   "theorem": "Presentment.law_iff_three_paths",
+   "lean_file": "USC/Model/Presentment.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "len(PRESENTMENT_CASES) == 7 * 31 * 2 * 2 * 8 and all(((bill_outcome(c) in LAW_OUTCOMES) == law_by_paths(c) for c in PRESENTMENT_CASES)) and outcome_witnesses()"
+   }
+  },
+  {
+   "theorem": "Compensation.varying_law_clears_iff",
+   "lean_file": "USC/Model/Compensation.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "len(COMPENSATION_CASES) == 9 * 9 * 16 and all((comp_clears(True, *c) == any((c[0] < e <= c[1] for e in c[2])) for c in COMPENSATION_CASES)) and any((comp_clears(True, *c) for c in COMPENSATION_CASES)) and (not all((comp_clears(True, *c) for c in COMPENSATION_CASES))) and comp_clears(True, 1, 4, [2]) and comp_clears(True, 1, 4, [4]) and comp_clears(True, 1, 4, [6, 4, 2]) and (not comp_clears(True, 1, 4, [1])) and (not comp_clears(True, 1, 4, [0])) and (not comp_clears(True, 1, 4, [5])) and (not comp_clears(True, 1, 4, []))"
+   }
+  },
+  {
+   "theorem": "Compensation.nonvarying_clause_no_bar",
+   "lean_file": "USC/Model/Compensation.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((comp_clears(False, *c) for c in COMPENSATION_CASES)) and comp_clears(False, 0, 0, []) and (not comp_clears(True, 0, 0, [])) and comp_clears(False, 5, 2, []) and (not comp_clears(True, 5, 2, [3]))"
+   }
+  },
+  {
+   "theorem": "Compensation.election_before_or_at_law_does_not_count",
+   "lean_file": "USC/Model/Compensation.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "sum((1 for a in COMPENSATION_TIMES for b in COMPENSATION_TIMES for e in COMPENSATION_TIMES if e <= a)) == 405 and all((not comp_clears(True, a, b, [e]) for a in COMPENSATION_TIMES for b in COMPENSATION_TIMES for e in COMPENSATION_TIMES if e <= a)) and all((not comp_clears(True, *c) for c in COMPENSATION_CASES if all((e <= c[0] for e in c[2])))) and all((comp_clears(True, a, b, [a + 1]) for a in COMPENSATION_TIMES for b in COMPENSATION_TIMES if a + 1 <= b)) and (not comp_clears(True, 3, 5, [2])) and (not comp_clears(True, 3, 5, [3])) and comp_clears(True, 3, 5, [4])"
+   }
+  },
+  {
+   "theorem": "Compensation.no_immediate_effect",
+   "lean_file": "USC/Model/Compensation.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not comp_clears(True, a, a, l) for a in COMPENSATION_TIMES for l in COMPENSATION_ELECTION_LISTS)) and all((comp_clears(True, a, a + 1, [a + 1]) for a in range(8))) and comp_clears(True, 0, 4, [0, 4]) and (not comp_clears(True, 4, 4, [0, 4])) and comp_clears(False, 3, 3, [])"
+   }
+  },
+  {
+   "theorem": "Compensation.later_effect_preserves",
+   "lean_file": "USC/Model/Compensation.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((not comp_clears(v, *c) or comp_clears(v, c[0], t, c[2]) for v in BOOLS for c in COMPENSATION_CASES for t in COMPENSATION_TIMES if c[1] <= t)) and comp_clears(True, 1, 4, [4]) and comp_clears(True, 1, 8, [4]) and (not comp_clears(True, 1, 3, [4])) and comp_clears(False, 5, 2, []) and comp_clears(False, 5, 8, []) and (not comp_clears(True, 5, 8, []))"
+   }
+  },
+  {
+   "theorem": "Compensation.one_election_clears_all_earlier_laws",
+   "lean_file": "USC/Model/Compensation.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "len(COMPENSATION_ENACTMENT_LISTS) == 9 + 9 ** 2 + 9 ** 3 and all((all((comp_clears(True, x, b, [e]) for x in l)) for l in COMPENSATION_ENACTMENT_LISTS for e in COMPENSATION_TIMES for b in COMPENSATION_TIMES if all((x < e for x in l)) and e <= b)) and all((comp_clears(True, x, 5, [4]) for x in [1, 2])) and all((comp_clears(True, x, 4, [4]) for x in [0, 2, 3])) and all((comp_clears(True, x, 8, [6]) for x in [5, 1, 3])) and (not all((comp_clears(True, x, 5, [4]) for x in [1, 4]))) and (not all((comp_clears(True, x, 3, [4]) for x in [1, 2, 3])))"
+   }
+  },
+  {
+   "theorem": "Compensation.election_at_effect_time_counts",
+   "lean_file": "USC/Model/Compensation.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((comp_clears(True, a, e, [e]) for a in COMPENSATION_TIMES for e in COMPENSATION_TIMES if a < e)) and comp_clears(True, 0, 1, [1]) and (not comp_clears(True, 1, 1, [1])) and (not comp_clears(True, 0, 1, [2]))"
+   }
+  },
+  {
+   "theorem": "Compensation.not_must_wait_beyond_election",
+   "lean_file": "USC/Model/Compensation.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "comp_clears(True, 0, 1, [1]) and (not all((not comp_clears(True, a, e, [e]) for a in COMPENSATION_TIMES for e in COMPENSATION_TIMES if a < e)))"
+   }
+  },
+  {
+   "theorem": "TenYears.acting_counts",
+   "lean_file": "USC/Cases/TenYears.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "max_elections(365 + 366, 365) == 1 and max_elections(365 + 0, 365) == 2 and (max_elections(0 + 366, 365) == 2)"
+   }
+  },
+  {
+   "theorem": "TenYears.two_years_exactly",
+   "lean_file": "USC/Cases/TenYears.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((max_elections(2 * y, y) == 2 and max_elections(2 * y + 1, y) == 1 for y in range(0, 800)))"
+   }
+  },
+  {
+   "theorem": "TenYears.ten_years_is_the_most",
+   "lean_file": "USC/Cases/TenYears.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((tenure(h + a, y) <= 10 * y for y in (1, 2, 7, 365, 366) for h in range(4 * y + 1) for a in range(4 * y + 1 - h))) and max((tenure(s, 365) for s in range(4 * 365 + 1))) == 3650"
+   }
+  },
+  {
+   "theorem": "TenYears.one_day_more_costs_four_years",
+   "lean_file": "USC/Cases/TenYears.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((tenure(2 * y + 1, y) == 6 * y + 1 for y in range(0, 800)))"
+   }
+  },
+  {
+   "theorem": "TenYears.johnson_and_ford",
+   "lean_file": "USC/Cases/TenYears.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "max_elections(425, 365) == 2 and max_elections(425, 366) == 2 and (max_elections(895, 365) == 1) and (max_elections(895, 366) == 1) and ((date(1965, 1, 20) - date(1963, 11, 22)).days == 425) and ((date(1977, 1, 20) - date(1974, 8, 9)).days == 895) and ([p['took_office'] for p in PR if p['name'] in ('Lyndon B. Johnson', 'Gerald Ford')] == ['1963-11-22', '1974-08-09'])"
+   }
+  },
+  {
+   "theorem": "TenYears.the_word_is_elected",
+   "lean_file": "USC/Cases/TenYears.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am22', 19510227, 'shall be elected to the office of the President') == True",
+     "speaks('am22', 19510227, 'eligible') == False",
+     "speaks('am22', 19510227, 'serve') == False",
+     "speaks('am12', 19510227, 'constitutionally ineligible to the office of President') == True"
+    ]
+   }
+  },
+  {
+   "theorem": "TenYears.no_limit_before_1951",
+   "lean_file": "USC/Cases/TenYears.lean",
+   "kind": "engine",
+   "bounds": {
+    "python": "on('am22', 19510226) is None and on('am22', 19510227) is not None"
+   }
+  },
+  {
+   "theorem": "TwoHundredYears.seven_years_present_and_absent",
+   "lean_file": "USC/Cases/TwoHundredYears.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('am18', 19190116, 'within seven years') == True",
+     "speaks('am20', 19330123, 'within seven years') == True",
+     "speaks('am21', 19331205, 'within seven years') == True",
+     "speaks('am22', 19510227, 'within seven years') == True",
+     "speaks('am27', 19920507, 'within seven years') == False"
+    ]
+   }
+  },
+  {
+   "theorem": "TwoHundredYears.no_clock_in_27",
+   "lean_file": "USC/Cases/TwoHundredYears.lean",
+   "kind": "engine",
+   "bounds": {
+    "python": "all((not speaks('am27', 19920507, w) for w in ('year', 'month', 'day', 'inoperative', 'within')))"
+   }
+  },
+  {
+   "theorem": "TwoHundredYears.no_clock_in_article_v",
+   "lean_file": "USC/Cases/TwoHundredYears.lean",
+   "kind": "engine",
+   "bounds": {
+    "python": "all((not speaks('a5', 19920507, w) for w in ('within', 'years', 'inoperative'))) and speaks('a5', 19920507, 'prior to the Year One thousand eight hundred and eight')",
+    "engine": [
+     "speaks('a5', 19920507, 'prior to the Year One thousand eight hundred and eight') == True"
+    ]
+   }
+  },
+  {
+   "theorem": "TwoHundredYears.only_three_today",
+   "lean_file": "USC/Cases/TwoHundredYears.lean",
+   "kind": "engine",
+   "bounds": {
+    "python": "[P[f'am{n}']['id'] for n in range(1, 28) if speaks(f'am{n}', 20261211, 'within seven years')] == ['Amendment XX', 'Amendment XXI', 'Amendment XXII']"
+   }
+  },
+  {
+   "theorem": "TwoHundredYears.two_hundred_and_two",
+   "lean_file": "USC/Cases/TwoHundredYears.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "(19920507 - 17890925) // 10000 == 202 and (num(A[27]['proposed']), num(A[27]['completed'])) == (17890925, 19920507) and (date(1789 + 202, 9, 25) <= date(1992, 5, 7) < date(1789 + 203, 9, 25))"
+   }
+  },
+  {
+   "theorem": "TwoHundredYears.would_have_failed",
+   "lean_file": "USC/Cases/TwoHundredYears.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "not in_time(17890925, 19920507) and seven_years_after(17890925) == 17960925"
+   }
+  },
+  {
+   "theorem": "TwoHundredYears.in_force_from",
+   "lean_file": "USC/Cases/TwoHundredYears.lean",
+   "kind": "engine",
+   "bounds": {
+    "python": "on('am27', 19920506) is None and speaks('am27', 19920507, 'until an election of Representatives shall have intervened')",
+    "engine": [
+     "speaks('am27', 19920507, 'until an election of Representatives shall have intervened') == True"
+    ]
+   }
+  },
+  {
+   "theorem": "TwoHundredYears.thirty_eight",
+   "lean_file": "USC/Cases/TwoHundredYears.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "three_fourths(38, 50) and (not three_fourths(37, 50)) and (A[27]['needed'] == 38)"
+   }
+  },
+  {
+   "theorem": "TwoHundredYears.the_bar_moved",
+   "lean_file": "USC/Cases/TwoHundredYears.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "three_fourths(9, 11) and (not three_fourths(8, 11)) and three_fourths(11, 14) and (not three_fourths(10, 14)) and (not three_fourths(6, 14)) and (sum((1 for a in RAT['admissions'] if a['date'] <= '1789-09-25')) == 11) and (sum((1 for a in RAT['admissions'] if a['date'] <= '1791-12-15')) == 14)"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.tie",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "435 + 100 + 3 == 538 and 269 + 269 == 538 and (not majority(269, 538)) and majority(270, 538) and (E['2024']['electors_appointed'] == 538)"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.tie_goes_to_the_house",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "count12([269, 269], 538) == ('house',)"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.even_since_1964",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "538 % 2 == 0 and 537 % 2 == 1 and (not any((a + a == 537 for a in range(538)))) and (E['1960']['electors_appointed'] == 537) and all((E[str(y)]['electors_appointed'] == 538 for y in range(1964, 2025, 4)))"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.one_elector",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "count12([269, 268, 1], 538) == ('house',) and 269 + 268 + 1 == 538"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.appointed_not_voting",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "majority(269, 537) and (not majority(269, 538)) and (count12([269, 268], 538) == ('house',)) and ((E['2000']['electors_appointed'], E['2000']['electors_voting']) == (538, 537))"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.twenty_six",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((26 <= v for p in range(80) for v in range(80) if house_chooses(50, p, v))) and house_chooses(50, 50, 26)"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.house_tie",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "25 + 25 == 50 and (not house_chooses(50, 50, 25)) and (25 + 24 + 1 == 50) and (not house_chooses(50, 50, 24))"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.margin_of_two",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((y + 2 <= x for x in range(51) for y in range(51 - x) if house_chooses(50, 50, x)))"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.then_the_vice_president_elect",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "at_noon(False, True) == 'vicePresidentElectActs' and senate_chooses(100, 100, 51) and (not senate_chooses(100, 100, 50))"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.then_a_law",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "at_noon(False, False) == 'asCongressProvides'"
+   }
+  },
+  {
+   "theorem": "ElectorsTie.three_numbers",
+   "lean_file": "USC/Cases/ElectorsTie.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "majority(270, 538) and majority(26, 50) and majority(51, 100) and (not majority(269, 538)) and (not majority(25, 50)) and (not majority(50, 100))"
+   }
+  },
+  {
+   "theorem": "ThirtyThousand.eleven_thousand",
+   "lean_file": "USC/Cases/ThirtyThousand.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "POP2020 // 30000 == 11036 and 11000 < POP2020 // 30000"
+   }
+  },
+  {
+   "theorem": "ThirtyThousand.what_the_words_allow",
+   "lean_file": "USC/Cases/ThirtyThousand.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((allowed(POP2020, 50, h) == (50 <= h <= 11036) for h in range(0, 12000)))"
+   }
+  },
+  {
+   "theorem": "ThirtyThousand.sizes",
+   "lean_file": "USC/Cases/ThirtyThousand.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "allowed(POP2020, 50, 435) and allowed(POP2020, 50, 50) and allowed(POP2020, 50, 11036) and (not allowed(POP2020, 50, 11037)) and (not allowed(POP2020, 50, 49))"
+   }
+  },
+  {
+   "theorem": "ThirtyThousand.one_for_each",
+   "lean_file": "USC/Cases/ThirtyThousand.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "POP2020 // 435 == 761168 and 25 * 30000 < POP2020 // 435"
+   }
+  },
+  {
+   "theorem": "ThirtyThousand.how_far",
+   "lean_file": "USC/Cases/ThirtyThousand.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "11036 == 25 * 435 + 161"
+   }
+  },
+  {
+   "theorem": "ThirtyThousand.per_state_at_most",
+   "lean_file": "USC/Cases/ThirtyThousand.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((sum((s[1] for s in st)) <= 11036 for st in STATE_ALLOCS(POP2020))) and sum((s[1] for s in [(0, 1), (POP2020, 11036)])) == 11037"
+   }
+  },
+  {
+   "theorem": "ThirtyThousand.the_word_is_exceed",
+   "lean_file": "USC/Cases/ThirtyThousand.lean",
+   "kind": "engine",
+   "bounds": {
+    "engine": [
+     "speaks('a1_s2', 20261211, 'shall not exceed one for every thirty Thousand') == True",
+     "speaks('a1_s2', 20261211, 'shall be one for every') == False",
+     "speaks('a1_s2', 20261211, 'at least one for every') == False"
+    ]
+   }
+  },
+  {
+   "theorem": "ThirtyThousand.first_house_needed",
+   "lean_file": "USC/Cases/ThirtyThousand.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "allowed(1950000, 13, 65) and (not allowed(1949999, 13, 65))"
+   }
+  },
+  {
+   "theorem": "OneShort.needed_is_least",
+   "lean_file": "USC/Cases/OneShort.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((three_fourths(needed(n), n) and (not three_fourths(needed(n) - 1, n)) for n in range(1, 3000))) and all((needed(n) == min((y for y in range(n + 1) if three_fourths(y, n))) for n in range(1, 300)))"
+   }
+  },
+  {
+   "theorem": "OneShort.needed_table",
+   "lean_file": "USC/Cases/OneShort.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "[needed(n) for n in (13, 14, 15, 17, 18, 36, 37, 48, 50)] == [10, 11, 12, 13, 14, 27, 28, 36, 38] and all((a['needed'] == needed(a['states_in_union']) for a in A.values()))"
+   }
+  },
+  {
+   "theorem": "OneShort.new_state_never_helps",
+   "lean_file": "USC/Cases/OneShort.lean",
+   "kind": "exhaustive",
+   "bounds": {
+    "python": "all((three_fourths(y, n) for n in range(120) for y in range(125) if three_fourths(y, n + 1)))"
+   }
+  },
+  {
+   "theorem": "OneShort.kentucky",
+   "lean_file": "USC/Cases/OneShort.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "not three_fourths(10, 14) and three_fourths(11, 14) and (not three_fourths(11, 15)) and three_fourths(12, 15) and ([(t['ratified'], t['states_in_union']) for t in RAT['unratified'][0]['thresholds']] == [(10, 14), (11, 15)])"
+   }
+  },
+  {
+   "theorem": "OneShort.still_pending",
+   "lean_file": "USC/Cases/OneShort.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "needed(50) == 38 and (not three_fourths(11, 50)) and (38 - 11 == 27)"
+   }
+  },
+  {
+   "theorem": "OneShort.titles_of_nobility",
+   "lean_file": "USC/Cases/OneShort.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "not three_fourths(12, 17) and three_fourths(13, 17) and (not three_fourths(12, 18)) and (not three_fourths(13, 18)) and three_fourths(14, 18) and (RAT['unratified'][1]['ratified'] == 12)"
+   }
+  },
+  {
+   "theorem": "OneShort.fourteenth",
+   "lean_file": "USC/Cases/OneShort.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "three_fourths(28, 37) and (not three_fourths(27, 37)) and (not three_fourths(26, 37)) and ((A[14]['counts']['with_rescinded_states'], A[14]['counts']['without_rescinded_states'], A[14]['states_in_union']) == (28, 26, 37))"
+   }
+  },
+  {
+   "theorem": "OneShort.twelve_days",
+   "lean_file": "USC/Cases/OneShort.lean",
+   "kind": "fixed",
+   "bounds": {
+    "python": "three_fourths(26 + 2, 37) and (date(1868, 7, 21) - date(1868, 7, 9)).days == 12"
+   }
+  },
+  {
+   "theorem": "OneShort.fifteenth",
+   "lean_file": "USC/Cases/OneShort.lean",
+   "kind": "historical",
+   "bounds": {
+    "python": "three_fourths(28, 37) and (not three_fourths(27, 37)) and (A[15]['counts']['without_rescinded_states'] == 27)"
+   }
+  },
+  {
+   "theorem": "OneShort.no_word_on_rescission",
+   "lean_file": "USC/Cases/OneShort.lean",
+   "kind": "engine",
+   "bounds": {
+    "python": "all((not speaks('a5', 18680709, w) for w in ('rescind', 'withdraw', 'revoke', 'reconsider')))"
+   }
+  }
+ ],
+ "definitions": [
+  {
+   "name": "Vidhan.US.twoThirds",
+   "lean_file": "USC/Model.lean",
+   "status": "differential",
+   "grid": "thresholds",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.threeFourths",
+   "lean_file": "USC/Model.lean",
+   "status": "differential",
+   "grid": "thresholds",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.majority",
+   "lean_file": "USC/Model.lean",
+   "status": "differential",
+   "grid": "thresholds",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.electors",
+   "lean_file": "USC/Model.lean",
+   "status": "differential",
+   "grid": "core",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.maxElections",
+   "lean_file": "USC/Model.lean",
+   "status": "differential",
+   "grid": "core",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.tenure",
+   "lean_file": "USC/Model.lean",
+   "status": "differential",
+   "grid": "core",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.minAge",
+   "lean_file": "USC/Model.lean",
+   "status": "differential",
+   "grid": "core",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.lit",
+   "lean_file": "USC/Model/Ribbon.lean",
+   "status": "differential",
+   "grid": "ribbon",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.Article.follows",
+   "lean_file": "USC/Model/Ribbon.lean",
+   "status": "differential",
+   "grid": "ribbon",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Sunsets.before1808",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "status": "differential",
+   "grid": "sunsets",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Sunsets.inTime",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "status": "differential",
+   "grid": "sunsets",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Sunsets.holds",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "status": "differential",
+   "grid": "sunsets",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Sunsets.exempt",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "status": "differential",
+   "grid": "sunsets",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Sunsets.remainderApplies",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "status": "differential",
+   "grid": "sunsets",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Sunsets.sevenYearsAfter",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "status": "differential",
+   "grid": "sunsets",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Sunsets.octoberAfter",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "status": "differential",
+   "grid": "sunsets",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Sunsets.proposed22",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "status": "differential",
+   "grid": "sunsets",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Sunsets.operative22",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "status": "differential",
+   "grid": "sunsets",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Sunsets.truman",
+   "lean_file": "USC/Model/Sunsets.lean",
+   "status": "differential",
+   "grid": "sunsets",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Apportionment.Allowed",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "status": "differential",
+   "grid": "apportionment",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Apportionment.StateAllowed",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "status": "differential",
+   "grid": "apportionment",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Apportionment.firstNumbers",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "status": "differential",
+   "grid": "apportionment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Apportionment.total",
+   "lean_file": "USC/Model/Apportionment.lean",
+   "status": "differential",
+   "grid": "apportionment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Elections.houseChooses",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Elections.senateChooses",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Elections.nth",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Elections.top",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Elections.majorities",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Elections.leaders",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Elections.count12",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Elections.countOld",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Elections.above",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Elections.houseList",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Elections.atNoon",
+   "lean_file": "USC/Model/Elections.lean",
+   "status": "differential",
+   "grid": "elections",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Succession.confirmed",
+   "lean_file": "USC/Model/Succession.lean",
+   "status": "differential",
+   "grid": "succession",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Succession.clockLegal",
+   "lean_file": "USC/Model/Succession.lean",
+   "status": "differential",
+   "grid": "succession",
+   "output": "decide"
+  },
+  {
+   "name": "Vidhan.US.Succession.presidentLeaves",
+   "lean_file": "USC/Model/Succession.lean",
+   "status": "differential",
+   "grid": "succession",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Succession.fillVacancy",
+   "lean_file": "USC/Model/Succession.lean",
+   "status": "differential",
+   "grid": "succession",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Succession.afterVote",
+   "lean_file": "USC/Model/Succession.lean",
+   "status": "differential",
+   "grid": "succession",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Succession.fourDaysTick",
+   "lean_file": "USC/Model/Succession.lean",
+   "status": "differential",
+   "grid": "succession",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Succession.congressTick",
+   "lean_file": "USC/Model/Succession.lean",
+   "status": "differential",
+   "grid": "succession",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Succession.step",
+   "lean_file": "USC/Model/Succession.lean",
+   "status": "differential",
+   "grid": "succession",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Succession.run",
+   "lean_file": "USC/Model/Succession.lean",
+   "status": "differential",
+   "grid": "succession",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Succession.acting",
+   "lean_file": "USC/Model/Succession.lean",
+   "status": "differential",
+   "grid": "succession",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.whole",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "differential",
+   "grid": "entrenchment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.ruin",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "differential",
+   "grid": "entrenchment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.words1788",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "differential",
+   "grid": "entrenchment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.words1808",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "differential",
+   "grid": "entrenchment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.implied",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "differential",
+   "grid": "entrenchment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.nothing",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "differential",
+   "grid": "entrenchment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.withConsent",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "differential",
+   "grid": "entrenchment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.Chamber.other",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.Weekday.next",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.revenueOriginOK",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.billRequiresPresentment",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.otherMeasureRequiresPresentment",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.validTally",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.passesTwoThirds",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.overrideApproved",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.overrideProcedureComplies",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.otherMeasureClearsArticleI7",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.countedDaysAfter",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.tenDayDeadline",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.signaturePath",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.timelyReturn",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.overridePath",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.lapsePath",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.outcomeOfPresentedBill",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Presentment.becomesLaw",
+   "lean_file": "USC/Model/Presentment.lean",
+   "status": "differential",
+   "grid": "presentment",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Compensation.electionIntervenes",
+   "lean_file": "USC/Model/Compensation.lean",
+   "status": "differential",
+   "grid": "compensation",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Compensation.hasInterveningElection",
+   "lean_file": "USC/Model/Compensation.lean",
+   "status": "differential",
+   "grid": "compensation",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Compensation.clearsTwentySeventh",
+   "lean_file": "USC/Model/Compensation.lean",
+   "status": "differential",
+   "grid": "compensation",
+   "output": "value"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.Lawful",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "not_directly_computable",
+   "reason": "higher-order universal quantification over features; no executable Decidable instance as written"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.Stands",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "not_directly_computable",
+   "reason": "quantifies over all constitutions and over Reach; no executable decision procedure as written"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.Reach",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "proof_relation",
+   "reason": "an inductive proof relation, not a result-producing function; the finite Python search in tools/cases.py tests theorems about it"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.Constitution",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "type_abbreviation",
+   "reason": "a type abbreviation (F -> Bool), not a result-producing definition"
+  },
+  {
+   "name": "Vidhan.US.Entrenchment.Doctrine",
+   "lean_file": "USC/Model/Entrenchment.lean",
+   "status": "type_abbreviation",
+   "reason": "a type abbreviation (F -> Bool), not a result-producing definition"
+  }
+ ]
+}

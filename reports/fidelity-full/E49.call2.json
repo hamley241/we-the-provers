@@ -1,0 +1,121 @@
+{
+  "code_computes": "As written, the code computes nothing because it does not elaborate: Chamber has no BEq instance, which g5 requires for ==. After the minimal repair `deriving BEq` for Chamber, f returns `(!covered) || approved || override`, where covered means concurrence is necessary and the question is not adjournment. An override requires the originating chamber first, the other chamber second, positive denominators, no more yes votes than voters, and at least two-thirds yes in each chamber. It ignores every procedural Boolean stored in OverrideAttempt and ChamberVote.",
+  "encodes": "It appears intended to encode the Presentment Clause's application to orders, resolutions, and votes, its adjournment exception, presidential approval, and repassage by two-thirds of each chamber in originating-chamber-first order.",
+  "mismatches": [
+    {
+      "call": "f .resolution true false false .house { first := { chamber := .house, yes := 200, denominator := 300, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 60, denominator := 90, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "If the President has not disapproved the resolution, a vote held immediately while presidential action is still pending is not repassage after disapproval and does not make the resolution effective.",
+      "code_result": "After adding the missing BEq instance: g2 = true && !false = true. For the House, g3 = (0 < 300 && 200 <= 300) = true and g4 checks 2*300 = 600 <= 3*200 = 600, so it is true. For the Senate, g3 = true and g4 checks 2*90 = 180 <= 3*60 = 180, so it is true. Both chamber-order checks are true, hence g5 = true and f = !true || false || true = true.",
+      "why": "The code has no disapproval input and therefore accepts numerically sufficient votes even when the constitutionally required prior presidential disapproval has not occurred."
+    },
+    {
+      "call": "f .resolution true false false .house { first := { chamber := .house, yes := 200, denominator := 300, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 60, denominator := 90, yeasAndNays := true, namesEntered := true }, objectionsEntered := false, sentWithObjections := true }",
+      "text_result": "The measure is not repassed according to the incorporated bill rules because the President's objections were not entered at large on the journal.",
+      "code_result": "After the BEq repair, both threshold checks are exact equalities: 600 <= 600 and 180 <= 180. The chamber checks are true. objectionsEntered is never read, so g5 = true and f = false || false || true = true.",
+      "why": "The incorporated bill procedure expressly requires entry of the objections, but the code ignores its objectionsEntered field."
+    },
+    {
+      "call": "f .resolution true false false .house { first := { chamber := .house, yes := 200, denominator := 300, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 60, denominator := 90, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := false }",
+      "text_result": "The measure is not repassed according to the incorporated bill rules because it was not sent to the other chamber together with the President's objections.",
+      "code_result": "After the BEq repair, g2 = true, both g4 results are true from 600 <= 600 and 180 <= 180, and the chamber order is correct. sentWithObjections is never read, so g5 = true and f = true.",
+      "why": "The code contains but ignores the field representing transmission with the objections."
+    },
+    {
+      "call": "f .resolution true false false .house { first := { chamber := .house, yes := 200, denominator := 300, yeasAndNays := false, namesEntered := true }, second := { chamber := .senate, yes := 60, denominator := 90, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "The override fails the incorporated bill rules because the House vote was not determined by yeas and nays.",
+      "code_result": "After the BEq repair, the House still passes g3 and the numerical test 600 <= 600; the Senate passes 180 <= 180. yeasAndNays is never read, so g5 = true and f = true.",
+      "why": "The code ignores the originating chamber's yeasAndNays field."
+    },
+    {
+      "call": "f .resolution true false false .house { first := { chamber := .house, yes := 200, denominator := 300, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 60, denominator := 90, yeasAndNays := false, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "The override fails the incorporated bill rules because the Senate vote was not determined by yeas and nays.",
+      "code_result": "After the BEq repair, both numerical tests remain true: 600 <= 600 and 180 <= 180. The second vote's yeasAndNays value is ignored, so g5 = true and f = true.",
+      "why": "The code ignores the other chamber's yeasAndNays field."
+    },
+    {
+      "call": "f .resolution true false false .house { first := { chamber := .house, yes := 200, denominator := 300, yeasAndNays := true, namesEntered := false }, second := { chamber := .senate, yes := 60, denominator := 90, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "The override fails the incorporated bill rules because the names of the House members voting for and against were not entered on the journal.",
+      "code_result": "After the BEq repair, g4 is true for both votes because 600 <= 600 and 180 <= 180. namesEntered is never inspected, so g5 = true and f = true.",
+      "why": "The code ignores the originating chamber's namesEntered field."
+    },
+    {
+      "call": "f .resolution true false false .house { first := { chamber := .house, yes := 200, denominator := 300, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 60, denominator := 90, yeasAndNays := true, namesEntered := false }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "The override fails the incorporated bill rules because the names of the Senators voting for and against were not entered on the journal.",
+      "code_result": "After the BEq repair, both chamber checks and both two-thirds checks are true. The false namesEntered value is unused, so g5 = true and f = true.",
+      "why": "The code ignores the other chamber's namesEntered field."
+    }
+  ],
+  "reading_choices": [
+    {
+      "point": "Which orders, resolutions, and votes require bicameral concurrence and presentment",
+      "code_takes": "The caller supplies concurrenceNecessary; the code accepts that classification without defining or checking it.",
+      "other_readings": [
+        "Every action that both chambers approve is covered",
+        "Only legislative action affecting legal rights, duties, or relations is covered, while internal or nonbinding matters may not be"
+      ],
+      "court_controlled": true,
+      "note": "INS v. Chadha controls much of this boundary."
+    },
+    {
+      "point": "What supplies the denominator for two-thirds",
+      "code_takes": "Whatever positive number the caller places in denominator, without checking whether it represents full membership, members present, members voting, or a quorum-backed count.",
+      "other_readings": [
+        "Two-thirds of the full authorized membership",
+        "Two-thirds of those present and voting, with a quorum present"
+      ],
+      "court_controlled": true,
+      "note": "Missouri Pacific Railway Co. v. Kansas and settled congressional practice reject a full-membership denominator in favor of the quorum-backed present-vote rule."
+    },
+    {
+      "point": "Presidential inaction",
+      "code_takes": "approved = false conflates disapproval with inaction. With sufficient chamber votes the code treats either as enough; without those votes it treats inaction as ineffective.",
+      "other_readings": [
+        "Only express approval or repassage after express disapproval can produce effect",
+        "The incorporated bill rules govern inaction, including the ten-day rule and pocket-veto consequences"
+      ],
+      "court_controlled": true,
+      "note": "The Pocket Veto Case and Wright v. United States address presidential inaction and whether return is possible."
+    },
+    {
+      "point": "How broadly the adjournment exception extends",
+      "code_takes": "The caller supplies questionOfAdjournment; the code accepts that classification without defining its boundary.",
+      "other_readings": [
+        "Only a direct decision about when to adjourn is excepted",
+        "Related procedural arrangements concerning adjournment are also excepted"
+      ],
+      "court_controlled": false,
+      "note": "The text and code do not resolve the boundary."
+    },
+    {
+      "point": "Whether repassage must concern the identical measure",
+      "code_takes": "The code tracks no measure identity or text and therefore treats any qualifying pair of votes as repassage of the same measure.",
+      "other_readings": [
+        "The identical text must be reconsidered",
+        "A changed text may still be treated as repassage"
+      ],
+      "court_controlled": false,
+      "note": "The ordinary force of 'the Same' and 'repassed' favors identical text, but the code cannot test it."
+    }
+  ],
+  "domain_issues": [
+    {
+      "call": "f .resolution true false false .house { first := { chamber := .house, yes := 0, denominator := 0, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 0, denominator := 0, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "code_result": "After the BEq repair, g3 for the first vote is decide(0 < 0 && 0 <= 0) = false; therefore g4 = false, g5 = false, and f = false.",
+      "why_impossible": "A constitutional chamber conducting an override vote cannot have a zero-member or zero-voter denominator; the incorporated procedure presupposes an operating chamber and quorum."
+    },
+    {
+      "call": "f .resolution true false false .house { first := { chamber := .house, yes := 4, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "code_result": "After the BEq repair, the first g3 is decide(0 < 3 && 4 <= 3) = false; hence its g4 is false, g5 is false, and f is false.",
+      "why_impossible": "Four affirmative votes cannot be cast by a denominator of three voters."
+    }
+  ],
+  "out_of_scope": [
+    "Actual presentation of the measure to the President",
+    "Whether a quorum was present in each chamber",
+    "The ten-day, Sunday-exclusion, return, adjournment, and pocket-veto rules governing presidential inaction",
+    "Whether the override concerned exactly the same text that was presented and disapproved",
+    "Whether the supposed approval or disapproval was constitutionally valid and communicated through the required process",
+    "The substantive legal effect of an uncovered or adjournment-related measure; returning true for !g2 means only that this encoded condition does not block it, not that the Constitution affirmatively makes it effective"
+  ],
+  "verdict": "mismatch"
+}

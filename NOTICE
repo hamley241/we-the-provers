@@ -1,0 +1,15 @@
+We the Provers (us-constitution-lean)
+
+This project is licensed under the Apache License, Version 2.0 (LICENSE).
+
+It is a companion to Leanvidhan, Copyright 2026 Kuber Mehta, licensed under the Apache License, Version 2.0
+(https://github.com/Kuberwastaken/leanvidhan). Its notice is kept unchanged in NOTICE.leanvidhan.
+
+Files copied from Leanvidhan without change:
+  Leanvidhan/Kernel/Cite.lean, History.lean, Search.lean, Syntax.lean, Text.lean
+  Leanvidhan/Lang/Bill.lean, Test.lean
+Adapted from Leanvidhan's patterns (method, generators, checks and site design; not copied verbatim):
+  USC/, tools/, site/, launch/ (the "Constitution cloth" figure follows Leanvidhan's cloth)
+
+The text of the Constitution of the United States and its amendments is a work of the United States and is in
+the public domain. The sources of each copy are listed in data/ and docs/text-sources.md.

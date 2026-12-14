@@ -1,0 +1,47 @@
+{
+ "prov": "a4_s4",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "United States",
+   "to": "States",
+   "what": "guarantee to every State a republican form of government",
+   "q": "The United States shall guarantee to every State in this Union a Republican Form of Government"
+  },
+  {
+   "k": "duty",
+   "who": "United States",
+   "to": "States",
+   "what": "protect each State against invasion",
+   "q": "shall protect each of them against Invasion"
+  },
+  {
+   "k": "duty",
+   "who": "United States",
+   "to": "States",
+   "what": "protect a State against domestic violence when the State applies",
+   "if": [
+    "application of the State"
+   ],
+   "q": "on Application of the Legislature, or of the Executive (when the Legislature cannot be convened) against domestic Violence"
+  },
+  {
+   "k": "power",
+   "who": "State legislatures",
+   "to": "United States",
+   "what": "apply to the United States for protection against domestic violence",
+   "q": "on Application of the Legislature"
+  },
+  {
+   "k": "power",
+   "who": "State executives",
+   "to": "United States",
+   "what": "apply for that protection when the legislature cannot be convened",
+   "if": [
+    "the legislature cannot be convened"
+   ],
+   "q": "or of the Executive (when the Legislature cannot be convened)"
+  }
+ ],
+ "doubts": []
+}

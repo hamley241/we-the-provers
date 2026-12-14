@@ -1,0 +1,387 @@
+{
+ "note": "The 26 points that the blind reviewer marked as decided by a court or by settled practice, each checked against a primary or reliable source (reports/fidelity-full.md). mark: confirmed | wrong | not found | practice, sourced | practice, unsourced. The register (data/deviations.json) may name a case only through a 'confirmed' point (tools/fidelity_check.py).",
+ "points": [
+  {
+   "id": "C01",
+   "unit": "E01",
+   "point": "Whether \"two thirds\" is a minimum threshold or requires exactly two thirds.",
+   "mark": "practice, unsourced",
+   "case": null,
+   "citation": null,
+   "holding": null,
+   "source_urls": [
+    "https://www.everycrsreport.com/files/2023-02-03_98-778_5768bada369169dd867dbe3dfc17e83578db975f.html",
+    "https://www.govinfo.gov/content/pkg/GPO-HPREC-DESCHLERS-V14/html/GPO-HPREC-DESCHLERS-V14-1-2-5.htm"
+   ],
+   "note": "No case named. CRS 98-778 and Deschler ch.30 sec.5 define the base (Members voting, quorum present) but I found no reliable source that states in words that two-thirds is a minimum and that exactly two-thirds passes. The reading is natural but not documented by a source I read."
+  },
+  {
+   "id": "C02",
+   "unit": "E01",
+   "point": "For the two-thirds vote in a House of Congress, which members form the denominator when members are absent, abstain, or seats are vacant?",
+   "mark": "confirmed",
+   "case": "Missouri Pacific Railway Co. v. Kansas",
+   "citation": "248 U.S. 276 (1919)",
+   "holding": "Override needs two-thirds of the members present in each House, a quorum present, not of the entire membership; the Court said \"two-thirds of a quorum\".",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/248/276",
+    "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-2/veto-power",
+    "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-115/html/GPO-HPRACTICE-115-58.htm",
+    "https://www.everycrsreport.com/reports/RS22654.html",
+    "https://www.law.cornell.edu/supremecourt/text/253/350"
+   ],
+   "note": "Nuance: the Court spoke of members PRESENT (quorum present); 'present and voting' comes from congressional practice (House Practice ch.58 sec.6: 'two-thirds of the Members voting, a quorum being present'; CRS RS22654). National Prohibition Cases, 253 U.S. 350 (1920), held the same for proposing amendments. The quorum caveat in the note is correct."
+  },
+  {
+   "id": "C03",
+   "unit": "E01",
+   "point": "How a fractional two-thirds threshold is converted to a whole-number count.",
+   "mark": "practice, unsourced",
+   "case": null,
+   "citation": null,
+   "holding": null,
+   "source_urls": [
+    "https://www.everycrsreport.com/reports/RS22654.html",
+    "https://www.everycrsreport.com/files/2023-02-03_98-778_5768bada369169dd867dbe3dfc17e83578db975f.html",
+    "https://www.govinfo.gov/content/pkg/GPO-HPREC-DESCHLERS-V14/html/GPO-HPREC-DESCHLERS-V14-1-2-5.htm"
+   ],
+   "note": "No case named. CRS RS22654, CRS 98-778 and Deschler ch.30 sec.5 do not address rounding of a fractional two-thirds. Only a general secondary source (Wikipedia 'Supermajority', seen in search results only, not relied on) states rounding up."
+  },
+  {
+   "id": "C04",
+   "unit": "E03",
+   "point": "Whether “a majority” means strictly more than half or includes exactly half.",
+   "mark": "practice, sourced",
+   "case": null,
+   "citation": null,
+   "holding": null,
+   "source_urls": [
+    "https://www.everycrsreport.com/files/2023-02-03_98-778_5768bada369169dd867dbe3dfc17e83578db975f.html"
+   ],
+   "note": "CRS 98-778 (Supermajority Votes in the House): with all 435 voting 'the winning threshold is at least 218', and a tie means the question is lost. This supports majority = more than half."
+  },
+  {
+   "id": "C05",
+   "unit": "E08",
+   "point": "Whether becoming President also vacates the vice presidency.",
+   "mark": "practice, sourced",
+   "case": null,
+   "citation": null,
+   "holding": null,
+   "source_urls": [
+    "https://www.law.cornell.edu/constitution-conan/amendment-25/presidential-and-vice-presidential-vacancies-before-the-twenty-fifth-amendments-ratification"
+   ],
+   "note": "Constitution Annotated Amdt25.2.6: the vice presidency was vacant 16 times before the 25th Amendment, and succession to the presidency is listed as one cause. No controlling case, as the note says."
+  },
+  {
+   "id": "C06",
+   "unit": "E21",
+   "point": "Whether a quorum of two-thirds means at least two-thirds or exactly two-thirds.",
+   "mark": "practice, unsourced",
+   "case": null,
+   "citation": null,
+   "holding": null,
+   "source_urls": [],
+   "note": "No case named. I found no reliable source that discusses whether the 12th Amendment Senate quorum of 'two-thirds of the whole number of Senators' is read as a minimum. The reading follows from the ordinary meaning of a quorum, but I did not find a document that states it."
+  },
+  {
+   "id": "C07",
+   "unit": "E28",
+   "point": "How a population not divisible by 30,000 affects the maximum whole-number House size.",
+   "mark": "confirmed",
+   "case": "United States Department of Commerce v. Montana",
+   "citation": "503 U.S. 442 (1992)",
+   "holding": "Upheld the method of equal proportions; Congress's good-faith apportionment choice 'commands far more deference' than state districting. The case is justiciable.",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/503/442"
+   ],
+   "note": "Supports the note's claim of congressional discretion. The case does not address how a population not divisible by 30,000 sets the maximum House size."
+  },
+  {
+   "id": "C08",
+   "unit": "E29",
+   "point": "Whether the one-per-30,000 ceiling applies to each State separately or to the nationwide House measured against the national population.",
+   "mark": "wrong",
+   "case": "United States Department of Commerce v. Montana",
+   "citation": "503 U.S. 442 (1992)",
+   "holding": "Montana recounts that Washington vetoed the 1792 bill because it gave Connecticut (and eight States) more than one Representative per 30,000; fn.17 quotes Washington that the limit applies 'to the separate and respective numbers of the States'.",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/503/442"
+   ],
+   "note": "The note says settled practice favors the NATIONWIDE reading. Montana's own history (1792 veto, fn.17) points to the STATE-BY-STATE reading. The citation is correct, but the case does not support the note's claim; if anything it supports the code's State-by-State reading."
+  },
+  {
+   "id": "C09",
+   "unit": "E35",
+   "point": "Whether the endpoint of a presidential term counts as being during that term.",
+   "mark": "practice, sourced",
+   "case": null,
+   "citation": null,
+   "holding": null,
+   "source_urls": [
+    "https://www.archives.gov/founding-docs/amendments-11-27"
+   ],
+   "note": "20th Amendment sec.1: terms of President and Vice President end at noon on 20 January, and the terms of their successors 'shall then begin'. This supports the half-open convention. No case needed."
+  },
+  {
+   "id": "C10",
+   "unit": "E36",
+   "point": "When the Article became operative",
+   "mark": "confirmed",
+   "case": "Dillon v. Gloss",
+   "citation": "256 U.S. 368 (1921)",
+   "holding": "Ratification is consummated when the last required State ratifies, not on the Secretary's proclamation: 'the date of its consummation, and not that on which it is proclaimed, controls.'",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/256/368",
+    "https://www.archives.gov/founding-docs/amendments-11-27"
+   ],
+   "note": "National Archives gives the 22nd Amendment ratification date as February 27, 1951 (passed by Congress March 21, 1947). Both parts of the note are confirmed."
+  },
+  {
+   "id": "C11",
+   "unit": "E40",
+   "point": "Which measures count as bills for raising revenue",
+   "mark": "confirmed",
+   "case": "United States v. Munoz-Flores",
+   "citation": "495 U.S. 385 (1990)",
+   "holding": "The 18 U.S.C. 3013 special assessment, which funds the Crime Victims Fund, is not a 'Bill for raising Revenue'; the case is justiciable.",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/495/385",
+    "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-1/origination-clause-and-revenue-bills"
+   ],
+   "note": "Confirmed. Constitution Annotated ArtI.S7.C1.1 gives the same reading (statute that raises money for a particular program is outside the Clause)."
+  },
+  {
+   "id": "C12",
+   "unit": "E40",
+   "point": "What counts as originating in the House",
+   "mark": "practice, sourced",
+   "case": null,
+   "citation": null,
+   "holding": null,
+   "source_urls": [
+    "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-1/origination-clause-and-revenue-bills",
+    "https://www.law.cornell.edu/supremecourt/text/495/385"
+   ],
+   "note": "No case named. Constitution Annotated ArtI.S7.C1.1 cites Flint v. Stone Tracy Co. (Senate substituted a different tax; bill 'properly originated in the House'), so the focus is on whether the enacted bill was a House bill. Munoz-Flores (majority) reserved how courts tell where a bill originated; only Scalia's concurrence relied on the H.J. Res. designation."
+  },
+  {
+   "id": "C13",
+   "unit": "E43",
+   "point": "Which people supply the denominator for 'two thirds of that House.'",
+   "mark": "confirmed",
+   "case": "Missouri Pacific Railway Co. v. Kansas",
+   "citation": "248 U.S. 276 (1919)",
+   "holding": "Override needs two-thirds of the members present in each House, a quorum present, not of the entire membership; the Court said \"two-thirds of a quorum\".",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/248/276",
+    "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-2/veto-power",
+    "https://www.govinfo.gov/content/pkg/USREPORTS-248/pdf/USREPORTS-248-276.pdf",
+    "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-115/html/GPO-HPRACTICE-115-58.htm",
+    "https://www.everycrsreport.com/reports/RS22654.html"
+   ],
+   "note": "Confirmed that the case rejects the entire-membership denominator. 'Members present and voting' is congressional practice (House Practice ch.58 sec.6; CRS RS22654), not the Court's exact words. The govinfo URL is the official U.S. Reports PDF (seen in search results)."
+  },
+  {
+   "id": "C14",
+   "unit": "E43",
+   "point": "Whether abstentions count against approval.",
+   "mark": "practice, sourced",
+   "case": null,
+   "citation": null,
+   "holding": null,
+   "source_urls": [
+    "https://www.govinfo.gov/content/pkg/GPO-HPREC-DESCHLERS-V14/html/GPO-HPREC-DESCHLERS-V14-1-2-5.htm",
+    "https://www.everycrsreport.com/reports/RS22654.html"
+   ],
+   "note": "Deschler-Brown ch.30 sec.5.2: Members voting 'present' are counted only for the quorum, not for the two-thirds (Speaker Clark 1912, Speaker O'Neill 1981). CRS RS22654 fn.5: 'Present' votes are not considered. Supports the note."
+  },
+  {
+   "id": "C15",
+   "unit": "E43",
+   "point": "Whether 'two thirds' is a minimum threshold or requires exact equality.",
+   "mark": "wrong",
+   "case": "Missouri Pacific Railway Co. v. Kansas",
+   "citation": "248 U.S. 276 (1919)",
+   "holding": "Override needs two-thirds of the members present in each House, a quorum present, not of the entire membership; the Court said \"two-thirds of a quorum\".",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/248/276",
+    "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-2/veto-power"
+   ],
+   "note": "The opinion gives no vote count for the Webb-Kenyon Act override; it says only that two-thirds of the Senators present voted for it. So 'Missouri Pacific also sustained an override supported by substantially more than exactly two-thirds' is not in the case. The minimum-threshold reading itself is unsourced (see C01)."
+  },
+  {
+   "id": "C16",
+   "unit": "E43",
+   "point": "How a fractional two-thirds requirement is converted to a whole number of affirmative votes.",
+   "mark": "practice, unsourced",
+   "case": null,
+   "citation": null,
+   "holding": null,
+   "source_urls": [
+    "https://www.everycrsreport.com/reports/RS22654.html",
+    "https://www.everycrsreport.com/files/2023-02-03_98-778_5768bada369169dd867dbe3dfc17e83578db975f.html",
+    "https://www.govinfo.gov/content/pkg/GPO-HPREC-DESCHLERS-V14/html/GPO-HPREC-DESCHLERS-V14-1-2-5.htm"
+   ],
+   "note": "Same as C03: no reliable source I read states the next-whole-vote rule for a fractional two-thirds."
+  },
+  {
+   "id": "C17",
+   "unit": "E44",
+   "point": "What population supplies the denominator in 'two thirds of that House.'",
+   "mark": "confirmed",
+   "case": "Missouri Pacific Railway Co. v. Kansas",
+   "citation": "248 U.S. 276 (1919)",
+   "holding": "Override needs two-thirds of the members present in each House, a quorum present, not of the entire membership; the Court said \"two-thirds of a quorum\".",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/248/276",
+    "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-2/veto-power",
+    "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-115/html/GPO-HPRACTICE-115-58.htm"
+   ],
+   "note": "Confirmed that the case rejects a full-membership requirement. The quorum-and-members-voting rule is practice (House Practice ch.58 sec.6)."
+  },
+  {
+   "id": "C18",
+   "unit": "E44",
+   "point": "Whether failure to use yeas and nays or enter voters' names prevents the bill from becoming law.",
+   "mark": "confirmed",
+   "case": "Field v. Clark",
+   "citation": "143 U.S. 649 (1892)",
+   "holding": "An enrolled act signed by both presiding officers and approved by the President is conclusive of passage; journals cannot be used to impeach it. The Court reserved whether omitting matters the Constitution expressly requires in the journal would affect validity.",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/143/649"
+   ],
+   "note": "Confirmed with caution: Field does not erase the journal duty, and it expressly left open the effect of a failure to make a constitutionally required journal entry (e.g., yeas and nays). So it does not settle the point either way."
+  },
+  {
+   "id": "C19",
+   "unit": "E47",
+   "point": "Whether the presentment day is excluded, Sundays are excluded, and action on the tenth counted day remains timely.",
+   "mark": "wrong",
+   "case": "Edwards v. United States; The Pocket Veto Case (Okanogan Indians v. United States)",
+   "citation": "286 U.S. 482 (1932); 279 U.S. 655 (1929)",
+   "holding": "Pocket Veto Case: 'days' means calendar days, Sundays excepted, not legislative days. Edwards: the President may sign within the ten days after adjournment; it does not say how the days are counted.",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/286/482",
+    "https://www.law.cornell.edu/supremecourt/text/279/655",
+    "https://www.law.cornell.edu/supremecourt/text/302/583",
+    "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-115/html/GPO-HPRACTICE-115-58.htm"
+   ],
+   "note": "The cited cases do not hold that the presentment day is excluded or that action on the tenth day is timely. Edwards says nothing on counting. The rule itself is sourced: House Practice ch.58 sec.1 says the day of presentment 'is not counted' and Sundays are excluded; Wright (302 U.S. 583) treated a return on the tenth day as effective. Replace the citation."
+  },
+  {
+   "id": "C20",
+   "unit": "E47",
+   "point": "Whether the ten-day period functions as the President's period for signing as well as returning the bill, even though the deadline is phrased directly in terms of return.",
+   "mark": "practice, sourced",
+   "case": "Edwards v. United States",
+   "citation": "286 U.S. 482 (1932)",
+   "holding": "A bill signed within the ten-day period becomes law even though Congress has adjourned; the President 'must act within the prescribed ten days.'",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/286/482",
+    "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-115/html/GPO-HPRACTICE-115-58.htm"
+   ],
+   "note": "No case named in the note, but Edwards and House Practice ch.58 sec.1 (bill not signed within the period becomes law without signature, unless a pocket veto applies) support it."
+  },
+  {
+   "id": "C21",
+   "unit": "E48",
+   "point": "What kind of congressional adjournment triggers the exception.",
+   "mark": "confirmed",
+   "case": "The Pocket Veto Case (Okanogan Indians v. United States); Wright v. United States",
+   "citation": "279 U.S. 655 (1929); 302 U.S. 583 (1938)",
+   "holding": "Pocket Veto Case: any adjournment that prevents return, including the end of the first session, counts. Wright: a three-day recess of the Senate alone, with the House in session, was not an adjournment of 'the Congress'.",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/279/655",
+    "https://www.law.cornell.edu/supremecourt/text/302/583",
+    "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-2/veto-power"
+   ],
+   "note": "Confirmed. Nuance: Wright turned on the fact that only one House recessed ('The Congress' did not adjourn) and that return was possible."
+  },
+  {
+   "id": "C22",
+   "unit": "E48",
+   "point": "Whether delivery to an authorized congressional officer means return was not prevented.",
+   "mark": "confirmed",
+   "case": "Wright v. United States",
+   "citation": "302 U.S. 583 (1938)",
+   "holding": "Return of the vetoed bill to the Secretary of the Senate during the Senate's three-day recess was an effective return; the bill did not become law.",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/302/583",
+    "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-2/veto-power",
+    "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-115/html/GPO-HPRACTICE-115-58.htm"
+   ],
+   "note": "Confirmed. Note the Pocket Veto Case had said delivery to an agent during an adjournment was not enough; Wright distinguished it. House Practice sec.7 records that Congress treats intersession return to the Clerk / Secretary as possible when they are authorized to receive messages."
+  },
+  {
+   "id": "C23",
+   "unit": "E49",
+   "point": "Which orders, resolutions, and votes require bicameral concurrence and presentment",
+   "mark": "confirmed",
+   "case": "INS v. Chadha",
+   "citation": "462 U.S. 919 (1983)",
+   "holding": "The one-House veto is unconstitutional; action that is 'legislative in its character and effect' must meet bicameralism and presentment. Four express one-House exceptions (impeachment, trial, appointments, treaties).",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/462/919"
+   ],
+   "note": "Confirmed."
+  },
+  {
+   "id": "C24",
+   "unit": "E49",
+   "point": "What supplies the denominator for two-thirds",
+   "mark": "confirmed",
+   "case": "Missouri Pacific Railway Co. v. Kansas",
+   "citation": "248 U.S. 276 (1919)",
+   "holding": "Override needs two-thirds of the members present in each House, a quorum present, not of the entire membership; the Court said \"two-thirds of a quorum\".",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/248/276",
+    "https://www.law.cornell.edu/constitution-conan/article-1/section-7/clause-2/veto-power",
+    "https://www.govinfo.gov/content/pkg/GPO-HPRACTICE-115/html/GPO-HPRACTICE-115-58.htm",
+    "https://www.everycrsreport.com/reports/RS22654.html",
+    "https://www.law.cornell.edu/supremecourt/text/253/350"
+   ],
+   "note": "Confirmed; 'present vote' rule is practice built on the case."
+  },
+  {
+   "id": "C25",
+   "unit": "E49",
+   "point": "Presidential inaction",
+   "mark": "confirmed",
+   "case": "The Pocket Veto Case (Okanogan Indians v. United States); Wright v. United States",
+   "citation": "279 U.S. 655 (1929); 302 U.S. 583 (1938)",
+   "holding": "Both cases decide whether presidential inaction or return within ten days yields law or veto, depending on whether adjournment prevented return.",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/279/655",
+    "https://www.law.cornell.edu/supremecourt/text/302/583"
+   ],
+   "note": "Confirmed."
+  },
+  {
+   "id": "C26",
+   "unit": "E52",
+   "point": "Whether one election unlocks every later automatic change enacted by the same law",
+   "mark": "confirmed",
+   "case": "Boehner v. Anderson",
+   "citation": "30 F.3d 156 (D.C. Cir. 1994)",
+   "holding": "The Ethics Reform Act of 1989 COLA mechanism did not violate the 27th Amendment; the court treated the 1989 Act as the 'law', which caused no change until after the 1990 election. The quadrennial pay-review challenge was not ripe.",
+   "source_urls": [
+    "https://www.everycrsreport.com/reports/LSB10934.html"
+   ],
+   "note": "Confirmed via CRS LSB10934 (the opinion text on law.justia.com was blocked to the fetcher). CRS says Boehner is the only appellate ruling on the 27th Amendment and the Supreme Court has none, which fits the note's 'no single controlling resolution'."
+  },
+  {
+   "id": "C27",
+   "unit": "E29",
+   "point": "Whether the one-per-30,000 limit applies to the numbers of each State (added from the check of C08, not a point of the reviewer).",
+   "mark": "confirmed",
+   "case": "United States Department of Commerce v. Montana",
+   "citation": "503 U.S. 442 (1992)",
+   "holding": "The opinion recounts that Washington vetoed the apportionment bill of 1792 because it gave some States more than one Representative for each 30,000; its footnote 17 quotes his message, which applies the limit to the separate numbers of the States.",
+   "source_urls": [
+    "https://www.law.cornell.edu/supremecourt/text/503/442"
+   ],
+   "note": "Found while checking C08."
+  }
+ ]
+}

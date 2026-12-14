@@ -1,0 +1,24 @@
+{
+ "name": "ChildLabor",
+ "order": 2,
+ "kind": "historical",
+ "title": "Child Labor Amendment (proposed by Congress, 1924)",
+ "day": 20270101,
+ "proposed": 19240602,
+ "status": "Proposed by the 68th Congress on 2 June 1924 (H.J.Res. 184). No time limit. 28 States ratified it; that is less than three fourths. It is still pending.",
+ "source": [
+  "https://www.govinfo.gov/content/pkg/CDOC-108hdoc95/html/CDOC-108hdoc95.htm",
+  "https://en.wikipedia.org/wiki/Child_Labor_Amendment"
+ ],
+ "confirmed": true,
+ "note": "The two sections were compared word for word with House Document 108-95. That document prints the date as 'June 2, 1926'; the Senate vote was on 2 June 1924 (second source). The bill supersedes no words of the Constitution. The day 20270101 is not a real day: it stands for the day the amendment would become valid. The provision name am28 stands for 'the next article of amendment'. Section labels are written 'Section N.' as in the amendments in data/provisions.json (the source prints 'Sec. 2.').",
+ "clauses": [
+  {
+   "sec": "1-2",
+   "create": "am28",
+   "id": "Proposed article (Child Labor Amendment, 1924)",
+   "title": "Child Labor Amendment",
+   "text": "Section 1. The Congress shall have power to limit, regulate, and prohibit the labor of persons under eighteen years of age.\nSection 2. The power of the several States is unimpaired by this article except that the operation of State laws shall be suspended to the extent necessary to give effect to legislation enacted by the Congress.\n"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "prov": "am2",
+ "rules": [
+  {
+   "k": "goal",
+   "who": "States",
+   "what": "a well regulated militia is necessary to the security of a free state",
+   "q": "A well regulated Militia, being necessary to the security of a free State"
+  },
+  {
+   "k": "right",
+   "who": "The People",
+   "what": "keep and bear arms, without infringement",
+   "q": "the right of the people to keep and bear Arms, shall not be infringed"
+  }
+ ],
+ "doubts": []
+}

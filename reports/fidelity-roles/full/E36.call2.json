@@ -1,0 +1,105 @@
+{
+  "code_computes": "As written, the code computes nothing because Lean rejects the second declaration of `g3` as an already-declared constant. If that duplicate is removed and `Day` supports the shown numerals and ordering, `g1 t d` says that `d` lies in the half-open interval `[t.start, t.finish)`. `f1 t` says that interval contains 19470321. `f2 t` says that the same interval contains both 19470321 and 19510227.",
+  "encodes": "It attempts to encode the proposal-time exception by treating a presidency as one continuous tenure interval. It also computes whether that same tenure interval reaches the operative day. The latter matches the role as an interval-overlap question, but the Constitution exempts a person, not merely one tenure record.",
+  "mismatches": [
+    {
+      "call": "f2 ({ start := 19450120, finish := 19500120 } : Tenure)",
+      "text_result": "The person is exempt because the person held the office when Congress proposed the Article; the exemption does not disappear because that particular tenure ended before the Article became operative.",
+      "code_result": "As written there is no result because of the duplicate `g3`. After removing it: `f1 t = (19450120 ≤ 19470321 ∧ 19470321 < 19500120) = (True ∧ True) = True`; `g1 t g3 = (19450120 ≤ 19510227 ∧ 19510227 < 19500120) = (True ∧ False) = False`; therefore `f2 t = True ∧ False = False`.",
+      "why": "The words attach the proposal-time exception to the person and do not require the proposal-time tenure to continue until operation. `f2` adds that requirement if it is used as a test of constitutional protection."
+    },
+    {
+      "call": "f1 ({ start := 19530120, finish := 19570120 } : Tenure)",
+      "text_result": "True in the possible case where this later tenure belongs to the same person who held the presidency on 19470321.",
+      "code_result": "After removing the duplicate declaration: `(19530120 ≤ 19470321 ∧ 19470321 < 19570120) = (False ∧ True) = False`.",
+      "why": "A person can leave office and later return. The constitutional exception follows the person, but the function sees only the later tenure interval and has no person identity or earlier-tenure input. The same call could therefore describe either an exempt or a nonexempt person, while the code always returns `False`."
+    },
+    {
+      "call": "f1 ({ start := 19470321, finish := 19500120 } : Tenure)",
+      "text_result": "False if the person first assumed office later on 19470321, after Congress had already proposed the Article.",
+      "code_result": "After removing the duplicate declaration: `(19470321 ≤ 19470321 ∧ 19470321 < 19500120) = (True ∧ True) = True`.",
+      "why": "The clause asks who held office at the proposal moment. A day-only start value cannot distinguish assuming office before that moment from assuming it later the same day, and the code silently treats the entire start day as included."
+    },
+    {
+      "call": "f1 ({ start := 19450120, finish := 19470321 } : Tenure)",
+      "text_result": "True if the person remained President until later on 19470321 and left office after the proposal moment.",
+      "code_result": "After removing the duplicate declaration: `(19450120 ≤ 19470321 ∧ 19470321 < 19470321) = (True ∧ False) = False`.",
+      "why": "The half-open, day-granularity representation excludes the entire finish day, even though a person whose service ended later that day could have been President at the exact proposal moment."
+    }
+  ],
+  "reading_choices": [
+    {
+      "point": "Whether tenure endpoints are included",
+      "code_takes": "The start is included and the finish is excluded: `[start, finish)`.",
+      "other_readings": [
+        "Use exact timestamps and decide membership at the constitutional event's precise moment.",
+        "Treat a stated finish day as a day on which the person still serves.",
+        "Use closed or otherwise explicitly timed endpoints."
+      ],
+      "court_controlled": false,
+      "note": "The clause itself does not prescribe a data-model convention for tenure endpoints."
+    },
+    {
+      "point": "Whether calendar days are sufficient for the word `when`",
+      "code_takes": "The whole proposal day and operative day are represented by single ordered `Day` values.",
+      "other_readings": [
+        "Use the exact time at which Congress completed proposal.",
+        "Use the exact time at which the requisite ratification made the Article operative."
+      ],
+      "court_controlled": false,
+      "note": "Day granularity produces the two same-day mismatches above."
+    },
+    {
+      "point": "How broad the proposal-time exception is",
+      "code_takes": "`f1` can identify a qualifying interval, but `f2` treats continued coverage as requiring that same interval to contain the operative day.",
+      "other_readings": [
+        "The entire Article permanently does not apply to the qualifying person, including after gaps between tenures.",
+        "The exception is limited to the transitional service Congress sought to protect."
+      ],
+      "court_controlled": false,
+      "note": "The words `this Article shall not apply to any person` favor the person-wide reading."
+    },
+    {
+      "point": "Whether protection associated with the operative term requires service at the operative moment",
+      "code_takes": "`f2` requires the tenure to include the operative day.",
+      "other_readings": [
+        "Anyone serving at any time during the presidential term containing the operative moment may finish that term.",
+        "Only someone serving at the operative moment receives the transitional protection."
+      ],
+      "court_controlled": false,
+      "note": "The full second exception is otherwise not encoded."
+    },
+    {
+      "point": "When the Article became operative",
+      "code_takes": "19510227, the day the requisite ratification occurred.",
+      "other_readings": [
+        "A later certification or proclamation date."
+      ],
+      "court_controlled": true,
+      "note": "Article V practice treats an amendment as effective upon the requisite ratification; `Dillon v. Gloss`, 256 U.S. 368 (1921), supports that framework."
+    }
+  ],
+  "domain_issues": [
+    {
+      "call": "f1 ({ start := 19470321, finish := 19470321 } : Tenure)",
+      "code_result": "After removing the duplicate declaration: `(True ∧ False) = False`.",
+      "why_impossible": "This is a zero-length tenure and cannot represent an actual period of holding office."
+    },
+    {
+      "call": "f2 ({ start := 19520120, finish := 19450120 } : Tenure)",
+      "code_result": "After removing the duplicate declaration, `f1` is `False` because `19520120 ≤ 19470321` is false, so `f2` is `False`.",
+      "why_impossible": "The tenure finishes before it starts. The structure contains no well-formedness requirement excluding such an interval."
+    }
+  ],
+  "unused_inputs": [],
+  "out_of_scope": [
+    "The separate protection for a person holding the presidency during the term in which the Article becomes operative.",
+    "Protection for a person acting as President rather than holding the office.",
+    "Identification of the presidential term containing the operative moment.",
+    "Calculation of the remainder of that term.",
+    "The boundary case where the operative moment coincides with the end of one term and the beginning of another.",
+    "What legally qualifies as acting as President.",
+    "Independent constitutional or legal disqualifications unaffected by this Article."
+  ],
+  "verdict": "mismatch"
+}

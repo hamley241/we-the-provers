@@ -1,0 +1,314 @@
+{
+ "prov": "a2_s1",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "what": "hold the executive power",
+   "q": "The executive Power shall be vested in a President of the United States of America"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "hold office for a term of four years",
+   "num": [
+    4,
+    "years"
+   ],
+   "q": "He shall hold his Office during the Term of four Years"
+  },
+  {
+   "k": "limit",
+   "who": "Vice President",
+   "what": "be chosen for the same term of four years",
+   "num": [
+    4,
+    "years"
+   ],
+   "q": "together with the Vice President, chosen for the same Term"
+  },
+  {
+   "k": "duty",
+   "who": "States",
+   "what": "appoint a number of electors",
+   "q": "Each State shall appoint, in such Manner as the Legislature thereof may direct, a Number of Electors"
+  },
+  {
+   "k": "power",
+   "who": "State legislatures",
+   "what": "direct the manner of appointing the State's electors",
+   "q": "in such Manner as the Legislature thereof may direct"
+  },
+  {
+   "k": "limit",
+   "who": "States",
+   "what": "have as many electors as its Senators and Representatives together",
+   "q": "equal to the whole Number of Senators and Representatives to which the State may be entitled in the Congress"
+  },
+  {
+   "k": "qualification",
+   "who": "Electors",
+   "what": "not be a Senator, Representative or holder of a United States office",
+   "q": "no Senator or Representative, or Person holding an Office of Trust or Profit under the United States, shall be appointed an Elector"
+  },
+  {
+   "k": "duty",
+   "who": "Electors",
+   "what": "meet in their States and vote by ballot for two persons",
+   "num": [
+    2,
+    "persons voted for"
+   ],
+   "q": "The Electors shall meet in their respective States, and vote by Ballot for two Persons"
+  },
+  {
+   "k": "limit",
+   "who": "Electors",
+   "what": "vote for at least one person from another State",
+   "num": [
+    1,
+    "person from another State, at least"
+   ],
+   "q": "of whom one at least shall not be an Inhabitant of the same State with themselves"
+  },
+  {
+   "k": "duty",
+   "who": "Electors",
+   "what": "list all persons voted for and the number of votes for each",
+   "q": "they shall make a List of all the Persons voted for, and of the Number of Votes for each"
+  },
+  {
+   "k": "duty",
+   "who": "Electors",
+   "to": "President of the Senate",
+   "what": "sign, certify and send the sealed list to the seat of government",
+   "q": "which List they shall sign and certify, and transmit sealed to the Seat of the Government of the United States, directed to the President of the Senate"
+  },
+  {
+   "k": "duty",
+   "who": "President of the Senate",
+   "what": "open all the certificates before the Senate and the House",
+   "q": "The President of the Senate shall, in the Presence of the Senate and House of Representatives, open all the Certificates"
+  },
+  {
+   "k": "procedure",
+   "who": "Other",
+   "what": "the votes are then counted",
+   "q": "the Votes shall then be counted"
+  },
+  {
+   "k": "effect",
+   "who": "Persons",
+   "what": "the person with most votes, if a majority of electors, is President",
+   "num": [
+    0.5,
+    "of the Electors appointed, more than"
+   ],
+   "q": "The Person having the greatest Number of Votes shall be the President, if such Number be a Majority of the whole Number of Electors appointed"
+  },
+  {
+   "k": "duty",
+   "who": "House of Representatives",
+   "what": "choose the President at once by ballot from those who tie",
+   "if": [
+    "more than one person has a majority and they have equal votes"
+   ],
+   "q": "if there be more than one who have such Majority, and have an equal Number of Votes, then the House of Representatives shall immediately chuse by Ballot one of them for President"
+  },
+  {
+   "k": "duty",
+   "who": "House of Representatives",
+   "what": "choose the President from the five highest on the list",
+   "if": [
+    "no person has a majority"
+   ],
+   "num": [
+    5,
+    "highest on the List"
+   ],
+   "q": "if no Person have a Majority, then from the five highest on the List the said House shall in like Manner chuse the President"
+  },
+  {
+   "k": "procedure",
+   "who": "House of Representatives",
+   "what": "vote by States; the representation of each State has one vote",
+   "num": [
+    1,
+    "vote for each State"
+   ],
+   "q": "in chusing the President, the Votes shall be taken by States, the Representation from each State having one Vote"
+  },
+  {
+   "k": "limit",
+   "who": "House of Representatives",
+   "what": "have a quorum of members from two thirds of the States",
+   "num": [
+    0.6667,
+    "of the States"
+   ],
+   "q": "A quorum for this Purpose shall consist of a Member or Members from two thirds of the States"
+  },
+  {
+   "k": "limit",
+   "who": "House of Representatives",
+   "what": "choose only by a majority of all the States",
+   "num": [
+    0.5,
+    "of all the States, more than"
+   ],
+   "q": "a Majority of all the States shall be necessary to a Choice"
+  },
+  {
+   "k": "effect",
+   "who": "Persons",
+   "what": "after that choice, the person with most electoral votes is Vice President",
+   "q": "after the Choice of the President, the Person having the greatest Number of Votes of the Electors shall be the Vice President"
+  },
+  {
+   "k": "duty",
+   "who": "Senate",
+   "what": "choose the Vice President by ballot from those with equal votes",
+   "if": [
+    "two or more persons remain with equal votes"
+   ],
+   "q": "if there should remain two or more who have equal Votes, the Senate shall chuse from them by Ballot the Vice President"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "determine the time of choosing the electors",
+   "q": "The Congress may determine the Time of chusing the Electors"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "determine the day on which the electors vote",
+   "q": "the Day on which they shall give their Votes"
+  },
+  {
+   "k": "limit",
+   "who": "Congress",
+   "what": "make that day the same throughout the United States",
+   "q": "which Day shall be the same throughout the United States"
+  },
+  {
+   "k": "qualification",
+   "who": "President",
+   "what": "be a natural born citizen, or a citizen when the Constitution was adopted",
+   "q": "No Person except a natural born Citizen, or a Citizen of the United States, at the time of the Adoption of this Constitution, shall be eligible to the Office of President"
+  },
+  {
+   "k": "qualification",
+   "who": "President",
+   "what": "be at least thirty five years old",
+   "num": [
+    35,
+    "years of age"
+   ],
+   "q": "neither shall any Person be eligible to that Office who shall not have attained to the Age of thirty five Years"
+  },
+  {
+   "k": "qualification",
+   "who": "President",
+   "what": "have been a resident within the United States for fourteen years",
+   "num": [
+    14,
+    "years a Resident"
+   ],
+   "q": "been fourteen Years a Resident within the United States"
+  },
+  {
+   "k": "effect",
+   "who": "Vice President",
+   "what": "the office or its powers and duties pass to the Vice President",
+   "if": [
+    "the President is removed",
+    "the President dies",
+    "the President resigns",
+    "the President is unable to discharge the powers and duties"
+   ],
+   "q": "In Case of the Removal of the President from Office, or of his Death, Resignation, or Inability to discharge the Powers and Duties of the said Office, the Same shall devolve on the Vice President"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "provide by law which officer acts as President if both cannot",
+   "q": "the Congress may by Law provide for the Case of Removal, Death, Resignation or Inability, both of the President and Vice President, declaring what Officer shall then act as President"
+  },
+  {
+   "k": "duty",
+   "who": "Officers of the United States",
+   "what": "the named officer acts as President until the disability ends or an election",
+   "when": "until the disability is removed or a President is elected",
+   "q": "such Officer shall act accordingly, until the Disability be removed, or a President shall be elected"
+  },
+  {
+   "k": "right",
+   "who": "President",
+   "what": "receive a compensation for his services at stated times",
+   "q": "The President shall, at stated Times, receive for his Services, a Compensation"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "to": "President",
+   "what": "increase or decrease the President's compensation during his elected period",
+   "q": "which shall neither be encreased nor diminished during the Period for which he shall have been elected"
+  },
+  {
+   "k": "ban",
+   "who": "President",
+   "what": "receive any other emolument from the United States or any State",
+   "when": "within the period for which he was elected",
+   "q": "he shall not receive within that Period any other Emolument from the United States, or any of them"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "take the oath or affirmation before he starts in office",
+   "q": "Before he enter on the Execution of his Office, he shall take the following Oath or Affirmation"
+  },
+  {
+   "k": "procedure",
+   "who": "President",
+   "what": "swear to execute the office faithfully and to preserve, protect and defend the Constitution",
+   "q": "I do solemnly swear (or affirm) that I will faithfully execute the Office of President of the United States, and will to the best of my Ability, preserve, protect and defend the Constitution of the United States"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "gap",
+   "q": "the Votes shall then be counted",
+   "why": "The words do not say who counts the votes or who decides if a certificate is good. The reader recorded the holder as 'Other'."
+  },
+  {
+   "kind": "gap",
+   "q": "the Same shall devolve on the Vice President",
+   "why": "It cannot be worked out from the words if 'the Same' is the office of President or only its powers and duties."
+  },
+  {
+   "kind": "gap",
+   "q": "Inability to discharge the Powers and Duties of the said Office",
+   "why": "The text does not say who decides that the President is unable, or when the inability ends."
+  },
+  {
+   "kind": "stale",
+   "q": "or a Citizen of the United States, at the time of the Adoption of this Constitution",
+   "why": "No person who was a citizen at the time of adoption is alive. The words stay in force in the supersession map."
+  },
+  {
+   "kind": "wrong-word",
+   "q": "the Same shall devolve on the Vice President",
+   "other": {
+    "prov": "a2_s1",
+    "q": "both of the President and Vice President"
+   },
+   "why": "'VicePresident' is one word here. All other places in the text have 'Vice President'. This can be an error in the transcription that data/provisions.json uses."
+  },
+  {
+   "kind": "reading",
+   "q": "which shall neither be encreased nor diminished during the Period for which he shall have been elected",
+   "why": "The words name no actor. The reader recorded a ban on Congress, because pay is fixed by law."
+  }
+ ]
+}

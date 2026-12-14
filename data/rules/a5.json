@@ -1,0 +1,92 @@
+{
+ "prov": "a5",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "Congress",
+   "what": "propose amendments when two thirds of both Houses deem it necessary",
+   "num": [
+    0.6667,
+    "of both Houses"
+   ],
+   "q": "The Congress, whenever two thirds of both Houses shall deem it necessary, shall propose Amendments to this Constitution"
+  },
+  {
+   "k": "duty",
+   "who": "Congress",
+   "to": "State legislatures",
+   "what": "call a convention for proposing amendments",
+   "if": [
+    "application of the legislatures of two thirds of the States"
+   ],
+   "num": [
+    0.6667,
+    "of the State legislatures"
+   ],
+   "q": "on the Application of the Legislatures of two thirds of the several States, shall call a Convention for proposing Amendments"
+  },
+  {
+   "k": "effect",
+   "who": "United States",
+   "what": "a ratified amendment is valid as part of the Constitution",
+   "q": "shall be valid to all Intents and Purposes, as Part of this Constitution"
+  },
+  {
+   "k": "procedure",
+   "who": "State legislatures",
+   "what": "ratify an amendment by the legislatures of three fourths of the States",
+   "num": [
+    0.75,
+    "of the several States"
+   ],
+   "q": "when ratified by the Legislatures of three fourths of the several States"
+  },
+  {
+   "k": "procedure",
+   "who": "State conventions",
+   "what": "ratify an amendment by conventions in three fourths of the States",
+   "num": [
+    0.75,
+    "of the several States"
+   ],
+   "q": "or by Conventions in three fourths thereof"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "propose which of the two modes of ratification applies",
+   "q": "as the one or the other Mode of Ratification may be proposed by the Congress"
+  },
+  {
+   "k": "limit",
+   "who": "United States",
+   "what": "no amendment before 1808 may affect two clauses of Article I Section 9",
+   "num": [
+    1808,
+    "year"
+   ],
+   "q": "no Amendment which may be made prior to the Year One thousand eight hundred and eight shall in any Manner affect the first and fourth Clauses in the Ninth Section of the first Article"
+  },
+  {
+   "k": "right",
+   "who": "States",
+   "what": "keep equal suffrage in the Senate unless the State consents",
+   "unless": [
+    "consent of the State"
+   ],
+   "q": "no State, without its Consent, shall be deprived of its equal Suffrage in the Senate"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "stale",
+   "q": "no Amendment which may be made prior to the Year One thousand eight hundred and eight",
+   "why": "The limit is tied to a date that passed in 1808. It can have no effect on an amendment made now."
+  },
+  {
+   "kind": "gap",
+   "q": "shall call a Convention for proposing Amendments",
+   "why": "The text does not say how the convention is composed, how it votes, or if the applications must agree on a subject."
+  }
+ ]
+}

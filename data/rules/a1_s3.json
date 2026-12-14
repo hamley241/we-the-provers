@@ -1,0 +1,193 @@
+{
+ "prov": "a1_s3",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Senate",
+   "what": "be composed of two Senators from each State",
+   "num": [
+    2,
+    "Senators from each State"
+   ],
+   "q": "The Senate of the United States shall be composed of two Senators from each State"
+  },
+  {
+   "k": "power",
+   "who": "State legislatures",
+   "what": "choose the Senators of the State",
+   "q": "chosen by the Legislature thereof"
+  },
+  {
+   "k": "limit",
+   "who": "Senators",
+   "what": "serve for six years",
+   "num": [
+    6,
+    "years"
+   ],
+   "q": "for six Years"
+  },
+  {
+   "k": "right",
+   "who": "Senators",
+   "what": "have one vote each",
+   "num": [
+    1,
+    "vote"
+   ],
+   "q": "each Senator shall have one Vote"
+  },
+  {
+   "k": "procedure",
+   "who": "Senate",
+   "what": "divide the first Senators into three classes, as equally as possible",
+   "num": [
+    3,
+    "classes"
+   ],
+   "q": "Immediately after they shall be assembled in Consequence of the first Election, they shall be divided as equally as may be into three Classes"
+  },
+  {
+   "k": "effect",
+   "who": "Senators",
+   "what": "seats of the three classes fall vacant after two, four and six years",
+   "q": "The Seats of the Senators of the first Class shall be vacated at the Expiration of the second Year, of the second Class at the Expiration of the fourth Year, and of the third Class at the Expiration of the sixth Year"
+  },
+  {
+   "k": "limit",
+   "who": "Senate",
+   "what": "one third of the Senators is chosen every second year",
+   "num": [
+    0.3333,
+    "of the Senators every second Year"
+   ],
+   "q": "so that one third may be chosen every second Year"
+  },
+  {
+   "k": "power",
+   "who": "State executives",
+   "what": "make temporary appointments to Senate vacancies while the legislature is in recess",
+   "when": "until the next meeting of the legislature",
+   "q": "if Vacancies happen by Resignation, or otherwise, during the Recess of the Legislature of any State, the Executive thereof may make temporary Appointments until the next Meeting of the Legislature"
+  },
+  {
+   "k": "duty",
+   "who": "State legislatures",
+   "what": "fill the Senate vacancies at their next meeting",
+   "q": "which shall then fill such Vacancies"
+  },
+  {
+   "k": "qualification",
+   "who": "Senators",
+   "what": "be at least thirty years old",
+   "num": [
+    30,
+    "years of age"
+   ],
+   "q": "No Person shall be a Senator who shall not have attained to the Age of thirty Years"
+  },
+  {
+   "k": "qualification",
+   "who": "Senators",
+   "what": "have been a citizen of the United States for nine years",
+   "num": [
+    9,
+    "years a Citizen"
+   ],
+   "q": "been nine Years a Citizen of the United States"
+  },
+  {
+   "k": "qualification",
+   "who": "Senators",
+   "what": "live, when elected, in the State that chooses them",
+   "q": "who shall not, when elected, be an Inhabitant of that State for which he shall be chosen"
+  },
+  {
+   "k": "duty",
+   "who": "Vice President",
+   "what": "serve as President of the Senate",
+   "q": "The Vice President of the United States shall be President of the Senate"
+  },
+  {
+   "k": "ban",
+   "who": "President of the Senate",
+   "what": "vote in the Senate",
+   "unless": [
+    "the Senators are equally divided"
+   ],
+   "q": "but shall have no Vote, unless they be equally divided"
+  },
+  {
+   "k": "duty",
+   "who": "Senate",
+   "what": "choose its other officers",
+   "q": "The Senate shall chuse their other Officers"
+  },
+  {
+   "k": "duty",
+   "who": "Senate",
+   "what": "choose a President pro tempore",
+   "if": [
+    "the Vice President is absent",
+    "the Vice President exercises the office of President"
+   ],
+   "q": "and also a President pro tempore, in the Absence of the Vice President, or when he shall exercise the Office of President of the United States"
+  },
+  {
+   "k": "power",
+   "who": "Senate",
+   "what": "try all impeachments; no other body has this power",
+   "q": "The Senate shall have the sole Power to try all Impeachments"
+  },
+  {
+   "k": "duty",
+   "who": "Senators",
+   "what": "be on oath or affirmation when they sit to try an impeachment",
+   "q": "When sitting for that Purpose, they shall be on Oath or Affirmation"
+  },
+  {
+   "k": "duty",
+   "who": "Chief Justice",
+   "what": "preside when the President is tried",
+   "q": "When the President of the United States is tried, the Chief Justice shall preside"
+  },
+  {
+   "k": "limit",
+   "who": "Senate",
+   "what": "convict only when two thirds of the members present agree",
+   "num": [
+    0.6667,
+    "of the Members present"
+   ],
+   "q": "no Person shall be convicted without the Concurrence of two thirds of the Members present"
+  },
+  {
+   "k": "limit",
+   "who": "Senate",
+   "what": "give no judgment beyond removal from office and disqualification from office",
+   "q": "Judgment in Cases of Impeachment shall not extend further than to removal from Office, and disqualification to hold and enjoy any Office of honor, Trust or Profit under the United States"
+  },
+  {
+   "k": "saving",
+   "who": "Persons",
+   "what": "a convicted party stays open to indictment, trial and punishment by law",
+   "q": "the Party convicted shall nevertheless be liable and subject to Indictment, Trial, Judgment and Punishment, according to Law"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "gap",
+   "q": "When the President of the United States is tried, the Chief Justice shall preside",
+   "other": {
+    "prov": "a1_s3",
+    "q": "The Vice President of the United States shall be President of the Senate"
+   },
+   "why": "The Chief Justice presides only when the President is tried. If the Vice President is tried, the text does not stop the Vice President from presiding at that trial."
+  },
+  {
+   "kind": "stale",
+   "q": "Immediately after they shall be assembled in Consequence of the first Election, they shall be divided as equally as may be into three Classes",
+   "why": "The first election and the division into classes are long past. The supersession map keeps the words in force."
+  }
+ ]
+}

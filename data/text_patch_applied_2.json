@@ -1,0 +1,7 @@
+{"note": "Second set of text corrections, from the independent audit (reports/V1.md). Each was compared with two official sites (archives.gov and constitution.congress.gov) through WebFetch, which returns a model's answer and not the bytes of the page. Applied with tools/apply_text_patch.py --patch.",
+ "patches": [
+  {"prov": "am12", "old": "Senate;—The President", "new": "Senate;—the President", "kind": "capitalization", "confidence": "medium", "reason": "two official sites have a small 'the'; the first patch (number 33) put the capital in"},
+  {"prov": "am12", "old": "greatest Number of votes for President", "new": "greatest number of votes for President", "kind": "capitalization", "confidence": "medium", "reason": "two official sites have 'number'"},
+  {"prov": "am12", "old": "as Vice-President and of the number", "new": "as Vice-President, and of the number", "kind": "punctuation", "confidence": "medium", "reason": "two official sites have the comma"},
+  {"prov": "a3_s2", "old": "another State;—between Citizens of different States, —between", "new": "another State,—between Citizens of different States,—between", "kind": "punctuation", "confidence": "medium", "reason": "two official sites have commas and no space before the dash; the first patch (number 5) corrected this place only in part"}
+ ]}

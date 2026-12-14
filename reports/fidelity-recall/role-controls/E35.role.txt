@@ -1,0 +1,1 @@
+f says whether a person in office for a tenure holds the office on a day.

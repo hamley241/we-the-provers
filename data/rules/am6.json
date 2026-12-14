@@ -1,0 +1,48 @@
+{
+ "prov": "am6",
+ "rules": [
+  {
+   "k": "right",
+   "who": "The accused",
+   "what": "have a speedy and public trial",
+   "q": "In all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial"
+  },
+  {
+   "k": "right",
+   "who": "The accused",
+   "what": "be tried by an impartial jury of the State and district of the crime",
+   "q": "by an impartial jury of the State and district wherein the crime shall have been committed"
+  },
+  {
+   "k": "procedure",
+   "who": "United States",
+   "what": "ascertain the district by law before the trial",
+   "q": "which district shall have been previously ascertained by law"
+  },
+  {
+   "k": "right",
+   "who": "The accused",
+   "what": "be informed of the nature and cause of the accusation",
+   "q": "and to be informed of the nature and cause of the accusation"
+  },
+  {
+   "k": "right",
+   "who": "The accused",
+   "what": "be confronted with the witnesses against him",
+   "q": "to be confronted with the witnesses against him"
+  },
+  {
+   "k": "right",
+   "who": "The accused",
+   "what": "have compulsory process to obtain witnesses in his favor",
+   "q": "to have compulsory process for obtaining witnesses in his favor"
+  },
+  {
+   "k": "right",
+   "who": "The accused",
+   "what": "have the assistance of counsel for his defense",
+   "q": "and to have the Assistance of Counsel for his defence"
+  }
+ ],
+ "doubts": []
+}

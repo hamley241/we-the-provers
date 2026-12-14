@@ -1,0 +1,169 @@
+{
+ "note": "Proposed replacements for data/provisions.json. NOT applied. Each 'old' is in the text of the provision exactly one time; apply all patches of a provision to the original text (they do not overlap). confidence: high = all witnesses (3 families or more) agree against our copy, or an official page confirms; medium = see 'reason'. 'not_proposed' are places where our copy is the outlier in the vote but the rules do not permit a patch.",
+ "rules": [
+  "2 or more independent families must have the majority reading",
+  "all witnesses that keep the 18th-century spelling (literal witnesses) must have the majority reading: modernized witnesses cannot outvote the engrossed text",
+  "an official page that has the reading of our copy stops the patch; an official page that confirms the majority reading permits a patch that the vote alone does not (WebFetch answers in data/witnesses/official_checks.json)"
+ ],
+ "patches": [],
+ "not_proposed": [
+  {
+   "prov": "a1_s7",
+   "old": "yeas",
+   "new": "Yeas",
+   "kind": "capitalization",
+   "position": 174,
+   "char": 881,
+   "ours": "yeas",
+   "majority": "Yeas",
+   "confidence": null,
+   "reason": "the witnesses that keep the 18th-century spelling are not unanimous: 3 of 5 have the majority reading",
+   "witnesses": {
+    "for": [
+     "cadojo",
+     "digitallawyer",
+     "gpo_hman117",
+     "gutenberg5",
+     "hsurden",
+     "koubenecn",
+     "markbiek",
+     "publicdocs"
+    ],
+    "against": {
+     "m1mollykay": "yeas",
+     "sartaj": "yeas"
+    }
+   },
+   "official_check": {
+    "verdict": "contradicts",
+    "official_reading": "the Votes of both Houses shall be determined by yeas and Nays",
+    "source_url": "https://www.archives.gov/founding-docs/constitution-transcript"
+   }
+  },
+  {
+   "prov": "a2_s1",
+   "old": "follows\nEach",
+   "new": "follows:\nEach",
+   "kind": "punctuation",
+   "position": 47,
+   "char": 240,
+   "ours": "",
+   "majority": ":",
+   "confidence": null,
+   "reason": "the witnesses that keep the 18th-century spelling are not unanimous: 3 of 5 have the majority reading",
+   "witnesses": {
+    "for": [
+     "cadojo",
+     "digitallawyer",
+     "gpo_hman117",
+     "gutenberg5",
+     "hsurden",
+     "koubenecn",
+     "markbiek",
+     "publicdocs"
+    ],
+    "against": {
+     "m1mollykay": "",
+     "sartaj": ""
+    }
+   },
+   "official_check": {
+    "verdict": "contradicts",
+    "official_reading": "be elected, as follows (no colon)",
+    "source_url": "https://www.archives.gov/founding-docs/constitution-transcript"
+   }
+  },
+  {
+   "prov": "attestation",
+   "old": "done",
+   "new": "Done",
+   "kind": "capitalization",
+   "position": 81,
+   "char": 392,
+   "ours": "done",
+   "majority": "Done",
+   "confidence": null,
+   "reason": "the witnesses that keep the 18th-century spelling are not unanimous: 3 of 4 have the majority reading",
+   "witnesses": {
+    "for": [
+     "cadojo",
+     "digitallawyer",
+     "gpo_hman117",
+     "gutenberg5",
+     "sartaj"
+    ],
+    "against": {
+     "koubenecn": "DONE",
+     "m1mollykay": "done"
+    }
+   },
+   "official_check": {
+    "verdict": "contradicts",
+    "official_reading": "done in Convention by the Unanimous Consent",
+    "source_url": "https://www.archives.gov/founding-docs/constitution-transcript"
+   }
+  },
+  {
+   "prov": "attestation",
+   "old": "the Independence of",
+   "new": "the Independance of",
+   "kind": "spelling",
+   "position": 113,
+   "char": 570,
+   "ours": "Independence",
+   "majority": "Independance",
+   "confidence": null,
+   "reason": "the vote does not decide this place: 1 witnesses in 1 families have this reading, 6 have another",
+   "witnesses": {
+    "for": [
+     "m1mollykay"
+    ],
+    "against": {
+     "cadojo": "Independence",
+     "digitallawyer": "Independence",
+     "gpo_hman117": "Independence",
+     "gutenberg5": "Independence",
+     "koubenecn": "Independence",
+     "sartaj": "Independence"
+    }
+   },
+   "official_check": {
+    "verdict": "confirms",
+    "promote": false,
+    "official_reading": "Independance",
+    "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+    "note": "The National Archives transcript keeps the spelling of the parchment ('Independance'). 6 witnesses and the GPO print have 'Independence'. Decision for the integrator."
+   }
+  },
+  {
+   "prov": "attestation",
+   "old": "witness",
+   "new": "Witness",
+   "kind": "capitalization",
+   "position": 123,
+   "char": 630,
+   "ours": "witness",
+   "majority": "Witness",
+   "confidence": null,
+   "reason": "the witnesses that keep the 18th-century spelling are not unanimous: 3 of 4 have the majority reading",
+   "witnesses": {
+    "for": [
+     "cadojo",
+     "digitallawyer",
+     "gpo_hman117",
+     "gutenberg5",
+     "sartaj"
+    ],
+    "against": {
+     "koubenecn": "WITNESS",
+     "m1mollykay": "witness"
+    }
+   },
+   "official_check": {
+    "verdict": "contradicts",
+    "official_reading": "the Twelfth In witness whereof We",
+    "source_url": "https://www.archives.gov/founding-docs/constitution-transcript"
+   }
+  }
+ ]
+}

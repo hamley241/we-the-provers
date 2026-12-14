@@ -1,0 +1,30 @@
+{
+  "code_computes": "f yes n is true exactly when 3 * n ≤ 4 * yes, equivalently when yes is at least the ceiling of three fourths of n. It does not verify that n is positive or that yes ≤ n.",
+  "encodes": "Only the numerical three-fourths threshold for state ratification of a proposed amendment.",
+  "mismatches": [],
+  "reading_choices": [],
+  "domain_issues": [
+    {
+      "call": "f 0 0",
+      "code_result": "True: 3 * 0 = 0 and 4 * 0 = 0, so 0 ≤ 0.",
+      "why_impossible": "The constitutional system cannot have zero States."
+    },
+    {
+      "call": "f 51 50",
+      "code_result": "True: 3 * 50 = 150 and 4 * 51 = 204, so 150 ≤ 204.",
+      "why_impossible": "Fifty-one States cannot ratify when there are only fifty States."
+    }
+  ],
+  "unused_inputs": [],
+  "out_of_scope": [
+    "The requirement that an amendment first be proposed through one of Article V's two proposal routes.",
+    "The separate two-thirds vote required in each House for congressional proposal.",
+    "The two-thirds state-legislature application threshold and Congress's duty to call a proposing convention.",
+    "Congress's selection of ratification by state legislatures or by state conventions.",
+    "Whether the supplied counts represent qualifying ratifications through the selected mode and no more than one ratification per State.",
+    "Ratification deadlines, attempted rescissions, and related procedural questions.",
+    "The pre-1808 restriction concerning Article I, Section 9.",
+    "The protection against depriving a State of equal suffrage in the Senate without its consent."
+  ],
+  "verdict": "faithful"
+}

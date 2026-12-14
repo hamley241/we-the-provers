@@ -1,0 +1,13 @@
+{
+ "prov": "am27",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Congress",
+   "to": "Members of Congress",
+   "what": "a pay-change law takes effect only after an election of Representatives",
+   "q": "No law, varying the compensation for the services of the Senators and Representatives, shall take effect, until an election of Representatives shall have intervened"
+  }
+ ],
+ "doubts": []
+}

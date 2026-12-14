@@ -1,0 +1,37 @@
+name: check
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      # The stranger's path (REPRODUCING.md): prerequisites, the full gate, no change to the tree, the counts
+      - name: Reproduce
+        run: bash tools/reproduce.sh
+  # The minimum Python of REPRODUCING.md and tools/reproduce.sh (3.9): the Python and JavaScript checks, without Lean
+  python-minimum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      # actions/setup-python has no 3.9 build for the current Ubuntu image (3.9 reached end of life in 2025);
+      # uv still installs a 3.9 build, and the job puts it first on PATH as python3.
+      - uses: astral-sh/setup-uv@v6
+      - run: |
+          uv python install 3.9
+          mkdir -p "$RUNNER_TEMP/py39"
+          ln -s "$(uv python find 3.9)" "$RUNNER_TEMP/py39/python3"
+          echo "$RUNNER_TEMP/py39" >> "$GITHUB_PATH"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python3 --version | grep -q "^Python 3\.9\." && python3 --version
+      - run: bash tools/all.sh

@@ -1,0 +1,19 @@
+[
+ {
+  "mutant": "USC/Model/Succession.lean confirmed: ∧ -> ∨",
+  "instance": "repaired: by unfold confirmed; exact inferInstance",
+  "result": "killed",
+  "by": "USC/Model/Succession.lean:86 decide proved the opposite (a theorem)"
+ },
+ {
+  "mutant": "USC/Model/Sunsets.lean inTime: ≤ -> <",
+  "instance": "repaired: by unfold inTime; exact inferInstance",
+  "result": "survived the build and the oracle (RESULT: all checks passed), before USC/Tests/Boundaries.lean had the inTime examples"
+ },
+ {
+  "mutant": "USC/Model/Sunsets.lean inTime: ≤ -> <",
+  "instance": "repaired, as above",
+  "result": "killed",
+  "by": "USC/Tests/Boundaries.lean:61, after the inTime examples were added"
+ }
+]

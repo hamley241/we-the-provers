@@ -1,0 +1,338 @@
+{
+ "note": "This map is an interpretation. No official list gives the exact words that an amendment supersedes. 'strike' removes the words from the operative text. 'repeal' removes the full provision. 'modified' keeps the words and records that a later amendment changes their effect. Each entry must find its exact words: 'from' must be in the text one time, and 'through' is the first match after it. 'expired' keeps the words and records that they ended by their own terms on 'day'. An entry can have its own 'day' when the amendment delays its effect.",
+ "entries": [
+  {
+   "kind": "strike",
+   "in": "a2_s1",
+   "by": 12,
+   "sec": "",
+   "from": "The Electors shall meet in their respective States",
+   "through": "chuse from them by Ballot the Vice President.\n",
+   "why": "The 12th Amendment gives a new procedure for the vote of the Electors."
+  },
+  {
+   "kind": "strike",
+   "in": "a4_s2",
+   "by": 13,
+   "sec": "1",
+   "from": "No Person held to Service or Labour in one State",
+   "through": "may be due.\n",
+   "why": "The 13th Amendment ends slavery, so the fugitive slave clause has no effect."
+  },
+  {
+   "kind": "strike",
+   "in": "a1_s2",
+   "by": 14,
+   "sec": "2",
+   "from": ", which shall be determined by adding to the whole Number of free Persons",
+   "through": "three fifths of all other Persons",
+   "why": "The 14th Amendment, Section 2 counts the whole number of persons in each State."
+  },
+  {
+   "kind": "strike",
+   "in": "a1_s3",
+   "by": 17,
+   "sec": "",
+   "from": ", chosen by the Legislature thereof,",
+   "through": ", chosen by the Legislature thereof,",
+   "why": "The 17th Amendment: the people of each State elect the Senators."
+  },
+  {
+   "kind": "strike",
+   "in": "a1_s3",
+   "by": 17,
+   "sec": "",
+   "from": "; and if Vacancies happen by Resignation",
+   "through": "which shall then fill such Vacancies",
+   "why": "The 17th Amendment gives a new rule for Senate vacancies."
+  },
+  {
+   "kind": "strike",
+   "in": "a1_s4",
+   "by": 20,
+   "sec": "2",
+   "from": ", and such Meeting shall be on the first Monday in December",
+   "through": "appoint a different Day",
+   "why": "The 20th Amendment, Section 2: Congress meets on the 3d day of January. Section 5 of the amendment makes this take effect on the 15th day of October after ratification.",
+   "day": 19331015
+  },
+  {
+   "kind": "strike",
+   "in": "am12",
+   "by": 20,
+   "sec": "3",
+   "from": " And if the House of Representatives shall not choose a President whenever",
+   "through": "constitutional disability of the President.",
+   "why": "The 20th Amendment, Section 3 gives a new rule when no President is chosen in time."
+  },
+  {
+   "kind": "repeal",
+   "in": "am18",
+   "by": 21,
+   "sec": "1",
+   "why": "The 21st Amendment, Section 1 repeals the 18th Amendment."
+  },
+  {
+   "kind": "modified",
+   "in": "a2_s1",
+   "by": 25,
+   "sec": "1",
+   "from": "In Case of the Removal of the President from Office",
+   "through": "a President shall be elected.\n",
+   "why": "The 25th Amendment gives the rules for succession and inability. The words that let Congress provide by law for a double vacancy stay in effect."
+  },
+  {
+   "kind": "modified",
+   "in": "a3_s2",
+   "by": 11,
+   "sec": "",
+   "from": "between a State and Citizens of another State",
+   "through": "between a State and Citizens of another State",
+   "why": "The 11th Amendment stops suits against a State by Citizens of another State. Suits by a State stay."
+  },
+  {
+   "kind": "modified",
+   "in": "a1_s9",
+   "by": 16,
+   "sec": "",
+   "from": "No Capitation, or other direct, Tax shall be laid",
+   "through": "directed to be taken.",
+   "why": "The 16th Amendment lets Congress tax incomes without apportionment."
+  },
+  {
+   "kind": "modified",
+   "in": "am14",
+   "by": 19,
+   "sec": "",
+   "from": "male inhabitants of such State",
+   "through": "male inhabitants of such State",
+   "why": "The 19th Amendment: the right to vote cannot be denied on account of sex."
+  },
+  {
+   "kind": "modified",
+   "in": "am14",
+   "by": 26,
+   "sec": "1",
+   "from": "being twenty-one years of age",
+   "through": "being twenty-one years of age",
+   "why": "The 26th Amendment: the voting age is eighteen."
+  },
+  {
+   "kind": "modified",
+   "in": "a1_s2",
+   "by": 16,
+   "sec": "",
+   "from": "Representatives and direct Taxes shall be apportioned among the several States",
+   "through": "according to their respective Numbers",
+   "why": "The 16th Amendment lets Congress tax incomes without apportionment among the States. The other direct taxes stay apportioned."
+  },
+  {
+   "kind": "expired",
+   "in": "a1_s9",
+   "day": 18080101,
+   "from": "The Migration or Importation of such Persons",
+   "through": "not exceeding ten dollars for each Person.",
+   "why": "The limit on Congress ended with the year 1808 by the words of the clause. No amendment changed it."
+  },
+  {
+   "kind": "expired",
+   "in": "a5",
+   "day": 18080101,
+   "from": "Provided that no Amendment which may be made prior to the Year One thousand eight hundred and eight",
+   "through": "Ninth Section of the first Article",
+   "why": "This proviso protected two clauses only until 1808. The second proviso, on equal Suffrage in the Senate, has no end date."
+  },
+  {
+   "kind": "modified",
+   "in": "a3_s2",
+   "by": 11,
+   "sec": "",
+   "from": "and between a State, or the Citizens thereof, and foreign States, Citizens or Subjects",
+   "through": "and between a State, or the Citizens thereof, and foreign States, Citizens or Subjects",
+   "why": "The 11th Amendment also stops suits against a State by Citizens or Subjects of a foreign State. Suits by a State stay."
+  }
+ ],
+ "cites": [
+  {
+   "name": "age_representative",
+   "in": "a1_s2",
+   "day": 17880621,
+   "says": "attained to the Age of twenty five Years"
+  },
+  {
+   "name": "age_senator",
+   "in": "a1_s3",
+   "day": 17880621,
+   "says": "attained to the Age of thirty Years"
+  },
+  {
+   "name": "age_president",
+   "in": "a2_s1",
+   "day": 17880621,
+   "says": "attained to the Age of thirty five Years"
+  },
+  {
+   "name": "v_propose",
+   "in": "a5",
+   "day": 17880621,
+   "says": "two thirds of both Houses"
+  },
+  {
+   "name": "v_convention",
+   "in": "a5",
+   "day": 17880621,
+   "says": "on the Application of the Legislatures of two thirds of the several States"
+  },
+  {
+   "name": "v_ratify",
+   "in": "a5",
+   "day": 17880621,
+   "says": "three fourths of the several States"
+  },
+  {
+   "name": "v_equal_suffrage",
+   "in": "a5",
+   "day": 17880621,
+   "says": "no State, without its Consent, shall be deprived of its equal Suffrage in the Senate"
+  },
+  {
+   "name": "veto_override",
+   "in": "a1_s7",
+   "day": 17880621,
+   "says": "two thirds of that House shall agree to pass the Bill"
+  },
+  {
+   "name": "conviction",
+   "in": "a1_s3",
+   "day": 17880621,
+   "says": "two thirds of the Members present"
+  },
+  {
+   "name": "treaties",
+   "in": "a2_s2",
+   "day": 17880621,
+   "says": "two thirds of the Senators present concur"
+  },
+  {
+   "name": "ec_majority_text",
+   "in": "am12",
+   "day": 18040615,
+   "says": "a majority of the whole number of Electors appointed"
+  },
+  {
+   "name": "ec_house_choice",
+   "in": "am12",
+   "day": 18040615,
+   "says": "a majority of all the states shall be necessary to a choice"
+  },
+  {
+   "name": "ec_house_quorum",
+   "in": "am12",
+   "day": 18040615,
+   "says": "a member or members from two-thirds of the states"
+  },
+  {
+   "name": "ec_dc",
+   "in": "am23",
+   "day": 19610329,
+   "says": "in no event more than the least populous State"
+  },
+  {
+   "name": "terms_twice",
+   "in": "am22",
+   "day": 19510227,
+   "says": "elected to the office of the President more than twice"
+  },
+  {
+   "name": "terms_two_years",
+   "in": "am22",
+   "day": 19510227,
+   "says": "for more than two years of a term to which some other person was elected President"
+  },
+  {
+   "name": "terms_once",
+   "in": "am22",
+   "day": 19510227,
+   "says": "more than once"
+  },
+  {
+   "name": "repeal_18",
+   "in": "am21",
+   "day": 19331205,
+   "says": "is hereby repealed"
+  },
+  {
+   "name": "senators_by_legislature_1913",
+   "in": "a1_s3",
+   "day": 19130407,
+   "says": "chosen by the Legislature thereof"
+  },
+  {
+   "name": "senators_by_people",
+   "in": "am17",
+   "day": 19130408,
+   "says": "elected by the people thereof"
+  },
+  {
+   "name": "three_fifths_1868",
+   "in": "a1_s2",
+   "day": 18680708,
+   "says": "three fifths of all other Persons"
+  },
+  {
+   "name": "prohibition_1933",
+   "in": "am18",
+   "day": 19331204,
+   "says": "intoxicating liquors"
+  },
+  {
+   "name": "december_meeting_until_october_1933",
+   "in": "a1_s4",
+   "day": 19331014,
+   "says": "first Monday in December"
+  }
+ ],
+ "absent": [
+  {
+   "name": "no_legislature_choice",
+   "in": "a1_s3",
+   "day": 19130408,
+   "says": "chosen by the Legislature thereof"
+  },
+  {
+   "name": "no_three_fifths",
+   "in": "a1_s2",
+   "day": 18680709,
+   "says": "three fifths"
+  },
+  {
+   "name": "no_fugitive_clause",
+   "in": "a4_s2",
+   "day": 18651206,
+   "says": "held to Service or Labour"
+  },
+  {
+   "name": "no_december_meeting",
+   "in": "a1_s4",
+   "day": 19331015,
+   "says": "first Monday in December"
+  }
+ ],
+ "gone": [
+  {
+   "name": "am18_repealed",
+   "in": "am18",
+   "day": 19331205
+  },
+  {
+   "name": "am18_not_yet",
+   "in": "am18",
+   "day": 19190115
+  },
+  {
+   "name": "am27_not_yet",
+   "in": "am27",
+   "day": 19920506
+  }
+ ]
+}

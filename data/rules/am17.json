@@ -1,0 +1,73 @@
+{
+ "prov": "am17",
+ "rules": [
+  {
+   "k": "limit",
+   "who": "Senate",
+   "what": "be composed of two Senators from each State",
+   "num": [
+    2,
+    "Senators from each State"
+   ],
+   "q": "The Senate of the United States shall be composed of two Senators from each State"
+  },
+  {
+   "k": "procedure",
+   "who": "The People",
+   "what": "elect the Senators of their State",
+   "q": "elected by the people thereof"
+  },
+  {
+   "k": "limit",
+   "who": "Senators",
+   "what": "serve a term of six years",
+   "num": [
+    6,
+    "years"
+   ],
+   "q": "for six years"
+  },
+  {
+   "k": "right",
+   "who": "Senators",
+   "what": "have one vote each",
+   "num": [
+    1,
+    "vote"
+   ],
+   "q": "each Senator shall have one vote"
+  },
+  {
+   "k": "qualification",
+   "who": "Voters",
+   "what": "have the qualifications of electors of the larger State legislative branch",
+   "q": "The electors in each State shall have the qualifications requisite for electors of the most numerous branch of the State legislatures"
+  },
+  {
+   "k": "duty",
+   "who": "State executives",
+   "what": "issue writs of election to fill Senate vacancies",
+   "q": "When vacancies happen in the representation of any State in the Senate, the executive authority of such State shall issue writs of election to fill such vacancies"
+  },
+  {
+   "k": "power",
+   "who": "State legislatures",
+   "to": "State executives",
+   "what": "empower the State executive to make temporary appointments",
+   "q": "the legislature of any State may empower the executive thereof to make temporary appointments"
+  },
+  {
+   "k": "limit",
+   "who": "State executives",
+   "what": "temporary appointments last until the people fill the vacancy by election",
+   "q": "until the people fill the vacancies by election as the legislature may direct"
+  },
+  {
+   "k": "saving",
+   "who": "Senators",
+   "what": "election and term of Senators chosen before this amendment are not affected",
+   "q": "This amendment shall not be so construed as to affect the election or term of any Senator chosen before it becomes valid as part of the Constitution"
+  }
+ ],
+ "doubts": []
+}

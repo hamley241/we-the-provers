@@ -1,0 +1,59 @@
+{
+  "code_computes": "As written, the source is rejected because g2 is declared twice. If the duplicate declaration is removed, f is a proposition-valued transition relation: when c limit is true, every element selected by D that is true in c must remain true in c'. When c limit is false, f accepts every c'. Reach is the reflexive, finite-step closure of that relation.",
+  "encodes": "It appears to model an abstract entrenched constitutional restriction, most plausibly the protection against depriving a State of equal suffrage in the Senate. The distinguished limit acts like a guard enabling the restriction, D selects protected facts, and c and c' represent successive constitutional states.",
+  "mismatches": [
+    {
+      "call": "f (F := Bool) false (fun x => x) (fun x => x) (fun _ => false)",
+      "text_result": "If true represents a nonconsenting State's equal-suffrage fact, the transition is forbidden: that fact is true before the amendment and false afterward.",
+      "code_result": "After removing the duplicate g2 declaration, the proposition is True. Here c limit = (fun x => x) false = false. Therefore the outer implication has a false antecedent and is true without inspecting the protected element. In particular, at x = true, D true = true, c true = true, and c' true = false, but this loss is ignored.",
+      "why": "The protection disappears whenever the distinguished guard is false. The code can first remove the guard while retaining the protected fact and then remove that fact. Concretely, from c0 = fun _ => true to c1 = fun x => x, the first step is accepted because the only D-selected element is true and remains true; from c1 to c2 = fun _ => false, the displayed call is accepted vacuously. Thus Reach (F := Bool) false (fun x => x) (fun _ => true) (fun _ => false) is derivable in two steps, even though the independent reading says that at any time a nonconsenting State may not be deprived of equal suffrage."
+    }
+  ],
+  "reading_choices": [
+    {
+      "point": "Whether the equal-suffrage restriction can be circumvented by first amending away the restriction and then depriving a State of equality.",
+      "code_takes": "It permits the two-step route: once c limit becomes false, every subsequent transition is accepted.",
+      "other_readings": [
+        "The final proviso is permanently self-entrenched, so no sequence of amendments may deprive a nonconsenting State.",
+        "The proviso itself may be repealed first, after which a later amendment may alter Senate equality."
+      ],
+      "court_controlled": false,
+      "note": "There is no definitive Supreme Court decision resolving this self-entrenchment question."
+    },
+    {
+      "point": "What constitutes deprivation of equal suffrage.",
+      "code_takes": "Deprivation is abstracted as changing a D-selected Boolean fact from true to false.",
+      "other_readings": [
+        "Only a formal reduction in the number or legal weight of a State's Senate votes counts.",
+        "Indirect restructuring that effectively destroys equal voting power also counts."
+      ],
+      "court_controlled": false,
+      "note": "The code supplies no Senate-vote model, so its Boolean interpretation silently determines what can be protected."
+    },
+    {
+      "point": "Whether the protected set and consent status may change during a sequence of amendments.",
+      "code_takes": "Reach uses one fixed predicate D throughout the entire sequence.",
+      "other_readings": [
+        "D represents permanently protected constitutional facts.",
+        "D represents States currently withholding consent and therefore may differ from one amendment to another."
+      ],
+      "court_controlled": false,
+      "note": "Consent is not separately represented, so its intended relationship to D is unstated."
+    }
+  ],
+  "domain_issues": [],
+  "out_of_scope": [
+    "The source-level error caused by declaring g2 twice; the file does not compile as supplied.",
+    "The two-thirds vote in each House and the possible denominators for that vote.",
+    "The two-thirds threshold for state-legislature applications.",
+    "Congress's duty to call a proposing convention.",
+    "Rules for aggregating, aging, rescinding, or interpreting state applications.",
+    "The organization, authority, voting rules, and possible limits of a proposing convention.",
+    "The three-fourths state-ratification threshold.",
+    "Congress's selection of legislative or convention ratification and whether the mode must be uniform.",
+    "The pre-1808 protection of the specified Article I, Section 9 clauses.",
+    "Actual States, Senate votes, equal voting weight, and the manner in which a State gives consent.",
+    "Whether an amendment has been properly proposed and ratified before it is treated as a constitutional transition."
+  ],
+  "verdict": "mismatch"
+}

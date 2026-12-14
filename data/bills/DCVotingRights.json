@@ -1,0 +1,29 @@
+{
+ "name": "DCVotingRights",
+ "order": 4,
+ "kind": "historical",
+ "title": "District of Columbia Voting Rights Amendment (proposed by Congress, 1978)",
+ "day": 20270101,
+ "proposed": 19780822,
+ "status": "Proposed by the 95th Congress on 22 August 1978 (H.J.Res. 554). Not ratified by three fourths of the States in the seven years that its Section 4 gave.",
+ "source": [
+  "https://www.govinfo.gov/content/pkg/CDOC-108hdoc95/html/CDOC-108hdoc95.htm",
+  "https://en.wikipedia.org/wiki/District_of_Columbia_Voting_Rights_Amendment"
+ ],
+ "confirmed": true,
+ "note": "The four sections were compared word for word with House Document 108-95. Section 3 of the proposal repeals the 23rd Amendment; clause 3 of this bill does that. The proposal names no other words that it supersedes, so the bill strikes no other words. The day 20270101 is not a real day: it stands for the day the amendment would become valid. The provision name am28 stands for 'the next article of amendment'. Section labels are written 'Section N.' as in the amendments in data/provisions.json (the source prints 'Sec. 2.').",
+ "clauses": [
+  {
+   "sec": "1-4",
+   "create": "am28",
+   "id": "Proposed article (District of Columbia Voting Rights Amendment, 1978)",
+   "title": "District of Columbia Voting Rights Amendment",
+   "text": "Section 1. For purposes of representation in the Congress, election of the President and Vice President, and article V of this Constitution, the District constituting the seat of government of the United States shall be treated as though it were a State.\nSection 2. The exercise of the rights and powers conferred under this article shall be by the people of the District constituting the seat of government, and as shall be provided by the Congress.\nSection 3. The twenty-third article of amendment to the Constitution of the United States is hereby repealed.\nSection 4. This article shall be inoperative, unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission.\n"
+  },
+  {
+   "sec": "3",
+   "repeal": "am23",
+   "why": "Section 3 of the proposal: 'The twenty-third article of amendment to the Constitution of the United States is hereby repealed.'"
+  }
+ ]
+}

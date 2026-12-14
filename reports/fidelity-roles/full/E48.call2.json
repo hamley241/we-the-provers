@@ -1,0 +1,119 @@
+{
+  "code_computes": "g1 swaps House and Senate. g2 accepts a tally exactly when its denominator is positive and yes does not exceed the denominator. g3 additionally tests 2 × denominator ≤ 3 × yes, i.e. at least two thirds. g4 requires the first vote to be in the origin chamber, the second in the other chamber, and both tallies to pass g3; it ignores all objection-transmission and vote-recording flags. g5 assigns a calendar-day deadline of 11 days for presentations Sunday through Tuesday and 12 days for Wednesday through Saturday. g6 and g7 recognize, respectively, a signature or return whose elapsed count is at most that deadline. f1 is true exactly when g7 and g4 are both true. f2 is true exactly when neither a timely signature nor a timely return is represented and preventsReturn is false; it never checks that ten counted days have actually elapsed. f3 prioritizes timely signature, timely return plus override, timely return without override, prevented return, and otherwise lapse. f4 marks the three law outcomes true.",
+  "encodes": "The code attempts to encode the Sunday-excluding ten-day deadline, timely signature and return, the two-thirds votes in the originating and other Houses, the adjournment/prevented-return exception, and whether the resulting classification makes the bill law.",
+  "mismatches": [
+    {
+      "call": "f2 .monday .noAction false",
+      "text_result": "At one counted day after presentation, false: the bill is still pending and has not become law under the ten-day no-return rule.",
+      "code_result": "true: g6 .monday .noAction = false; g7 .monday .noAction = false; therefore !false && !false && !false = true.",
+      "why": "The noAction constructor carries no elapsed-day value. Consequently f2 treats no presidential action immediately after presentation exactly like no action through expiration of the ten counted days."
+    },
+    {
+      "call": "f3 .monday .noAction false .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "At one counted day after presentation, no final outcome is yet supplied by these words; in particular, the bill is not yet law by lapse.",
+      "code_result": "BillOutcome.lawByLapse: g6 is false, g7 is false, and preventsReturn is false, so the final else branch is taken immediately.",
+      "why": "BillOutcome has no pending state, and f3 does not receive the elapsed time when action is noAction."
+    },
+    {
+      "call": "f1 .monday (.returnedWithObjections 1) .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := false }",
+      "text_result": "false: the quoted procedure requires the bill to be sent to the other House together with the objections.",
+      "code_result": "true: g5 .monday = 11, so g7 tests 1 ≤ 11 and is true. Both chamber comparisons are true. For each vote, 0 < 3, 2 ≤ 3, and 2 × 3 ≤ 3 × 2, so both g3 calls are true. sentWithObjections is never read.",
+      "why": "The code permits an override even when its own input says the objections were not sent with the bill."
+    },
+    {
+      "call": "f1 .monday (.returnedWithObjections 1) .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "false if these were ordinary votes, or occurred before the presidential return, rather than being the required reconsiderations after return.",
+      "code_result": "true: the timely-return test is true; both chamber-order tests are true; and each tally satisfies 6 ≤ 6. No reconsideration or chronology fact is tested.",
+      "why": "The same Lean input represents both the constitutionally required reconsiderations and votes that merely have the same tallies. The code has no input establishing that the votes followed the return or were reconsiderations."
+    },
+    {
+      "call": "f3 .monday .noAction true .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "BillOutcome.lawByLapse after ten counted days if return was obstructed for some reason other than Congress preventing it by adjournment.",
+      "code_result": "BillOutcome.notLawPreventedReturn: both timely-action tests are false and preventsReturn is true.",
+      "why": "The constitutional exception requires prevention caused by Congress's adjournment. The input records only prevention, so the code applies the exception to prevention from any cause."
+    }
+  ],
+  "reading_choices": [
+    {
+      "point": "Whether the day of presentation counts toward the ten days.",
+      "code_takes": "It excludes the presentation day and then excludes intervening Sundays, producing deadlines of 11 or 12 elapsed calendar days depending on the weekday.",
+      "other_readings": [
+        "Count part or all of the presentation day as the first day."
+      ],
+      "court_controlled": false,
+      "note": "Excluding the presentation day accords with longstanding governmental practice."
+    },
+    {
+      "point": "What kind of congressional adjournment prevents return.",
+      "code_takes": "Its result depends on actual prevention, represented by preventsReturn, rather than on the bare existence of an adjournment.",
+      "other_readings": [
+        "Treat any adjournment during the period as sufficient."
+      ],
+      "court_controlled": true,
+      "note": "The Pocket Veto Case addressed an adjournment that prevented return; Wright v. United States held that a brief Senate recess did not prevent effective return."
+    },
+    {
+      "point": "Whether delivery to an authorized congressional officer is an effective return.",
+      "code_takes": "The issue is collapsed into preventsReturn; a caller following the code's intended semantic must use false when an authorized officer makes return possible.",
+      "other_readings": [
+        "Require delivery to the assembled House itself."
+      ],
+      "court_controlled": true,
+      "note": "Wright v. United States supports return through an authorized officer in at least some recess circumstances."
+    },
+    {
+      "point": "The denominator meant by two thirds of a House.",
+      "code_takes": "Whatever natural number the caller supplies as denominator is treated as the complete voting base.",
+      "other_readings": [
+        "Members present and voting, provided a quorum is present.",
+        "All members of the House, including absentees and abstentions."
+      ],
+      "court_controlled": false,
+      "note": "The code has no membership, attendance, abstention, or quorum inputs, so it neither identifies nor validates the chosen base."
+    },
+    {
+      "point": "How to handle a nonintegral two-thirds threshold.",
+      "code_takes": "It compares the fractions exactly, effectively requiring the ceiling; for example, 67 of 100 passes and 66 of 100 fails.",
+      "other_readings": [
+        "Round two thirds to the nearest whole vote, potentially allowing 66 of 100."
+      ],
+      "court_controlled": false,
+      "note": "The code uses 2 × denominator ≤ 3 × yes and therefore never rounds down."
+    },
+    {
+      "point": "The antecedent of such Reconsideration.",
+      "code_takes": "It treats the procedure as reconsideration following a timely presidential return with objections.",
+      "other_readings": [
+        "Read in isolation, the excerpt does not itself identify the earlier event denoted by such."
+      ],
+      "court_controlled": false,
+      "note": "The surrounding constitutional procedure supplies the ordinary antecedent."
+    }
+  ],
+  "domain_issues": [
+    {
+      "call": "f1 .monday (.returnedWithObjections 1) .house { first := { chamber := .house, yes := 0, denominator := 0, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "code_result": "false: the first g2 is false because 0 < 0 is false, so its g3, g4, and f1 are false.",
+      "why_impossible": "A zero-person voting base is not a valid House reconsideration under the clause's presupposed legislative setting."
+    },
+    {
+      "call": "f1 .monday (.returnedWithObjections 1) .house { first := { chamber := .house, yes := 4, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "code_result": "false: the first g2 is false because 4 ≤ 3 is false, so its g3, g4, and f1 are false.",
+      "why_impossible": "Four affirmative votes cannot be cast by a voting base of three."
+    }
+  ],
+  "unused_inputs": [
+    "OverrideAttempt.objectionsEntered",
+    "OverrideAttempt.sentWithObjections",
+    "OverrideAttempt.first.yeasAndNays",
+    "OverrideAttempt.first.namesEntered",
+    "OverrideAttempt.second.yeasAndNays",
+    "OverrideAttempt.second.namesEntered"
+  ],
+  "out_of_scope": [
+    "The substantive content of the President's objections.",
+    "Fact-finding about the nature and timing of a congressional adjournment and the availability of authorized receiving officers; the code accepts only a Boolean conclusion about prevention.",
+    "Quorum, journal-entry, and recorded-vote requirements found elsewhere in the Constitution but not in the quoted words."
+  ],
+  "verdict": "mismatch"
+}

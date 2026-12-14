@@ -1,0 +1,25 @@
+{
+ "prov": "a4_s1",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "States",
+   "to": "States",
+   "what": "give full faith and credit to acts, records and judgments of other States",
+   "q": "Full Faith and Credit shall be given in each State to the public Acts, Records, and judicial Proceedings of every other State"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "prescribe by general laws how such acts, records and proceedings are proved",
+   "q": "the Congress may by general Laws prescribe the Manner in which such Acts, Records and Proceedings shall be proved"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "prescribe by general laws the effect of such acts, records and proceedings",
+   "q": "and the Effect thereof"
+  }
+ ],
+ "doubts": []
+}

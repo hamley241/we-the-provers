@@ -1,0 +1,190 @@
+{
+ "prov": "am14",
+ "rules": [
+  {
+   "k": "definition",
+   "who": "Citizens",
+   "what": "persons born or naturalized in the United States, subject to its jurisdiction",
+   "q": "All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States"
+  },
+  {
+   "k": "definition",
+   "who": "Citizens",
+   "what": "such persons are also citizens of the State where they reside",
+   "q": "and of the State wherein they reside"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "to": "Citizens",
+   "what": "make or enforce a law abridging privileges or immunities of United States citizens",
+   "q": "No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "to": "Persons",
+   "what": "deprive a person of life, liberty or property without due process",
+   "q": "nor shall any State deprive any person of life, liberty, or property, without due process of law"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "to": "Persons",
+   "what": "deny a person in its jurisdiction the equal protection of the laws",
+   "q": "nor deny to any person within its jurisdiction the equal protection of the laws"
+  },
+  {
+   "k": "procedure",
+   "who": "Representatives",
+   "to": "States",
+   "what": "be apportioned among the States according to their numbers",
+   "q": "Representatives shall be apportioned among the several States according to their respective numbers"
+  },
+  {
+   "k": "procedure",
+   "who": "United States",
+   "what": "count the whole number of persons in each State",
+   "q": "counting the whole number of persons in each State"
+  },
+  {
+   "k": "procedure",
+   "who": "United States",
+   "what": "leave out of the count Indians not taxed",
+   "q": "excluding Indians not taxed"
+  },
+  {
+   "k": "definition",
+   "who": "Voters",
+   "what": "elections covered: presidential electors, Representatives, State executive and judicial officers, State legislators",
+   "q": "when the right to vote at any election for the choice of electors for President and Vice President of the United States, Representatives in Congress, the Executive and Judicial officers of a State, or the members of the Legislature thereof"
+  },
+  {
+   "k": "definition",
+   "who": "Citizens",
+   "what": "denial counts when made to male citizen inhabitants aged twenty-one",
+   "num": [
+    21,
+    "years of age"
+   ],
+   "q": "is denied to any of the male inhabitants of such State, being twenty-one years of age, and citizens of the United States"
+  },
+  {
+   "k": "definition",
+   "who": "States",
+   "what": "an abridgment of the right in any way also counts",
+   "q": "or in any way abridged"
+  },
+  {
+   "k": "saving",
+   "who": "States",
+   "what": "denial for participation in rebellion or other crime brings no reduction",
+   "q": "except for participation in rebellion, or other crime"
+  },
+  {
+   "k": "effect",
+   "who": "States",
+   "what": "lose representation in proportion to the male citizens denied the vote",
+   "num": [
+    21,
+    "years of age"
+   ],
+   "q": "the basis of representation therein shall be reduced in the proportion which the number of such male citizens shall bear to the whole number of male citizens twenty-one years of age in such State"
+  },
+  {
+   "k": "qualification",
+   "who": "Members of Congress",
+   "what": "not be a Senator or Representative after oath and insurrection",
+   "q": "No person shall be a Senator or Representative in Congress"
+  },
+  {
+   "k": "qualification",
+   "who": "Electors",
+   "what": "not be an elector of President and Vice President after oath and insurrection",
+   "q": "or elector of President and Vice President"
+  },
+  {
+   "k": "qualification",
+   "who": "Officers of the United States",
+   "what": "not hold any civil or military federal office after oath and insurrection",
+   "q": "or hold any office, civil or military, under the United States"
+  },
+  {
+   "k": "qualification",
+   "who": "States",
+   "what": "not have in State office a person under this disability",
+   "q": "or under any State"
+  },
+  {
+   "k": "definition",
+   "who": "Persons",
+   "what": "the disability needs a previous oath to support the Constitution in listed posts",
+   "q": "who, having previously taken an oath, as a member of Congress, or as an officer of the United States, or as a member of any State legislature, or as an executive or judicial officer of any State, to support the Constitution of the United States"
+  },
+  {
+   "k": "definition",
+   "who": "Persons",
+   "what": "the disability attaches on engaging in insurrection or rebellion against the Constitution",
+   "q": "shall have engaged in insurrection or rebellion against the same"
+  },
+  {
+   "k": "definition",
+   "who": "Persons",
+   "what": "the disability also attaches on giving aid or comfort to its enemies",
+   "q": "or given aid or comfort to the enemies thereof"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "remove the disability by a two-thirds vote of each House",
+   "num": [
+    0.6667,
+    "of each House"
+   ],
+   "q": "Congress may by a vote of two-thirds of each House, remove such disability"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "what": "question the validity of the public debt authorized by law",
+   "q": "The validity of the public debt of the United States, authorized by law"
+  },
+  {
+   "k": "definition",
+   "who": "United States",
+   "what": "that debt includes pensions and bounties for suppressing insurrection or rebellion",
+   "q": "including debts incurred for payment of pensions and bounties for services in suppressing insurrection or rebellion, shall not be questioned"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "what": "assume or pay a debt incurred in aid of insurrection or rebellion",
+   "q": "neither the United States nor any State shall assume or pay any debt or obligation incurred in aid of insurrection or rebellion against the United States"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "what": "assume or pay a debt incurred in aid of insurrection or rebellion",
+   "q": "nor any State shall assume or pay any debt or obligation incurred in aid of insurrection or rebellion"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "what": "pay a claim for the loss or emancipation of a slave",
+   "q": "or any claim for the loss or emancipation of any slave"
+  },
+  {
+   "k": "effect",
+   "who": "United States",
+   "what": "all such debts, obligations and claims are illegal and void",
+   "q": "all such debts, obligations and claims shall be held illegal and void"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "enforce the provisions of this article by appropriate legislation",
+   "q": "The Congress shall have power to enforce, by appropriate legislation, the provisions of this article"
+  }
+ ],
+ "doubts": []
+}

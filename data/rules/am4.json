@@ -1,0 +1,31 @@
+{
+ "prov": "am4",
+ "rules": [
+  {
+   "k": "right",
+   "who": "The People",
+   "what": "be secure in persons, houses, papers and effects against unreasonable searches and seizures",
+   "q": "The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated"
+  },
+  {
+   "k": "limit",
+   "who": "United States",
+   "to": "The People",
+   "what": "issue warrants only upon probable cause",
+   "q": "no Warrants shall issue, but upon probable cause"
+  },
+  {
+   "k": "procedure",
+   "who": "United States",
+   "what": "support the probable cause by oath or affirmation",
+   "q": "supported by Oath or affirmation"
+  },
+  {
+   "k": "procedure",
+   "who": "United States",
+   "what": "describe in the warrant the place, persons and things with particularity",
+   "q": "particularly describing the place to be searched, and the persons or things to be seized"
+  }
+ ],
+ "doubts": []
+}

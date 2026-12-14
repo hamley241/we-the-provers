@@ -1,0 +1,108 @@
+{
+ "prov": "a1_s5",
+ "rules": [
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "each House judges the elections, returns and qualifications of its own members",
+   "q": "Each House shall be the Judge of the Elections, Returns and Qualifications of its own Members"
+  },
+  {
+   "k": "limit",
+   "who": "Congress",
+   "what": "a majority of each House is a quorum to do business",
+   "num": [
+    0.5,
+    "of each House, more than"
+   ],
+   "q": "a Majority of each shall constitute a Quorum to do Business"
+  },
+  {
+   "k": "power",
+   "who": "Members of Congress",
+   "what": "a number smaller than a quorum may adjourn from day to day",
+   "q": "a smaller Number may adjourn from day to day"
+  },
+  {
+   "k": "power",
+   "who": "Members of Congress",
+   "what": "a smaller number may be authorized to compel absent members to attend",
+   "q": "may be authorized to compel the Attendance of absent Members, in such Manner, and under such Penalties as each House may provide"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "each House determines the rules of its proceedings",
+   "q": "Each House may determine the Rules of its Proceedings"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "Members of Congress",
+   "what": "each House punishes its members for disorderly behaviour",
+   "q": "punish its Members for disorderly Behaviour"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "Members of Congress",
+   "what": "each House expels a member when two thirds agree",
+   "num": [
+    0.6667,
+    "of the House"
+   ],
+   "q": "with the Concurrence of two thirds, expel a Member"
+  },
+  {
+   "k": "duty",
+   "who": "Congress",
+   "what": "each House keeps a journal and publishes it from time to time",
+   "unless": [
+    "the House judges that a part needs secrecy"
+   ],
+   "when": "from time to time",
+   "q": "Each House shall keep a Journal of its Proceedings, and from time to time publish the same, excepting such Parts as may in their Judgment require Secrecy"
+  },
+  {
+   "k": "right",
+   "who": "Members of Congress",
+   "what": "have yeas and nays entered in the journal on any question",
+   "if": [
+    "one fifth of those present want it"
+   ],
+   "num": [
+    0.2,
+    "of those Present"
+   ],
+   "q": "the Yeas and Nays of the Members of either House on any question shall, at the Desire of one fifth of those Present, be entered on the Journal"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "what": "one House adjourns for more than three days without the other's consent",
+   "when": "during the session of Congress",
+   "num": [
+    3,
+    "days"
+   ],
+   "q": "Neither House, during the Session of Congress, shall, without the Consent of the other, adjourn for more than three days"
+  },
+  {
+   "k": "ban",
+   "who": "Congress",
+   "what": "one House adjourns to another place without the other's consent",
+   "q": "nor to any other Place than that in which the two Houses shall be sitting"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "gap",
+   "q": "with the Concurrence of two thirds, expel a Member",
+   "other": {
+    "prov": "a1_s3",
+    "q": "two thirds of the Members present"
+   },
+   "why": "The words do not say two thirds of what: of all members, or of the members present. Other clauses say 'two thirds of the Members present'."
+  }
+ ]
+}

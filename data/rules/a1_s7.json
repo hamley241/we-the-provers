@@ -1,0 +1,146 @@
+{
+ "prov": "a1_s7",
+ "rules": [
+  {
+   "k": "procedure",
+   "who": "House of Representatives",
+   "what": "all bills for raising revenue start in the House of Representatives",
+   "q": "All Bills for raising Revenue shall originate in the House of Representatives"
+  },
+  {
+   "k": "power",
+   "who": "Senate",
+   "what": "propose or agree to amendments to revenue bills, as on other bills",
+   "q": "the Senate may propose or concur with Amendments as on other Bills"
+  },
+  {
+   "k": "duty",
+   "who": "Congress",
+   "to": "President",
+   "what": "present each bill passed by both Houses to the President",
+   "when": "before it becomes a law",
+   "q": "Every Bill which shall have passed the House of Representatives and the Senate, shall, before it become a Law, be presented to the President of the United States"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "sign the bill",
+   "if": [
+    "he approves the bill"
+   ],
+   "q": "If he approve he shall sign it"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Congress",
+   "what": "return the bill with his objections to the House where it started",
+   "if": [
+    "he does not approve the bill"
+   ],
+   "q": "if not he shall return it, with his Objections to that House in which it shall have originated"
+  },
+  {
+   "k": "duty",
+   "who": "Congress",
+   "what": "the House of origin enters the objections in its journal and reconsiders the bill",
+   "q": "who shall enter the Objections at large on their Journal, and proceed to reconsider it"
+  },
+  {
+   "k": "procedure",
+   "who": "Congress",
+   "what": "send the bill and the objections to the other House for reconsideration",
+   "if": [
+    "two thirds of the House of origin agree to pass the bill"
+   ],
+   "num": [
+    0.6667,
+    "of that House"
+   ],
+   "q": "If after such Reconsideration two thirds of that House shall agree to pass the Bill, it shall be sent, together with the Objections, to the other House, by which it shall likewise be reconsidered"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "President",
+   "what": "make the returned bill a law by two thirds of each House",
+   "num": [
+    0.6667,
+    "of that House"
+   ],
+   "q": "if approved by two thirds of that House, it shall become a Law"
+  },
+  {
+   "k": "procedure",
+   "who": "Congress",
+   "what": "decide the votes of both Houses on a returned bill by yeas and nays",
+   "q": "in all such Cases the Votes of both Houses shall be determined by yeas and Nays"
+  },
+  {
+   "k": "duty",
+   "who": "Congress",
+   "what": "enter in each journal the names of those voting for and against",
+   "q": "the Names of the Persons voting for and against the Bill shall be entered on the Journal of each House respectively"
+  },
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "a bill not returned in ten days becomes law as if signed",
+   "num": [
+    10,
+    "days, Sundays excepted"
+   ],
+   "q": "If any Bill shall not be returned by the President within ten Days (Sundays excepted) after it shall have been presented to him, the Same shall be a Law, in like Manner as if he had signed it"
+  },
+  {
+   "k": "effect",
+   "who": "Congress",
+   "what": "the bill is not a law if adjournment of Congress prevents its return",
+   "q": "unless the Congress by their Adjournment prevent its Return, in which Case it shall not be a Law"
+  },
+  {
+   "k": "duty",
+   "who": "Congress",
+   "to": "President",
+   "what": "present each order, resolution or vote that needs both Houses to the President",
+   "unless": [
+    "it is on a question of adjournment"
+   ],
+   "q": "Every Order, Resolution, or Vote to which the Concurrence of the Senate and House of Representatives may be necessary (except on a question of Adjournment) shall be presented to the President of the United States"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Congress",
+   "what": "approve or disapprove it before it takes effect",
+   "q": "before the Same shall take Effect, shall be approved by him"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "President",
+   "what": "pass a disapproved measure again by two thirds of both Houses",
+   "num": [
+    0.6667,
+    "of the Senate and House of Representatives"
+   ],
+   "q": "being disapproved by him, shall be repassed by two thirds of the Senate and House of Representatives, according to the Rules and Limitations prescribed in the Case of a Bill"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "gap",
+   "q": "If after such Reconsideration two thirds of that House shall agree to pass the Bill",
+   "other": {
+    "prov": "a1_s3",
+    "q": "two thirds of the Members present"
+   },
+   "why": "The words do not say two thirds of what: of all members, or of the members present."
+  },
+  {
+   "kind": "reading",
+   "q": "if not he shall return it, with his Objections to that House in which it shall have originated",
+   "why": "The reader classed the return of a bill as a duty, because the words are 'shall return'. In effect it is the President's power to stop a bill."
+  }
+ ]
+}

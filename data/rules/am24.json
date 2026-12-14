@@ -1,0 +1,44 @@
+{
+ "prov": "am24",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Citizens",
+   "what": "vote in a primary or other election for President or Vice President",
+   "q": "The right of citizens of the United States to vote in any primary or other election for President or Vice President"
+  },
+  {
+   "k": "right",
+   "who": "Citizens",
+   "what": "vote, in the same way, for electors for President or Vice President",
+   "q": "for electors for President or Vice President"
+  },
+  {
+   "k": "right",
+   "who": "Citizens",
+   "what": "vote, in the same way, for Senator or Representative in Congress",
+   "q": "or for Senator or Representative in Congress"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "to": "Citizens",
+   "what": "deny or abridge that right for failure to pay a tax",
+   "q": "shall not be denied or abridged by the United States or any State by reason of failure to pay any poll tax or other tax"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "to": "Citizens",
+   "what": "deny or abridge that right for failure to pay a tax",
+   "q": "or any State by reason of failure to pay any poll tax or other tax"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "enforce this article by appropriate legislation",
+   "q": "The Congress shall have power to enforce this article by appropriate legislation"
+  }
+ ],
+ "doubts": []
+}

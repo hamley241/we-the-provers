@@ -1,0 +1,57 @@
+{
+ "prov": "a2_s3",
+ "rules": [
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Congress",
+   "what": "give the Congress information of the state of the Union",
+   "when": "from time to time",
+   "q": "He shall from time to time give to the Congress Information of the State of the Union"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Congress",
+   "what": "recommend to Congress the measures he judges necessary and expedient",
+   "q": "recommend to their Consideration such Measures as he shall judge necessary and expedient"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Congress",
+   "what": "convene both Houses, or one of them, on extraordinary occasions",
+   "q": "he may, on extraordinary Occasions, convene both Houses, or either of them"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Congress",
+   "what": "adjourn the Houses to a time he thinks proper",
+   "if": [
+    "the Houses disagree about the time of adjournment"
+   ],
+   "q": "in Case of Disagreement between them, with Respect to the Time of Adjournment, he may adjourn them to such Time as he shall think proper"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "receive ambassadors and other public ministers",
+   "q": "he shall receive Ambassadors and other public Ministers"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "what": "take care that the laws are faithfully executed",
+   "q": "he shall take Care that the Laws be faithfully executed"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Officers of the United States",
+   "what": "commission all the officers of the United States",
+   "q": "shall Commission all the Officers of the United States"
+  }
+ ],
+ "doubts": []
+}

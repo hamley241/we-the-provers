@@ -1,0 +1,57 @@
+{
+ "prov": "a4_s2",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Citizens",
+   "what": "have all privileges and immunities of citizens in the several States",
+   "q": "The Citizens of each State shall be entitled to all Privileges and Immunities of Citizens in the several States"
+  },
+  {
+   "k": "power",
+   "who": "State executives",
+   "to": "States",
+   "what": "demand a person charged with crime who fled to another State",
+   "q": "A Person charged in any State with Treason, Felony, or other Crime, who shall flee from Justice, and be found in another State"
+  },
+  {
+   "k": "duty",
+   "who": "States",
+   "to": "State executives",
+   "what": "deliver up the fugitive for removal to the State with jurisdiction",
+   "if": [
+    "demand by the executive authority of the State fled from"
+   ],
+   "q": "shall on Demand of the executive Authority of the State from which he fled, be delivered up, to be removed to the State having Jurisdiction of the Crime"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "to": "Persons",
+   "what": "discharge by its law an escaped person held to service elsewhere",
+   "q": "No Person held to Service or Labour in one State, under the Laws thereof, escaping into another, shall, in Consequence of any Law or Regulation therein, be discharged from such Service or Labour"
+  },
+  {
+   "k": "duty",
+   "who": "States",
+   "to": "Persons",
+   "what": "deliver up the escaped person on claim of the party owed service",
+   "if": [
+    "claim of the party to whom the service or labour is due"
+   ],
+   "q": "but shall be delivered up on Claim of the Party to whom such Service or Labour may be due"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "gap",
+   "q": "be delivered up, to be removed to the State having Jurisdiction of the Crime",
+   "why": "The sentence is passive. It does not say which authority in the State where the person is found must deliver him up."
+  },
+  {
+   "kind": "gap",
+   "q": "but shall be delivered up on Claim of the Party to whom such Service or Labour may be due",
+   "why": "The sentence is passive. It does not say who must deliver the person up, a State authority or the United States."
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+  "meaning": "Each elector must meet in the elector's own State and vote by ballot for two different people. At least one of those people must not inhabit the elector's State. After all votes are counted, a person with more votes than every other person becomes President if that person also has more than half of all appointed electors. If two or more people are tied for the greatest number and each has that majority, the House of Representatives must promptly choose one of those tied people by ballot. If nobody has a majority, the House must choose the President by ballot from the five highest people on the vote list.",
+  "facts": [
+    "The State in which each elector meets and is an inhabitant",
+    "The identities of the two people chosen by each elector",
+    "The State inhabited by each chosen person",
+    "The whole number of electors appointed, including appointed electors who may not vote",
+    "The number of electoral votes received by each person",
+    "Whether the greatest vote total is strictly more than half of the appointed electors",
+    "Whether multiple people are tied for the greatest total while having a majority",
+    "The identities and ranking of the five highest people when nobody has a majority",
+    "For N appointed electors, the smallest majority is floor(N/2) + 1",
+    "Under the natural reading that each elector votes once for each of two different people, one person can receive at most N votes"
+  ],
+  "cases": [
+    {
+      "facts": "A Virginia elector votes for one person who inhabits Virginia and one who inhabits Maryland.",
+      "result": "The residence condition is satisfied because at least one chosen person is not an inhabitant of Virginia."
+    },
+    {
+      "facts": "A Virginia elector votes for two people who both inhabit Virginia.",
+      "result": "The ballot violates the residence condition."
+    },
+    {
+      "facts": "One elector is appointed and votes for two different people. Each receives one vote.",
+      "result": "Both people have a majority of the one appointed elector and are tied for the greatest number, so the House chooses one of them for President."
+    },
+    {
+      "facts": "Ten electors are appointed. One person receives exactly five votes, another receives four, and nobody receives more than five.",
+      "result": "Five is exactly half, not a majority. The House therefore chooses from the five highest people on the list."
+    },
+    {
+      "facts": "Ten electors are appointed. A receives six votes, B receives five, and everyone else receives fewer.",
+      "result": "A has the unique greatest total and a majority, so A becomes President."
+    },
+    {
+      "facts": "Ten electors are appointed. A and B each receive six votes, which is the greatest total.",
+      "result": "A and B are tied and each has a majority, so the House chooses either A or B for President."
+    },
+    {
+      "facts": "Ten electors are appointed. A receives all ten possible votes for one person, while every other person receives fewer than ten.",
+      "result": "A has the maximum possible total for a person, has a majority, and becomes President."
+    },
+    {
+      "facts": "Zero electors are appointed and no votes or names appear on the list.",
+      "result": "Nobody has a majority, but there are no five highest people from whom the House can choose; the words do not supply a workable result."
+    }
+  ],
+  "ambiguities": [
+    {
+      "point": "Whether an elector may give both votes to the same person",
+      "readings": [
+        "\"Two Persons\" requires two distinct people.",
+        "The elector has two votes and might cast both for one person."
+      ],
+      "court_controlled": false,
+      "note": "The ordinary grammatical reading favors two distinct people."
+    },
+    {
+      "point": "What makes someone an \"Inhabitant\" of a State",
+      "readings": [
+        "It means the person's fixed legal domicile.",
+        "It means the place where the person actually lives at the relevant time."
+      ],
+      "court_controlled": false,
+      "note": "Historical practice generally treats this as a domicile-like question, but the words do not define it."
+    },
+    {
+      "point": "Exactly which electors belong in the denominator of \"Electors appointed\"",
+      "readings": [
+        "Every validly appointed elector counts even if absent, abstaining, or failing to cast a valid ballot.",
+        "Only appointed electors still qualified or participating at the count count."
+      ],
+      "court_controlled": false,
+      "note": "The text most naturally counts all electors who were appointed."
+    },
+    {
+      "point": "Who belongs among the five highest when several people tie at the fifth-place boundary",
+      "readings": [
+        "All people tied at the boundary are eligible, even if that produces more than five.",
+        "Only five people may be eligible, requiring some way to select among those tied."
+      ],
+      "court_controlled": false,
+      "note": "The words provide no tie-breaking rule for the boundary."
+    },
+    {
+      "point": "What happens when fewer than five people appear on the list",
+      "readings": [
+        "The House chooses from everyone who appears, even though there are fewer than five.",
+        "The command assumes that at least five people appear and gives no rule otherwise."
+      ],
+      "court_controlled": false,
+      "note": ""
+    },
+    {
+      "point": "How the House's ballot is counted and what happens if its own vote ties",
+      "readings": [
+        "Each Representative casts one vote.",
+        "Votes may be organized or counted by State delegations or another collective method."
+      ],
+      "court_controlled": false,
+      "note": "These sentences say only that the House chooses by ballot and do not state its voting unit, quorum, required threshold, or tie procedure."
+    },
+    {
+      "point": "How quickly the House must act \"immediately\"",
+      "readings": [
+        "The House must begin and complete the choice without delay.",
+        "The House must begin promptly but may take as many ballots or as much reasonable time as necessary."
+      ],
+      "court_controlled": false,
+      "note": ""
+    }
+  ]
+}

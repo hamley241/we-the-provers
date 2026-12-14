@@ -1,0 +1,32 @@
+{
+ "prov": "am15",
+ "rules": [
+  {
+   "k": "right",
+   "who": "Citizens",
+   "what": "vote without denial or abridgment on account of race, color or previous servitude",
+   "q": "The right of citizens of the United States to vote shall not be denied or abridged"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "to": "Citizens",
+   "what": "deny or abridge the vote on account of race, color or previous servitude",
+   "q": "by the United States or by any State on account of race, color, or previous condition of servitude"
+  },
+  {
+   "k": "ban",
+   "who": "States",
+   "to": "Citizens",
+   "what": "deny or abridge the vote on account of race, color or previous servitude",
+   "q": "or by any State on account of race, color, or previous condition of servitude"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "enforce this article by appropriate legislation",
+   "q": "The Congress shall have power to enforce this article by appropriate legislation"
+  }
+ ],
+ "doubts": []
+}

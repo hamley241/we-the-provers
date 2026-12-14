@@ -1,0 +1,5 @@
+{"note": "Two items of the second set are taken back. The audit proposed them from WebFetch answers (a model's reading of official pages). The bytes of the witness copies say the opposite: 'The President' is in all 7 copies that have the 12th Amendment, with the official GPO print; 'greatest Number' is in 6 of 7, with the two copies made from constitution.congress.gov. Bytes are stronger evidence than a model's answer. The other two items of the second set stay: the comma after 'Vice-President' (in the copies made from constitution.congress.gov) and the commas in Article III Section 2 (the National Archives reading; the GPO print has semicolons there, so the sources differ and this place is open).",
+ "patches": [
+  {"prov": "am12", "old": "Senate;—the President", "new": "Senate;—The President", "kind": "capitalization", "confidence": "high", "reason": "all 7 witness copies in 3 families, with the GPO print"},
+  {"prov": "am12", "old": "greatest number of votes for President", "new": "greatest Number of votes for President", "kind": "capitalization", "confidence": "medium", "reason": "6 of 7 witness copies; the GPO print has 'number'"}
+ ]}

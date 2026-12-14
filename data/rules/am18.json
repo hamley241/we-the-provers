@@ -1,0 +1,56 @@
+{
+ "prov": "am18",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "Persons",
+   "what": "make, sell or transport intoxicating liquors, one year after ratification",
+   "num": [
+    1,
+    "year after ratification"
+   ],
+   "q": "After one year from the ratification of this article the manufacture, sale, or transportation of intoxicating liquors within"
+  },
+  {
+   "k": "ban",
+   "who": "Persons",
+   "what": "import intoxicating liquors into or export them from the United States",
+   "q": "the importation thereof into, or the exportation thereof from the United States and all territory subject to the jurisdiction thereof"
+  },
+  {
+   "k": "limit",
+   "who": "United States",
+   "what": "the prohibition covers liquors for beverage purposes",
+   "q": "for beverage purposes is hereby prohibited"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "enforce this article by appropriate legislation, concurrently with the States",
+   "q": "The Congress and the several States shall have concurrent power to enforce this article by appropriate legislation"
+  },
+  {
+   "k": "power",
+   "who": "States",
+   "what": "enforce this article by appropriate legislation, concurrently with Congress",
+   "q": "the several States shall have concurrent power to enforce this article by appropriate legislation"
+  },
+  {
+   "k": "effect",
+   "who": "State legislatures",
+   "what": "the article is inoperative unless the State legislatures ratify it",
+   "q": "This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of the several States, as provided in the Constitution"
+  },
+  {
+   "k": "limit",
+   "who": "State legislatures",
+   "what": "ratify within seven years from submission by Congress",
+   "num": [
+    7,
+    "years"
+   ],
+   "q": "within seven years from the date of the submission hereof to the States by the Congress"
+  }
+ ],
+ "doubts": []
+}

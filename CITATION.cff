@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "We the Provers: the United States Constitution in Lean 4"
+message: "If you use this work, please cite it as below."
+type: software
+authors:
+  - alias: hamley241
+repository-code: "https://github.com/hamley241/we-the-provers"
+url: "https://hamley241.github.io/we-the-provers/"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-14"
+keywords:
+  - Lean 4
+  - formal verification
+  - US Constitution
+  - computational law
+references:
+  - type: software
+    title: Leanvidhan
+    repository-code: "https://github.com/Kuberwastaken/leanvidhan"
+    authors:
+      - name: Kuber Mehta

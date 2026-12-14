@@ -1,0 +1,43 @@
+{
+ "prov": "a3_s1",
+ "rules": [
+  {
+   "k": "creation",
+   "who": "Supreme Court",
+   "what": "hold the judicial power of the United States as the one supreme court",
+   "num": [
+    1,
+    "supreme Court"
+   ],
+   "q": "The judicial Power of the United States, shall be vested in one supreme Court"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "to": "Inferior courts",
+   "what": "ordain and establish inferior courts",
+   "when": "from time to time",
+   "q": "such inferior Courts as the Congress may from time to time ordain and establish"
+  },
+  {
+   "k": "limit",
+   "who": "Judges",
+   "what": "hold office during good behaviour",
+   "q": "The Judges, both of the supreme and inferior Courts, shall hold their Offices during good Behaviour"
+  },
+  {
+   "k": "right",
+   "who": "Judges",
+   "what": "receive a compensation for their services at stated times",
+   "q": "shall, at stated Times, receive for their Services, a Compensation"
+  },
+  {
+   "k": "ban",
+   "who": "United States",
+   "to": "Judges",
+   "what": "diminish the compensation of a judge who continues in office",
+   "q": "which shall not be diminished during their Continuance in Office"
+  }
+ ],
+ "doubts": []
+}

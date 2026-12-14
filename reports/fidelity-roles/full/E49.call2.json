@@ -1,0 +1,158 @@
+{
+  "code_computes": "For an order, resolution, or vote, f returns true exactly when at least one of these holds: concurrence of both chambers is marked unnecessary or the matter is marked as a question of adjournment; approved is true; or disapproved is true and attempt.first is labeled as the originating chamber, attempt.second is labeled as the other chamber, and each vote has a positive denominator, no more affirmative votes than its denominator, and affirmative votes at least two thirds of that denominator. It does not test initial bicameral concurrence, actual presentment, quorum, presidential-return and timing rules, journal requirements, transmission with objections, or identity of the repassed text.",
+  "encodes": "The presentment trigger for orders, resolutions, and votes; the approval-or-veto-override alternatives; a separate two-thirds calculation for each chamber; and an originating-chamber-then-other-chamber sequence.",
+  "mismatches": [
+    {
+      "call": "f .resolution true false true false .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "If the Senate never initially concurred in the resolution, it cannot take effect merely because the President purportedly approved it.",
+      "code_result": "true: g2 = true && !false = true, so !g2 = false; approved = true; hence false || true || (false && g5) = true.",
+      "why": "concurrenceNecessary says that concurrence is required, but the code has no input establishing that both chambers actually concurred before presentment."
+    },
+    {
+      "call": "f .resolution true false true false .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "If the covered resolution was never presented to the President, a purported or informal approval does not satisfy the express presentment requirement.",
+      "code_result": "true: g2 = true, so !g2 = false, and the approved disjunct is true.",
+      "why": "There is no presented input, so the code cannot distinguish a constitutionally presented measure from an unpresented one."
+    },
+    {
+      "call": "f .resolution true false false false .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "If the measure was presented, the President did not return it within ten days excluding Sundays, and Congress remained able to receive a return, the incorporated bill rule makes it effective without express approval or an override.",
+      "code_result": "false: g2 = true, so !g2 = false; approved = false; disapproved = false; therefore false || false || (false && g5) = false.",
+      "why": "The code treats presidential inaction as categorical failure and has no days, Sundays, adjournment, or return-possibility inputs."
+    },
+    {
+      "call": "f .resolution true false false true .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "If only three members participated in each chamber and neither chamber had a quorum, the attempted repassage is ineffective.",
+      "code_result": "true: for each vote g3 = decide (0 < 3 && 2 <= 3) = true and the threshold is 2*3 <= 3*2, i.e. 6 <= 6, so both g4 values are true; both chamber-label checks are true; g5 = true; therefore false || false || (true && true) = true.",
+      "why": "A quorum is presupposed by the incorporated bill-vote rules, but the code requires only a positive denominator."
+    },
+    {
+      "call": "f .resolution true false false true .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := false, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "No effective repassage: the originating chamber's override vote was not determined by yeas and nays as required by the incorporated bill rules.",
+      "code_result": "true: first.yeasAndNays is never read; both g4 calculations reduce to 6 <= 6, g5 = true, and f = true.",
+      "why": "The code ignores the first chamber's yeasAndNays field."
+    },
+    {
+      "call": "f .resolution true false false true .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := false }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "No effective repassage: the names voting for and against in the originating chamber were not entered on its journal.",
+      "code_result": "true: first.namesEntered is never read; both chamber checks and both 6 <= 6 threshold checks succeed, so g5 and f are true.",
+      "why": "The incorporated bill rules require the names to be entered on each House's journal."
+    },
+    {
+      "call": "f .resolution true false false true .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := false, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "No effective repassage: the other chamber's override vote was not determined by yeas and nays.",
+      "code_result": "true: second.yeasAndNays is never read; both threshold checks are 6 <= 6, so g5 = true and f = true.",
+      "why": "The code ignores the second chamber's yeasAndNays field."
+    },
+    {
+      "call": "f .resolution true false false true .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := false }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "No effective repassage: the names voting for and against in the other chamber were not entered on its journal.",
+      "code_result": "true: second.namesEntered is never read; the chamber checks and both exact two-thirds checks succeed, so f = true.",
+      "why": "The code ignores the second chamber's namesEntered field."
+    },
+    {
+      "call": "f .resolution true false false true .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := false, sentWithObjections := true }",
+      "text_result": "No effective repassage: the President's objections were not entered at large on the originating chamber's journal before reconsideration.",
+      "code_result": "true: objectionsEntered is never read; both chamber labels and both 6 <= 6 checks succeed, making g5 and f true.",
+      "why": "The incorporated bill procedure expressly requires entry of the objections."
+    },
+    {
+      "call": "f .resolution true false false true .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := false }",
+      "text_result": "No effective repassage: after the originating chamber reconsidered and passed the measure, it was not sent together with the objections to the other chamber.",
+      "code_result": "true: sentWithObjections is never read; both g4 values and the chamber-order checks are true, so f = true.",
+      "why": "The code ignores an express step of the incorporated bill procedure even though the structure contains a field for it."
+    },
+    {
+      "call": "f .resolution true false false true .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "text_result": "If the President did not return the disapproved measure with objections to the originating chamber, subsequent congressional votes do not constitute the ordinary veto-override process incorporated from the bill rules.",
+      "code_result": "true: g2 = true; both votes satisfy g3 and 6 <= 6; the chamber labels are House then Senate; hence g5 = true and f = true.",
+      "why": "disapproved is sufficient for the code; there is no input requiring a constitutionally effective return to the chamber of origin."
+    }
+  ],
+  "reading_choices": [
+    {
+      "point": "What supplies the denominator for two thirds",
+      "code_takes": "Whatever positive natural number the caller places in denominator is treated as the legally controlling denominator.",
+      "other_readings": [
+        "Two thirds of the chamber's full authorized membership",
+        "Two thirds of members present and voting, provided a quorum is present"
+      ],
+      "court_controlled": true,
+      "note": "Missouri Pacific Railway Co. v. Kansas and settled practice use members present and voting when a quorum is present. The code neither derives that denominator nor enforces the quorum condition."
+    },
+    {
+      "point": "Whether the two-thirds requirement applies separately to each chamber",
+      "code_takes": "Each ChamberVote must independently satisfy two thirds.",
+      "other_readings": [
+        "Combine the votes of both chambers and test the aggregate",
+        "Require two thirds separately in the Senate and House"
+      ],
+      "court_controlled": true,
+      "note": "The incorporated veto procedure and settled constitutional practice require separate approval by each chamber."
+    },
+    {
+      "point": "Which chamber must reconsider first",
+      "code_takes": "The chamber identified by origin must be first, followed by the other chamber.",
+      "other_readings": [
+        "Either chamber may act first because this clause merely names the Senate and House",
+        "The originating chamber must reconsider first under the incorporated bill procedure"
+      ],
+      "court_controlled": true,
+      "note": "The Bill Clause's return-and-reconsideration sequence and settled practice put the originating chamber first."
+    },
+    {
+      "point": "What happens when the President neither approves nor expressly disapproves a covered measure",
+      "code_takes": "The measure fails whenever both approved and disapproved are false.",
+      "other_readings": [
+        "Only express approval or repassage after express disapproval can make it effective",
+        "The incorporated bill rules apply, including the ten-day rule and pocket-veto consequences"
+      ],
+      "court_controlled": true,
+      "note": "The Pocket Veto Case and Wright v. United States address presidential inaction and whether return is possible."
+    },
+    {
+      "point": "Whether repassage must concern exactly the text presented and disapproved",
+      "code_takes": "No identity or text check is made, so any two tallies packaged as the attempt are accepted as repassage of the measure.",
+      "other_readings": [
+        "The identical measure must be reconsidered and repassed",
+        "A changed measure may still count as repassage"
+      ],
+      "court_controlled": false,
+      "note": "The ordinary force of 'the Same' and 'repassed' favors identical text, but the code cannot distinguish the readings."
+    }
+  ],
+  "domain_issues": [
+    {
+      "call": "f .resolution true false false true .house { first := { chamber := .house, yes := 0, denominator := 0, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 0, denominator := 0, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "code_result": "false: g3 for the first vote contains 0 < 0, so it is false; therefore g4 and g5 are false and f is false.",
+      "why_impossible": "A completed chamber repassage vote cannot have a zero voting denominator; it represents no voting body or no vote."
+    },
+    {
+      "call": "f .resolution true false false true .house { first := { chamber := .house, yes := 4, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "code_result": "false: first g3 is decide (0 < 3 && 4 <= 3) = false; hence first g4, g5, and f are false.",
+      "why_impossible": "There cannot be four affirmative votes among only three voters in the denominator."
+    },
+    {
+      "call": "f .resolution true false true true .house { first := { chamber := .house, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, second := { chamber := .senate, yes := 2, denominator := 3, yeasAndNays := true, namesEntered := true }, objectionsEntered := true, sentWithObjections := true }",
+      "code_result": "true: g2 = true, but approved is already true, so false || true || (true && g5) = true.",
+      "why_impossible": "As dispositions of the same measure, constitutionally effective presidential approval and disapproval are mutually exclusive; a later attempted veto cannot undo a completed approval."
+    }
+  ],
+  "unused_inputs": [
+    "kind, except for a pattern match whose order, resolution, and vote branches are behaviorally identical",
+    "attempt.first.yeasAndNays",
+    "attempt.first.namesEntered",
+    "attempt.second.yeasAndNays",
+    "attempt.second.namesEntered",
+    "attempt.objectionsEntered",
+    "attempt.sentWithObjections"
+  ],
+  "out_of_scope": [
+    "Determining from the real-world substance of an action whether concurrence of both chambers is constitutionally necessary; concurrenceNecessary supplies that classification.",
+    "Determining how broadly the adjournment exception applies; questionOfAdjournment supplies that classification.",
+    "Determining whether particular presidential conduct legally qualifies as approval or disapproval; approved and disapproved are supplied facts.",
+    "Fact-finding about the true chamber of origin and the accuracy of reported vote counts; the code trusts origin and the ChamberVote records.",
+    "Constitutional requirements outside Article I, Section 7 and the bill rules incorporated by this clause."
+  ],
+  "verdict": "mismatch"
+}

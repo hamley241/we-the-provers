@@ -1,0 +1,166 @@
+{
+ "USC/Bills/ChildLabor.lean": {
+  "count": 2,
+  "hash": "48bd347b566a08af"
+ },
+ "USC/Bills/Corwin.lean": {
+  "count": 2,
+  "hash": "7da2c95c92cd8588"
+ },
+ "USC/Bills/DCVotingRights.lean": {
+  "count": 4,
+  "hash": "1508ea989e75f62e"
+ },
+ "USC/Bills/ERA.lean": {
+  "count": 2,
+  "hash": "3438f778b8fd4011"
+ },
+ "USC/Bills/HypPresidentAge30.lean": {
+  "count": 5,
+  "hash": "a3f779697a17be45"
+ },
+ "USC/Bills/HypRepeal22.lean": {
+  "count": 5,
+  "hash": "1dbb9a9a8d4fd3e0"
+ },
+ "USC/Cases/ElectorsTie.lean": {
+  "count": 14,
+  "hash": "ffb05a38b416711a"
+ },
+ "USC/Cases/OneShort.lean": {
+  "count": 12,
+  "hash": "78552d6d7bd28d65"
+ },
+ "USC/Cases/TenYears.lean": {
+  "count": 11,
+  "hash": "a4f1074ebf90ea4d"
+ },
+ "USC/Cases/ThirtyThousand.lean": {
+  "count": 10,
+  "hash": "77c7114babd74ac3"
+ },
+ "USC/Cases/TwoHundredYears.lean": {
+  "count": 15,
+  "hash": "9d6ac85de1ef009c"
+ },
+ "USC/Charter.lean": {
+  "count": 60,
+  "hash": "4dcfb8469f85599a"
+ },
+ "USC/Lang.lean": {
+  "count": 0,
+  "hash": "e3b0c44298fc1c14"
+ },
+ "USC/Model.lean": {
+  "count": 19,
+  "hash": "bc9e3e71721eca0d"
+ },
+ "USC/Model/Apportionment.lean": {
+  "count": 23,
+  "hash": "c6372790ce4481db"
+ },
+ "USC/Model/Compensation.lean": {
+  "count": 10,
+  "hash": "e6b8f78e9b8e6fd7"
+ },
+ "USC/Model/Elections.lean": {
+  "count": 56,
+  "hash": "937716a66854c76b"
+ },
+ "USC/Model/Entrenchment.lean": {
+  "count": 20,
+  "hash": "2abab2d2f377324c"
+ },
+ "USC/Model/Presentment.lean": {
+  "count": 25,
+  "hash": "e77e52b1e8072ac8"
+ },
+ "USC/Model/Ribbon.lean": {
+  "count": 4,
+  "hash": "759c27f3357e6bb1"
+ },
+ "USC/Model/Succession.lean": {
+  "count": 40,
+  "hash": "ec6c8fd8b889c858"
+ },
+ "USC/Model/Sunsets.lean": {
+  "count": 29,
+  "hash": "ad43f78747906067"
+ },
+ "USC/Models.lean": {
+  "count": 0,
+  "hash": "e3b0c44298fc1c14"
+ },
+ "USC/Rules.lean": {
+  "count": 2,
+  "hash": "1d8d0e4ae85044e1"
+ },
+ "USC/Rules/Amendments11_19.lean": {
+  "count": 2,
+  "hash": "11f58bab4e2edbea"
+ },
+ "USC/Rules/Amendments1_10.lean": {
+  "count": 2,
+  "hash": "ede920f2bb1a7caf"
+ },
+ "USC/Rules/Amendments20_27.lean": {
+  "count": 2,
+  "hash": "c1daddd3c0f6020f"
+ },
+ "USC/Rules/ArticleI.lean": {
+  "count": 2,
+  "hash": "ed0c7a84542e5018"
+ },
+ "USC/Rules/ArticleII.lean": {
+  "count": 2,
+  "hash": "e2e40e627a0b7e14"
+ },
+ "USC/Rules/ArticleIII.lean": {
+  "count": 2,
+  "hash": "1d7d06b21c135dcd"
+ },
+ "USC/Rules/ArticleIV.lean": {
+  "count": 2,
+  "hash": "3b774bdd7387eaed"
+ },
+ "USC/Rules/ArticleV.lean": {
+  "count": 2,
+  "hash": "08a60af67bc050d1"
+ },
+ "USC/Rules/ArticleVI.lean": {
+  "count": 2,
+  "hash": "356b68bd4157fe6e"
+ },
+ "USC/Rules/ArticleVII.lean": {
+  "count": 2,
+  "hash": "efe4625b89761363"
+ },
+ "USC/Rules/Basic.lean": {
+  "count": 0,
+  "hash": "e3b0c44298fc1c14"
+ },
+ "USC/Rules/Opening.lean": {
+  "count": 2,
+  "hash": "4c3931b10de54002"
+ },
+ "USC/Tests/Boundaries.lean": {
+  "count": 0,
+  "hash": "e3b0c44298fc1c14"
+ },
+ "USC/Tests/Fidelity.lean": {
+  "count": 0,
+  "hash": "e3b0c44298fc1c14"
+ },
+ "USC/Tests/History.lean": {
+  "count": 0,
+  "hash": "e3b0c44298fc1c14"
+ },
+ "USC/Tests/Mutation.lean": {
+  "count": 4,
+  "hash": "824904f351f8d095"
+ },
+ "USC/Text.lean": {
+  "count": 40,
+  "hash": "a1fd0f4a5f7b8f2e"
+ }
+}

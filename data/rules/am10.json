@@ -1,0 +1,18 @@
+{
+ "prov": "am10",
+ "rules": [
+  {
+   "k": "saving",
+   "who": "States",
+   "what": "keep the powers not delegated to the United States nor prohibited to States",
+   "q": "The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively"
+  },
+  {
+   "k": "saving",
+   "who": "The People",
+   "what": "keep those reserved powers that the States do not hold",
+   "q": "or to the people"
+  }
+ ],
+ "doubts": []
+}

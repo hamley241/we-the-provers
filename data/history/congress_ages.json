@@ -1,0 +1,101 @@
+{
+ "note": "Known cases of members of Congress seated below the minimum age in the text (30 for a Senator, 25 for a Representative), and two cases near the limit. Sources fetched 2026-12-11 with WebFetch. Birth dates are not in the sources that were read, so ages are as the sources state them.",
+ "sources": [
+  "https://www.senate.gov/about/chronology/1789-1819/youngest-senator-elected.htm",
+  "https://en.wikipedia.org/wiki/List_of_youngest_members_of_the_United_States_Congress"
+ ],
+ "members": [
+  {
+   "name": "Henry Clay",
+   "office": "senator",
+   "state": "Kentucky",
+   "seated": "1806-12-29",
+   "age_years": 29,
+   "age_text": "29 years, 261 days",
+   "min_age": 30,
+   "below_minimum": true,
+   "confirmed": true,
+   "notes": [
+    "senate.gov: admitted in 1806 at age 29; no objection is recorded."
+   ]
+  },
+  {
+   "name": "Armistead Mason",
+   "office": "senator",
+   "state": "Virginia",
+   "seated": "1816-01-22",
+   "age_years": 28,
+   "age_text": "28 years, 5 months, 18 days (senate.gov); 28 years, 171 days (Wikipedia)",
+   "min_age": 30,
+   "below_minimum": true,
+   "confirmed": true
+  },
+  {
+   "name": "John Henry Eaton",
+   "office": "senator",
+   "state": "Tennessee",
+   "seated": "1818-11-16",
+   "age_years": 28,
+   "age_text": "28 years, 4 months, 29 days (senate.gov)",
+   "min_age": 30,
+   "below_minimum": true,
+   "confirmed": true,
+   "notes": [
+    "senate.gov: the youngest Senator; nobody challenged his seating."
+   ]
+  },
+  {
+   "name": "John Crittenden",
+   "office": "senator",
+   "state": "Kentucky",
+   "seated": "1817-03-04",
+   "age_years": 29,
+   "age_text": "29 years, 175 days (Wikipedia)",
+   "min_age": 30,
+   "below_minimum": true,
+   "confirmed": false,
+   "notes": [
+    "Only the Wikipedia list gives this case; senate.gov does not name him on the page that was read."
+   ]
+  },
+  {
+   "name": "William C. C. Claiborne",
+   "office": "representative",
+   "state": "Tennessee",
+   "seated": "1797-11-23",
+   "age_years": 22,
+   "age_text": "about 21 to 22 (birth year is not certain)",
+   "min_age": 25,
+   "below_minimum": true,
+   "confirmed": false,
+   "notes": [
+    "Wikipedia: below the constitutional age; the exact age is not known."
+   ]
+  },
+  {
+   "name": "Rush Holt",
+   "office": "senator",
+   "state": "West Virginia",
+   "seated": "1935-06-21",
+   "age_years": 30,
+   "age_text": "elected in November 1934 at 29; took the oath after his 30th birthday",
+   "min_age": 30,
+   "below_minimum": false,
+   "confirmed": true,
+   "notes": [
+    "The Senate held that the age rule applies when the oath is taken, not on election day."
+   ]
+  },
+  {
+   "name": "Joe Biden",
+   "office": "senator",
+   "state": "Delaware",
+   "seated": "1973-01-03",
+   "age_years": 30,
+   "age_text": "elected at 29; 30 years and about six weeks when seated",
+   "min_age": 30,
+   "below_minimum": false,
+   "confirmed": true
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "prov": "a2_s4",
+ "rules": [
+  {
+   "k": "effect",
+   "who": "President",
+   "what": "be removed from office on impeachment and conviction",
+   "if": [
+    "impeached for and convicted of treason, bribery, or other high crimes and misdemeanors"
+   ],
+   "q": "The President, Vice President and all civil Officers of the United States, shall be removed from Office on Impeachment for, and Conviction of, Treason, Bribery, or other high Crimes and Misdemeanors"
+  },
+  {
+   "k": "effect",
+   "who": "Vice President",
+   "what": "be removed from office on impeachment and conviction",
+   "if": [
+    "impeached for and convicted of treason, bribery, or other high crimes and misdemeanors"
+   ],
+   "q": "Vice President and all civil Officers of the United States, shall be removed from Office"
+  },
+  {
+   "k": "effect",
+   "who": "Officers of the United States",
+   "what": "civil officers are removed from office on impeachment and conviction",
+   "if": [
+    "impeached for and convicted of treason, bribery, or other high crimes and misdemeanors"
+   ],
+   "q": "all civil Officers of the United States, shall be removed from Office on Impeachment"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "undefined-term",
+   "q": "other high Crimes and Misdemeanors",
+   "why": "The text uses 'high Crimes and Misdemeanors' and defines it nowhere."
+  }
+ ]
+}

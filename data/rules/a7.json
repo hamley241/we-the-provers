@@ -1,0 +1,22 @@
+{
+ "prov": "a7",
+ "rules": [
+  {
+   "k": "procedure",
+   "who": "State conventions",
+   "what": "establish the Constitution by ratification in nine States",
+   "num": [
+    9,
+    "States"
+   ],
+   "q": "The Ratification of the Conventions of nine States, shall be sufficient for the Establishment of this Constitution"
+  },
+  {
+   "k": "effect",
+   "who": "States",
+   "what": "the Constitution is established only between the States that ratify it",
+   "q": "between the States so ratifying the Same"
+  }
+ ],
+ "doubts": []
+}

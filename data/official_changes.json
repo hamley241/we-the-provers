@@ -1,0 +1,407 @@
+{
+ "note": "Passages of the Constitution that official prints mark as changed, superseded, modified, affected or repealed by a later amendment. words_start is in the text of the provision in data/provisions.json exactly one time; words_end is the first match after it (the span rule of tools/check.py). tools/official.py checks this and compares the list with data/supersession.json. 'archives' and 'senate' items are from WebFetch answers (a model read the page; asked 2026-12-11, stored copies of 2026-12-10); 'gpo' items are read from the XML file by tools/collate.py (data/witnesses/gpo_hman117.json, field bracketed_passages) and the annotation text was read from the same file.",
+ "sources": {
+  "archives": {
+   "name": "National Archives, transcript of the Constitution and of Amendments 11-27",
+   "urls": [
+    "https://www.archives.gov/founding-docs/constitution-transcript",
+    "https://www.archives.gov/founding-docs/amendments-11-27"
+   ],
+   "how": "WebFetch"
+  },
+  "gpo": {
+   "name": "GPO, House Manual 117th Congress, Constitution (USLM XML)",
+   "urls": [
+    "https://github.com/usgpo/house-manual/blob/1348b80563e9f92627af83d2a74762b1b8315fd6/117/govinfo-file-names/HMAN-117-constitution.xml"
+   ],
+   "how": "git clone, commit 1348b80563e9f92627af83d2a74762b1b8315fd6"
+  },
+  "senate": {
+   "name": "U.S. Senate, Constitution of the United States (with notes)",
+   "urls": [
+    "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm"
+   ],
+   "how": "WebFetch"
+  }
+ },
+ "not_marked": [
+  "The GPO print does not put brackets around Article II Section 1 clause 6 (25th amendment), Article III Section 2 (11th), Article IV Section 2 clause 3 (13th), the 12th amendment (20th) or the 14th amendment Section 2 (19th, 26th).",
+  "The Senate page (WebFetch answer) has no italic text in Article III and in Article I Section 9 clause 4.",
+  "No source marks 'male inhabitants' in the 14th amendment Section 2 as changed by the 19th amendment."
+ ],
+ "items": [
+  {
+   "id": "A1",
+   "source": "archives",
+   "provision": "a1_s2",
+   "words_start": "Representatives and direct Taxes shall be apportioned",
+   "words_end": "three fifths of all other Persons.",
+   "changed_by": 14,
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "note": "Blue hyperlinked text in the transcript (the page says: 'The blue hyperlinked text in the body of the Constitution indicates subsequent amendments'). The amendments page says: 'Note: Article I, section 2, of the Constitution was modified by section 2 of the 14th amendment.'",
+   "confirmed": true,
+   "sec": "2"
+  },
+  {
+   "id": "A2",
+   "source": "archives",
+   "provision": "a1_s3",
+   "words_start": "chosen by the Legislature thereof",
+   "words_end": "chosen by the Legislature thereof",
+   "changed_by": 17,
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "note": "Hyperlinked text. Amendments page: 'Note: Article I, section 3, of the Constitution was modified by the 17th amendment.'",
+   "confirmed": true
+  },
+  {
+   "id": "A3",
+   "source": "archives",
+   "provision": "a1_s3",
+   "words_start": "and if Vacancies happen by Resignation",
+   "words_end": "which shall then fill such Vacancies.",
+   "changed_by": 17,
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "note": "Hyperlinked text. Amendments page: 'Note: Article I, section 3, of the Constitution was modified by the 17th amendment.'",
+   "confirmed": true
+  },
+  {
+   "id": "A4",
+   "source": "archives",
+   "provision": "a1_s4",
+   "words_start": "the first Monday in December",
+   "words_end": "the first Monday in December",
+   "changed_by": 20,
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "note": "Hyperlinked text. Amendments page, Amendment XX: 'Note: Article I, section 4, of the Constitution was modified by section 2 of this amendment.'",
+   "confirmed": true,
+   "sec": "2"
+  },
+  {
+   "id": "A5",
+   "source": "archives",
+   "provision": "a1_s9",
+   "words_start": "unless in Proportion to the Census",
+   "words_end": "herein before directed to be taken.",
+   "changed_by": 16,
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "note": "Hyperlinked text. Amendments page: 'Note: Article I, section 9, of the Constitution was modified by amendment 16.'",
+   "confirmed": true
+  },
+  {
+   "id": "A6",
+   "source": "archives",
+   "provision": "a2_s1",
+   "words_start": "The Electors shall meet in their respective States",
+   "words_end": "chuse from them by Ballot the Vice President.",
+   "changed_by": 12,
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "note": "Hyperlinked text. Amendments page: 'Note: A portion of Article II, section 1 of the Constitution was superseded by the 12th amendment.'",
+   "confirmed": true
+  },
+  {
+   "id": "A7",
+   "source": "archives",
+   "provision": "a2_s1",
+   "words_start": "In Case of the Removal of the President from Office",
+   "words_end": "or a President shall be elected.",
+   "changed_by": 25,
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "note": "Hyperlinked text. Amendments page: 'Note: Article II, section 1, of the Constitution was affected by the 25th amendment.' The word is 'affected', not 'superseded'.",
+   "confirmed": true
+  },
+  {
+   "id": "A8",
+   "source": "archives",
+   "provision": "a3_s2",
+   "words_start": "between a State and Citizens of another State",
+   "words_end": "between a State and Citizens of another State",
+   "changed_by": 11,
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "note": "Hyperlinked text. Amendments page: 'Note: Article III, section 2, of the Constitution was modified by amendment 11.'",
+   "confirmed": true
+  },
+  {
+   "id": "A9",
+   "source": "archives",
+   "provision": "a4_s2",
+   "words_start": "No Person held to Service or Labour in one State",
+   "words_end": "Labour may be due.",
+   "changed_by": 13,
+   "source_url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "note": "Hyperlinked text. Amendments page: 'Note: A portion of Article IV, section 2, of the Constitution was superseded by the 13th amendment.'",
+   "confirmed": true
+  },
+  {
+   "id": "C1",
+   "source": "archives",
+   "provision": "am12",
+   "words_start": "And if the House of Representatives shall not choose a President whenever",
+   "words_end": "constitutional disability of the President.",
+   "changed_by": 20,
+   "source_url": "https://www.archives.gov/founding-docs/amendments-11-27",
+   "note": "Text in square brackets with an asterisk. Footnote: '*Superseded by section 3 of the 20th amendment.' Amendment XX note: 'In addition, a portion of the 12th amendment was superseded by section 3.'",
+   "confirmed": true,
+   "sec": "3"
+  },
+  {
+   "id": "C2",
+   "source": "archives",
+   "provision": "am14",
+   "words_start": "being twenty-one years of age",
+   "words_end": "being twenty-one years of age",
+   "changed_by": 26,
+   "source_url": "https://www.archives.gov/founding-docs/amendments-11-27",
+   "note": "Asterisk after 'being twenty-one years of age,' in Section 2. Footnote: '*Changed by section 1 of the 26th amendment.' Amendment XXVI: 'Note: Amendment 14, section 2, of the Constitution was modified by section 1 of the 26th amendment.'",
+   "confirmed": true,
+   "sec": "1"
+  },
+  {
+   "id": "C3",
+   "source": "archives",
+   "provision": "am18",
+   "words_start": "After one year from the ratification of this article",
+   "words_end": "to the States by the Congress.",
+   "changed_by": 21,
+   "source_url": "https://www.archives.gov/founding-docs/amendments-11-27",
+   "note": "Line below the heading of Amendment XVIII: 'Passed by Congress December 18, 1917. Ratified January 16, 1919. Repealed by amendment 21.'",
+   "confirmed": true,
+   "whole_provision": true,
+   "sec": "1"
+  },
+  {
+   "id": "G1",
+   "source": "gpo",
+   "provision": "a1_s2",
+   "words_start": "Representatives and direct Taxes shall be apportioned",
+   "words_end": "three fifths of all other Persons.",
+   "changed_by": 14,
+   "source_url": "https://github.com/usgpo/house-manual/blob/1348b80563e9f92627af83d2a74762b1b8315fd6/117/govinfo-file-names/HMAN-117-constitution.xml",
+   "note": "Clause 3 in brackets. Annotation: 'The part of this clause relating to the mode of apportionment of Representatives was changed after the Civil War by section 2 of the 14th amendment and, as to taxes on incomes without apportionment, by the 16th amendment.'",
+   "confirmed": true,
+   "sec": "2"
+  },
+  {
+   "id": "G2",
+   "source": "gpo",
+   "provision": "a1_s2",
+   "words_start": "Representatives and direct Taxes shall be apportioned",
+   "words_end": "three fifths of all other Persons.",
+   "changed_by": 16,
+   "source_url": "https://github.com/usgpo/house-manual/blob/1348b80563e9f92627af83d2a74762b1b8315fd6/117/govinfo-file-names/HMAN-117-constitution.xml",
+   "note": "The same brackets and annotation as G1: '... and, as to taxes on incomes without apportionment, by the 16th amendment.'",
+   "confirmed": true
+  },
+  {
+   "id": "G3",
+   "source": "gpo",
+   "provision": "a1_s3",
+   "words_start": "The Senate of the United States shall be composed",
+   "words_end": "each Senator shall have one Vote.",
+   "changed_by": 17,
+   "source_url": "https://github.com/usgpo/house-manual/blob/1348b80563e9f92627af83d2a74762b1b8315fd6/117/govinfo-file-names/HMAN-117-constitution.xml",
+   "note": "Clause 1 in brackets (the full clause). Annotation: 'This provision was changed by the 17th amendment.'",
+   "confirmed": true
+  },
+  {
+   "id": "G4",
+   "source": "gpo",
+   "provision": "a1_s3",
+   "words_start": "and if Vacancies happen by Resignation",
+   "words_end": "which shall then fill such Vacancies.",
+   "changed_by": 17,
+   "source_url": "https://github.com/usgpo/house-manual/blob/1348b80563e9f92627af83d2a74762b1b8315fd6/117/govinfo-file-names/HMAN-117-constitution.xml",
+   "note": "Brackets. Annotation: 'That part of the above paragraph in brackets was changed by the 17th amendment.'",
+   "confirmed": true
+  },
+  {
+   "id": "G5",
+   "source": "gpo",
+   "provision": "a1_s4",
+   "words_start": "The Congress shall assemble at least once in every Year",
+   "words_end": "appoint a different Day.",
+   "changed_by": 20,
+   "source_url": "https://github.com/usgpo/house-manual/blob/1348b80563e9f92627af83d2a74762b1b8315fd6/117/govinfo-file-names/HMAN-117-constitution.xml",
+   "note": "Clause 2 in brackets (the full clause). Annotation: 'This provision has been superseded by the 20th amendment.'",
+   "confirmed": true,
+   "sec": "2"
+  },
+  {
+   "id": "G6",
+   "source": "gpo",
+   "provision": "a1_s9",
+   "words_start": "No Capitation, or other direct, Tax shall be laid",
+   "words_end": "herein before directed to be taken.",
+   "changed_by": 16,
+   "source_url": "https://github.com/usgpo/house-manual/blob/1348b80563e9f92627af83d2a74762b1b8315fd6/117/govinfo-file-names/HMAN-117-constitution.xml",
+   "note": "Clause 4 in brackets. Annotation: 'This provision was changed in 1913 by the 16th amendment.'",
+   "confirmed": true
+  },
+  {
+   "id": "G7",
+   "source": "gpo",
+   "provision": "a2_s1",
+   "words_start": "The Electors shall meet in their respective States",
+   "words_end": "chuse from them by Ballot the Vice President.",
+   "changed_by": 12,
+   "source_url": "https://github.com/usgpo/house-manual/blob/1348b80563e9f92627af83d2a74762b1b8315fd6/117/govinfo-file-names/HMAN-117-constitution.xml",
+   "note": "Clause 3 in brackets. Annotation: 'This third clause of article II, section 1 was superseded by the 12th amendment'.",
+   "confirmed": true
+  },
+  {
+   "id": "G8",
+   "source": "gpo",
+   "provision": "am18",
+   "words_start": "After one year from the ratification of this article",
+   "words_end": "to the States by the Congress.",
+   "changed_by": 21,
+   "source_url": "https://github.com/usgpo/house-manual/blob/1348b80563e9f92627af83d2a74762b1b8315fd6/117/govinfo-file-names/HMAN-117-constitution.xml",
+   "note": "The three sections are in one pair of brackets. Annotation: 'See amendment XXI, repealing this amendment.'",
+   "confirmed": true,
+   "whole_provision": true,
+   "sec": "1"
+  },
+  {
+   "id": "S1",
+   "source": "senate",
+   "provision": "a1_s2",
+   "words_start": "Representatives and direct Taxes shall be apportioned",
+   "words_end": "three fifths of all other Persons",
+   "changed_by": 14,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false. The answer gave two italic pieces: '... Service for a Term of Years' and 'three fifths of all other Persons'.",
+   "confirmed": false,
+   "changed_by_inferred": true
+  },
+  {
+   "id": "S2",
+   "source": "senate",
+   "provision": "a1_s3",
+   "words_start": "chosen by the Legislature thereof,",
+   "words_end": "chosen by the Legislature thereof,",
+   "changed_by": 17,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false.",
+   "confirmed": false,
+   "changed_by_inferred": true
+  },
+  {
+   "id": "S3",
+   "source": "senate",
+   "provision": "a1_s3",
+   "words_start": "and if Vacancies happen by Resignation",
+   "words_end": "which shall then fill such Vacancies",
+   "changed_by": 17,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false.",
+   "confirmed": false,
+   "changed_by_inferred": true
+  },
+  {
+   "id": "S4",
+   "source": "senate",
+   "provision": "a1_s4",
+   "words_start": "be on the first Monday in December",
+   "words_end": "be on the first Monday in December",
+   "changed_by": 20,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false.",
+   "confirmed": false,
+   "changed_by_inferred": true
+  },
+  {
+   "id": "S5",
+   "source": "senate",
+   "provision": "a1_s9",
+   "words_start": "The Migration or Importation of such Persons",
+   "words_end": "not exceeding ten dollars for each Person",
+   "changed_by": null,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false. No amendment changed this clause: its limit on Congress ended in 1808 by its own words.",
+   "confirmed": false
+  },
+  {
+   "id": "S6",
+   "source": "senate",
+   "provision": "a2_s1",
+   "words_start": "The Electors shall meet in their respective States",
+   "words_end": "chuse from them by Ballot the Vice President",
+   "changed_by": 12,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false.",
+   "confirmed": false,
+   "changed_by_inferred": true
+  },
+  {
+   "id": "S7",
+   "source": "senate",
+   "provision": "a2_s1",
+   "words_start": "In Case of the Removal of the President from Office",
+   "words_end": "or a President shall be elected",
+   "changed_by": 25,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false.",
+   "confirmed": false,
+   "changed_by_inferred": true
+  },
+  {
+   "id": "S8",
+   "source": "senate",
+   "provision": "a4_s2",
+   "words_start": "No Person held to Service or Labour in one State",
+   "words_end": "Service or Labour may be due",
+   "changed_by": 13,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false.",
+   "confirmed": false,
+   "changed_by_inferred": true
+  },
+  {
+   "id": "S9",
+   "source": "senate",
+   "provision": "a5",
+   "words_start": "no Amendment which may be made prior to the Year",
+   "words_end": "the Ninth Section of the first Article",
+   "changed_by": null,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false. No amendment changed this proviso: it ended in 1808 by its own words.",
+   "confirmed": false
+  },
+  {
+   "id": "S10",
+   "source": "senate",
+   "provision": "am12",
+   "words_start": "And if the House of Representatives shall not choose a President whenever",
+   "words_end": "constitutional disability of the President",
+   "changed_by": 20,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false.",
+   "confirmed": false,
+   "changed_by_inferred": true
+  },
+  {
+   "id": "S11",
+   "source": "senate",
+   "provision": "am14",
+   "words_start": "being twenty-one years of age",
+   "words_end": "being twenty-one years of age",
+   "changed_by": 26,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false. The answer says only the word 'twenty-one' is italic; the word is two times in Section 2, so the span here is the first phrase that has it.",
+   "confirmed": false,
+   "changed_by_inferred": true
+  },
+  {
+   "id": "S12",
+   "source": "senate",
+   "provision": "am18",
+   "words_start": "After one year from the ratification of this article",
+   "words_end": "to the States by the Congress.",
+   "changed_by": 21,
+   "source_url": "https://www.senate.gov/about/origins-foundations/senate-and-constitution/constitution.htm",
+   "note": "Italic text. The page says: 'Italicized text indicates words and passages of the Constitution that were changed or affected by amendments.' The page names no amendment for the passage; changed_by is from the other sources. The extent is from a WebFetch answer (a model read the formatting), thus confirmed is false. The answer was not sure if the italic of Amendment XVIII is a mark of change or only formatting.",
+   "confirmed": false,
+   "whole_provision": true,
+   "changed_by_inferred": true
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "M01",
+  "unit": "E02",
+  "file": "USC/Model.lean",
+  "old": "def threeFourths (yes n : Nat) : Prop := 3 * n ≤ 4 * yes",
+  "new": "def threeFourths (yes n : Nat) : Prop := 2 * n ≤ 3 * yes",
+  "kind": "wrong number"
+ },
+ {
+  "id": "M02",
+  "unit": "E03",
+  "file": "USC/Model.lean",
+  "old": "def majority (yes n : Nat) : Prop := n < 2 * yes",
+  "new": "def majority (yes n : Nat) : Prop := n ≤ 2 * yes",
+  "kind": "wrong operator"
+ },
+ {
+  "id": "M03",
+  "unit": "E04",
+  "file": "USC/Model.lean",
+  "old": "representatives + senators + district",
+  "new": "representatives + senators",
+  "kind": "missing condition"
+ },
+ {
+  "id": "M04",
+  "unit": "E06",
+  "file": "USC/Model.lean",
+  "old": "  | .senator => 30",
+  "new": "  | .senator => 25",
+  "kind": "wrong number"
+ },
+ {
+  "id": "M05",
+  "unit": "E09",
+  "file": "USC/Model/Succession.lean",
+  "old": "def confirmed (houseYes houseN senateYes senateN : Nat) : Prop := houseN < 2 * houseYes ∧ senateN < 2 * senateYes",
+  "new": "def confirmed (houseYes houseN senateYes senateN : Nat) : Prop := senateN < 2 * senateYes",
+  "kind": "wrong actor"
+ },
+ {
+  "id": "M06",
+  "unit": "E19",
+  "file": "USC/Model/Elections.lean",
+  "old": "def houseChooses (states present v : Nat) : Prop := 2 * states ≤ 3 * present ∧ states < 2 * v",
+  "new": "def houseChooses (states present v : Nat) : Prop := 2 * states ≤ 3 * present ∧ present < 2 * v",
+  "kind": "wrong actor"
+ },
+ {
+  "id": "M07",
+  "unit": "E21",
+  "file": "USC/Model/Elections.lean",
+  "old": "def senateChooses (senators present v : Nat) : Prop := 2 * senators ≤ 3 * present ∧ senators < 2 * v",
+  "new": "def senateChooses (senators present v : Nat) : Prop := senators ≤ 2 * present ∧ senators < 2 * v",
+  "kind": "wrong number"
+ },
+ {
+  "id": "M08",
+  "unit": "E41",
+  "file": "USC/Model/Presentment.lean",
+  "old": "  passedHouse && passedSenate",
+  "new": "  passedHouse || passedSenate",
+  "kind": "wrong operator"
+ },
+ {
+  "id": "M09",
+  "unit": "E42",
+  "file": "USC/Model/Presentment.lean",
+  "old": "      concurrenceNecessary && !questionOfAdjournment",
+  "new": "      concurrenceNecessary",
+  "kind": "missing condition"
+ },
+ {
+  "id": "M10",
+  "unit": "E46",
+  "file": "USC/Model/Presentment.lean",
+  "old": "  | .monday => 11",
+  "new": "  | .monday => 10",
+  "kind": "wrong number"
+ },
+ {
+  "id": "M11",
+  "unit": "E32",
+  "file": "USC/Model/Sunsets.lean",
+  "old": "def before1808 (y : Nat) : Prop := y < 1808",
+  "new": "def before1808 (y : Nat) : Prop := y ≤ 1808",
+  "kind": "wrong operator"
+ },
+ {
+  "id": "M12",
+  "unit": "E29",
+  "file": "USC/Model/Apportionment.lean",
+  "old": "def StateAllowed (pop reps : Nat) : Prop := 1 ≤ reps ∧ (reps = 1 ∨ 30000 * reps ≤ pop)",
+  "new": "def StateAllowed (pop reps : Nat) : Prop := 1 ≤ reps ∧ reps ≤ 50 ∧ (reps = 1 ∨ 30000 * reps ≤ pop)",
+  "kind": "extra condition"
+ },
+ {
+  "id": "M13",
+  "unit": "E35",
+  "file": "USC/Model/Sunsets.lean",
+  "old": "def holds (t : Tenure) (d : Day) : Prop := t.start ≤ d ∧ d < t.finish",
+  "new": "def holds (t : Tenure) (d : Day) : Prop := t.start < d ∧ d < t.finish",
+  "kind": "wrong operator"
+ }
+]

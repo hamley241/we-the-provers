@@ -1,0 +1,23 @@
+{
+ "prov": "am3",
+ "rules": [
+  {
+   "k": "ban",
+   "who": "United States",
+   "to": "Persons",
+   "what": "quarter a soldier in a house in peace without the owner's consent",
+   "unless": [
+    "consent of the owner"
+   ],
+   "q": "No Soldier shall, in time of peace be quartered in any house, without the consent of the Owner"
+  },
+  {
+   "k": "limit",
+   "who": "United States",
+   "to": "Persons",
+   "what": "quarter soldiers in war only in a manner prescribed by law",
+   "q": "nor in time of war, but in a manner to be prescribed by law"
+  }
+ ],
+ "doubts": []
+}

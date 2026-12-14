@@ -1,0 +1,103 @@
+{
+ "prov": "a2_s2",
+ "rules": [
+  {
+   "k": "power",
+   "who": "President",
+   "what": "command the Army and Navy of the United States",
+   "q": "The President shall be Commander in Chief of the Army and Navy of the United States"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "command the militia of the States when in United States service",
+   "if": [
+    "the militia is called into the actual service of the United States"
+   ],
+   "q": "of the Militia of the several States, when called into the actual Service of the United States"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "to": "Executive departments",
+   "what": "require written opinions from the principal officers of the executive departments",
+   "q": "he may require the Opinion, in writing, of the principal Officer in each of the executive Departments, upon any Subject relating to the Duties of their respective Offices"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "grant reprieves and pardons for offences against the United States",
+   "unless": [
+    "cases of impeachment"
+   ],
+   "q": "he shall have Power to grant Reprieves and Pardons for Offences against the United States, except in Cases of Impeachment"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "make treaties with the advice and consent of the Senate",
+   "q": "He shall have Power, by and with the Advice and Consent of the Senate, to make Treaties"
+  },
+  {
+   "k": "limit",
+   "who": "Senate",
+   "to": "President",
+   "what": "two thirds of the Senators present must agree to a treaty",
+   "num": [
+    0.6667,
+    "of the Senators present"
+   ],
+   "q": "provided two thirds of the Senators present concur"
+  },
+  {
+   "k": "duty",
+   "who": "President",
+   "to": "Officers of the United States",
+   "what": "nominate, and with Senate consent appoint, ambassadors, judges and other officers",
+   "q": "he shall nominate, and by and with the Advice and Consent of the Senate, shall appoint Ambassadors, other public Ministers and Consuls, Judges of the supreme Court, and all other Officers of the United States"
+  },
+  {
+   "k": "power",
+   "who": "Senate",
+   "to": "President",
+   "what": "give or refuse its advice and consent to appointments",
+   "q": "and by and with the Advice and Consent of the Senate, shall appoint"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "appoint only to offices established by law and not otherwise provided for",
+   "q": "whose Appointments are not herein otherwise provided for, and which shall be established by Law"
+  },
+  {
+   "k": "power",
+   "who": "Congress",
+   "what": "vest appointment of inferior officers in the President, courts or department heads",
+   "q": "the Congress may by Law vest the Appointment of such inferior Officers, as they think proper, in the President alone, in the Courts of Law, or in the Heads of Departments"
+  },
+  {
+   "k": "power",
+   "who": "President",
+   "what": "fill all vacancies that happen during the recess of the Senate",
+   "q": "The President shall have Power to fill up all Vacancies that may happen during the Recess of the Senate"
+  },
+  {
+   "k": "limit",
+   "who": "President",
+   "what": "recess commissions end at the end of the Senate's next session",
+   "q": "by granting Commissions which shall expire at the End of their next Session"
+  }
+ ],
+ "doubts": [
+  {
+   "kind": "undefined-term",
+   "q": "the Congress may by Law vest the Appointment of such inferior Officers",
+   "why": "The text uses 'inferior Officers' and does not say which officers are inferior."
+  },
+  {
+   "kind": "reading",
+   "q": "he shall nominate, and by and with the Advice and Consent of the Senate, shall appoint Ambassadors",
+   "why": "The reader classed 'shall nominate ... shall appoint' as a duty, by the rule that 'shall' with an action is a duty. It is commonly called the appointment power."
+  }
+ ]
+}
