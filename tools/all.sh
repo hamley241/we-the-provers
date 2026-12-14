@@ -34,6 +34,7 @@ run bash tools/page_fresh_selftest.sh  # the page freshness check (tools/reprodu
 run python3 tools/tour.py --page      # the Guided tour in the built page: payload, quotes, views, no second copy
 run node tools/tour_controls.mjs      # the six tour calculators in the built page, headless, on the boundary inputs
 run node tools/agree.mjs --page       # the engine and data inside the built page
+run node tools/quote_selftest.mjs     # the quote checker of the launch page, on the data inside launch/index.html
 run bash tools/selftest_isolation.sh      # a self-test whose copy step fails stops and changes no file of the real tree
 run python3 tools/statements.py --check   # no Lean statement changed without a record
 run python3 tools/pins.py --check         # LAST: no data file changed without a record

@@ -59,9 +59,37 @@ nav .links{display:flex;overflow-x:auto;scrollbar-width:none;flex:0 1 auto}
 .theme{min-width:44px;min-height:44px;border:1px solid var(--rule);border-radius:999px;background:none;cursor:pointer;display:grid;place-items:center;margin-left:6px}
 .theme svg{width:18px;height:18px}
 
+/* tools */
+.tools{padding-top:clamp(28px,4vw,56px);border-bottom:1px solid var(--rule)}
+.tools h1{max-width:18ch}
+.tools .sub{font-size:18px;color:var(--soft);margin:0 0 6px;max-width:60ch}
+.tools .use{font-size:16px;margin:0 0 22px;max-width:66ch}
+.qbox{border:1px solid var(--ink);border-radius:10px;padding:16px;background:var(--bg)}
+.qbox label{font:600 15px var(--sans);display:block;margin:0 0 8px}
+.qrow{display:flex;gap:8px;flex-wrap:wrap}
+.qrow textarea{flex:1 1 320px;min-height:56px;resize:vertical;font:17px/1.4 var(--serif);padding:10px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
+.go{min-height:48px;padding:0 20px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.chips button{min-height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:999px;background:none;cursor:pointer;font-size:14px}
+.qres{margin-top:14px}
+.qres .verdict{font:600 17px/1.4 var(--sans);padding:10px 12px;border-left:3px solid var(--red);background:var(--pale);margin:0 0 10px}
+.qres .verdict.ok{border-left-color:var(--blue);background:color-mix(in srgb,var(--blue) 10%,var(--bg))}
+.qres .ctx{font:17px/1.55 var(--serif);border-left:2px solid var(--ink);padding-left:14px;margin:0 0 8px}
+.qres mark{background:color-mix(in srgb,var(--blue) 22%,transparent);color:inherit;padding:0 1px}
+.qres mark.cut{background:none;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.qres .dif{color:var(--red);font-weight:600}
+.trow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+.tcard{border-top:2px solid var(--ink);padding-top:12px}
+.tcard h2{font-size:clamp(21px,2vw,25px);line-height:1.2;margin:0 0 6px;max-width:none}
+.tcard input[type=date]{min-height:44px;font:inherit;padding:0 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
+.pv{min-height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:999px;background:none;cursor:pointer;font-size:14px}
+.tcard .out{font-size:16px;margin-top:10px}
+.tcard .out b{font-size:19px}
+@media(max-width:900px){.trow{grid-template-columns:minmax(0,1fr)}}
+
 /* hook */
 .hook{padding-top:clamp(28px,4vw,56px);border-bottom:1px solid var(--rule)}
-.hook h1{max-width:20ch}
+.hook h2#hook-title{max-width:22ch}
 .hook .sub{font-size:18px;color:var(--soft);margin:0 0 22px;max-width:56ch}
 .qs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .qz{border-top:2px solid var(--ink);padding-top:14px}
@@ -326,13 +354,37 @@ footer .credit{font:400 22px/1.4 var(--serif);color:var(--ink);max-width:40ch}
 <body>
 <nav aria-label="Page"><div class="in">
   <a class="mark" href="#top">We the Provers</a>
-  <div class="links"><a href="#ten-days">Ten days</a><a class="keep" href="#findings">Findings</a><a href="#draft">Draft</a><a class="keep" href="#check">Check it</a><a href="#limits">Limits</a></div>
+  <div class="links"><a href="#quiz">Quiz</a><a class="keep" href="#findings">Findings</a><a href="#draft">Draft</a><a class="keep" href="#check">Check it</a><a href="#limits">Limits</a></div>
   <button class="theme" id="theme" type="button" aria-label="Color theme: automatic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
 </div></nav>
 
-<section class="band hook" id="top" aria-labelledby="hook-title"><div class="in">
+<section class="band tools" id="top" aria-labelledby="tools-title"><div class="in">
   <p class="name">We the Provers · an independent project</p>
-  <h1 id="hook-title">Three questions about the US Constitution. Guess first.</h1>
+  <h1 id="tools-title">Check a claim against the US Constitution.</h1>
+  <p class="sub">For reporters, teachers, students, and anyone who hears “the Constitution says…”. Each answer names the reading that it depends on. Not legal advice.</p>
+  <p class="use">Use it to check a quote, find the last day of the President’s ten days, or read the text that operated on a date.</p>
+  <div class="qbox">
+    <label for="qin">Is this in the Constitution?</label>
+    <div class="qrow"><textarea id="qin" rows="2" placeholder="Paste words that someone says are in the Constitution"></textarea><button class="go" id="qgo" type="button">Check</button></div>
+    <div class="chips" role="group" aria-label="Examples"><span class="small" style="align-self:center">Try:</span>
+      <button type="button">separation of church and state</button><button type="button">three fifths of all other Persons</button><button type="button">a well regulated militia</button><button type="button">all men are created equal</button><button type="button">the manufacture, sale, or transportation of intoxicating liquors</button><button type="button">no person shall be elected to the office of the President more than twice</button></div>
+    <div class="qres" id="qres" aria-live="polite"></div>
+  </div>
+  <div class="trow">
+    <div class="tcard"><h2>The ten-day window for a bill</h2>
+      <p class="small">The President has “ten Days (Sundays excepted)” to sign a bill or return it. Enter the day the bill reaches the President.</p>
+      <p><input type="date" id="tdate" aria-label="Day the bill reaches the President"> <button class="pv" type="button" id="tpv">Try: the Pocket Veto Case, 1926</button></p>
+      <div class="out" id="tout" aria-live="polite"></div>
+      <p class="small">In our reading: the day the bill arrives is not counted; only Sundays are excepted, not holidays; whole calendar days. Whether an adjournment prevents a return (the pocket veto) is a legal question that this does not decide.</p></div>
+    <div class="tcard"><h2>The Constitution on a date</h2>
+      <p class="small">Read the operative text on any day from 21 June 1788 to <span id="rlast"></span> (the date of our text), under our map of which words later amendments replaced. In the reader, you can also show the replaced words.</p>
+      <p><input type="date" id="rdate" min="1788-06-21" aria-label="Date to read"> <a class="go" id="rgo" href="../site/index.html" style="display:inline-flex;align-items:center;text-decoration:none">Read it</a></p></div>
+  </div>
+</div></section>
+
+<section class="band hook" id="quiz" aria-labelledby="hook-title"><div class="in">
+  <p class="label">Test your intuition</p>
+  <h2 id="hook-title">Three questions about the US Constitution. Guess first.</h2>
   <p class="sub">Make your picks. Then see the words, the reading of the words, and the machine-checked proof behind each answer.</p>
   <ol class="qs">
     <li class="qz" data-q="0"><p class="qn">01</p><h2>How many years can one person be President?</h2>
@@ -807,6 +859,45 @@ $('s50').textContent=D.sample.read;$('s4').textContent=D.sample.inexact;
 $('ctests').textContent=D.charter;
 $('n3').textContent=words[D.hman.length];$('nw').textContent=words[D.witnesses]||D.witnesses;$('d27').textContent=fmt(D.days.find(d=>d.n===27).d);
 
+
+/*QUOTE-JS*/
+// tools: the quote checker, the ten-day window, the text on a date
+(function(){
+  const Q=D.q, MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const ymd=n=>({y:Math.floor(n/10000),m:Math.floor(n/100)%100,d:n%100});
+  const dname=n=>{const x=ymd(n);return `${x.d} ${MON[x.m-1]} ${x.y}`};
+  function ctx(h,cutMarks){
+    const a=Math.max(0,h.text.lastIndexOf(' ',Math.max(0,h.from-90))), z=h.text.indexOf(' ',Math.min(h.text.length,h.to+90));
+    const end=z<0?h.text.length:z;
+    return (a>0?'… ':'')+esc(h.text.slice(a,h.from).trimStart())+`<mark${cutMarks?' class="cut"':''}>`+esc(h.text.slice(h.from,h.to))+'</mark>'+esc(h.text.slice(h.to,end))+(end<h.text.length?' …':'');
+  }
+  function show(txt){
+    const r=QUOTE.check(Q,txt), x=QUOTE.explain(r), o=$('qres');
+    const item=it=>`<p class="small"><b>${esc(it.title)}.</b> ${it.line?esc(it.line):''}</p><p class="ctx">${ctx(it.hit,it.hit.state==='not in force'&&r.kind==='exact')}</p>`;
+    o.innerHTML=(x.verdict?`<p class="verdict ${x.ok?'ok':''}">${esc(x.verdict)}</p>`:'')+(x.items||[]).map(item).join('')+
+      (x.more&&x.more.length?`<p class="small">${x.more.length} more: ${esc(x.more.map(m=>m.title+' ('+m.line.replace(/[.:].*$/,'')+')').join('; '))}.</p>`:'')+
+      x.notes.map(n=>`<p class="small">${esc(n)}</p>`).join('');
+  }
+  $('qgo').addEventListener('click',()=>show($('qin').value));
+  $('qin').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();show($('qin').value)}});
+  document.querySelectorAll('.qbox .chips button').forEach(b=>b.addEventListener('click',()=>{$('qin').value=b.textContent;show(b.textContent)}));
+  // the ten-day window: D.ten.deadlines is by weekday, Sunday first, from the Lean-checked table
+  function ten(){
+    const v=$('tdate').value; if(!v){$('tout').textContent='';return}
+    const [y,m,d]=v.split('-').map(Number), t0=Date.UTC(y,m-1,d), wd=new Date(t0).getUTCDay(), k=D.ten.deadlines[wd];
+    const t1=new Date(t0+k*864e5), n1=t1.getUTCFullYear()*10000+(t1.getUTCMonth()+1)*100+t1.getUTCDate();
+    $('tout').innerHTML=`Presented on ${DAYS[wd]}, ${esc(dname(y*10000+m*100+d))}. The last of the ten days is <b>${DAYS[t1.getUTCDay()]}, ${esc(dname(n1))}</b>: ${k} calendar days later.`+
+      (v==='1926-06-24'?' <span class="small">The Supreme Court counted the same tenth day, 6 July 1926, in the Pocket Veto Case (1929).</span>':'');
+  }
+  $('tdate').addEventListener('input',ten);
+  $('tpv').addEventListener('click',()=>{$('tdate').value='1926-06-24';ten()});
+  // the text on a date: the explorer reads #read@YYYYMMDD
+  const base=$('rgo').getAttribute('href'), td=ymd(Q.today);
+  $('rgo').setAttribute('href',QUOTE.readHref(base,''));
+  $('rlast').textContent=dname(Q.today);$('rdate').max=`${td.y}-${String(td.m).padStart(2,'0')}-${String(td.d).padStart(2,'0')}`;
+  $('rdate').addEventListener('input',()=>{const v=$('rdate').value; $('rgo').setAttribute('href',QUOTE.readHref(base,v))});
+})();
 // hook: guess first, then the answer
 (function(){
   const fmtList=a=>a.map(w=>'“'+w+'”').join(', ').replace(/, ([^,]*)$/,' and $1');

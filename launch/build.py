@@ -269,6 +269,53 @@ def cloth(ow):
             "events": [{"day": d, "list": events.get(d, [])} for d in days]}
 
 
+def quote_data():
+    """The quote checker: each provision as printed, and for each word the day it stops operating and the amendment
+    that stops it (the same replay as cloth()). Words are the runs of [A-Za-z0-9'-]; launch/quote.js uses the same."""
+    import check
+    prov = load("data/provisions.json")["provisions"]
+    amend_day = {int(p["name"][2:]): p["day"] for p in prov if p["name"].startswith("am")}
+    P = check.build(prov, load("data/supersession.json"), amend_day)
+    END = check.END
+    tok = re.compile(rb"[A-Za-z0-9'\-]+")
+    out = []
+    for p in prov:
+        n, st = p["name"], P[p["name"]]
+        b = st["printed"]
+        need(b.decode("utf-8") == p["text"], f"{n}: the printed text is not the text of the provision")
+        words = [(m.start(), m.end()) for m in tok.finditer(b)]
+        dies, by, op = [END] * len(b), [0] * len(b), [""] * len(b)
+        alive = list(range(len(b)))
+        for e in st["edits"][1:]:
+            if e["op"] == "omit":
+                cut = alive
+                alive = []
+            else:
+                cut = alive[e["pos"]:e["pos"] + len(e["old"])]
+                need(bytes(b[i] for i in cut) == e["old"], f"{n}: the cut words are not the printed words")
+                alive = alive[:e["pos"]] + alive[e["pos"] + len(e["old"]):]
+            for i in cut:
+                if dies[i] == END:
+                    dies[i], by[i], op[i] = e["day"], e["by"], e["op"]
+        need(check.run_edits(st["edits"]) == (bytes(b[i] for i in alive) if alive else None), f"{n}: the replay differs")
+        runs = []
+        for a, z in words:
+            k = min(range(a, z), key=lambda i: dies[i])
+            r = [dies[k], by[k], op[k]] if dies[k] < END else [END, 0, ""]
+            if runs and runs[-1][1:] == r:
+                runs[-1][0] += 1
+            else:
+                runs.append([1] + r)
+        notes = []
+        for nt in st["notes"]:
+            i = b.find(nt["words"])
+            need(i >= 0, f"{n}: a note's words are not in the printed text")
+            w = [k for k, (a, z) in enumerate(words) if a < i + len(nt["words"]) and z > i]
+            notes.append([w[0], len(w), nt["day"], nt["kind"], nt["by"]])
+        out.append({"n": n, "t": p["title"], "d": p["day"], "s": p["text"], "r": runs, "m": notes, "c": len(words)})
+    return {"end": END, "today": load("data/charter.json")["today"], "p": out}
+
+
 # Slides after the four findings: stories of the Guided tour (data/tour.json), with the index of the answer sentence
 # that states the result. The tour gate (tools/tour.py) must pass, and the facts must equal its mirrors.
 TOUR = [("thirteen-block", [2]), ("electors-tie", [0, 2]), ("two-step", [1, 2, 4]), ("many-laws", [4])]
@@ -322,7 +369,7 @@ def main():
     v1 = (ROOT / "reports/V1.md").read_text(encoding="utf-8")
     need("Not exact, 4 of 50" in v1, "the rules sample result changed")
     data = {
-        "ten": ten_days(), "cloth": cloth(ow), "tour": tour(), "hman": house_manual(), "copies": copies(), "proofs": proofs(),
+        "ten": ten_days(), "q": quote_data(), "cloth": cloth(ow), "tour": tour(), "hman": house_manual(), "copies": copies(), "proofs": proofs(),
         "words": {k: ow[k] for k in ("words_1787", "words_1787_operative", "words_operative_today",
                                       "provisions_1787", "provisions_1787_every_word_kept")},
         "cut": {"where": "Article II, Section 1", "words": dict(ow["largest_cuts"])["a2_s1"]},
@@ -342,6 +389,9 @@ def main():
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     need(page.count("/*DATA*/null") == 1, "page.html has no data slot")
     out = page.replace("/*DATA*/null", blob)
+    qjs = (ROOT / "launch/quote.js").read_text(encoding="utf-8")
+    need(out.count("/*QUOTE-JS*/") == 1 and "</script" not in qjs, "page.html has no slot for launch/quote.js")
+    out = out.replace("/*QUOTE-JS*/", qjs)
     (ROOT / "launch/index.html").write_text(out, encoding="utf-8")
     print(f"wrote launch/index.html ({len(out):,} bytes)")
 

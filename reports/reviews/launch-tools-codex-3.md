@@ -1,0 +1,3 @@
+CHANGES
+
+1. Preserve mixed note states in rendered output. A ≤80-word Article I, Section 9 query spanning both the expired Migration clause and the 16th-Amendment-modified direct-tax clause retains both notes internally, but `stateLine()` reports only “partly expired.” Compose all applicable note conditions instead of prioritizing `expired` over `modified`, and add a sentence-level regression test for this mixed query.
