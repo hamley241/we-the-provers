@@ -63,7 +63,8 @@ nav .links{display:flex;overflow-x:auto;scrollbar-width:none;flex:0 1 auto}
 .tools{padding-top:clamp(28px,4vw,56px);border-bottom:1px solid var(--rule)}
 .tools h1{max-width:18ch}
 .tools .sub{font-size:18px;color:var(--soft);margin:0 0 6px;max-width:60ch}
-.tools .use{font-size:16px;margin:0 0 22px;max-width:66ch}
+.tools .use{font-size:16px;margin:0 0 10px;max-width:66ch}
+.tools .trust{font-size:14px;color:var(--soft);margin:0 0 22px;max-width:66ch;border-left:3px solid var(--line,currentColor);padding-left:12px}
 .qbox{border:1px solid var(--ink);border-radius:10px;padding:16px;background:var(--bg)}
 .qbox label{font:600 15px var(--sans);display:block;margin:0 0 8px}
 .qrow{display:flex;gap:8px;flex-wrap:wrap}
@@ -363,6 +364,7 @@ footer .credit{font:400 22px/1.4 var(--serif);color:var(--ink);max-width:40ch}
   <h1 id="tools-title">Check a claim against the US Constitution.</h1>
   <p class="sub">For reporters, teachers, students, and anyone who hears “the Constitution says…”. Each answer names the reading that it depends on. Not legal advice.</p>
   <p class="use">Use it to check a quote, find the last day of the President’s ten days, or read the text that operated on a date.</p>
+  <p class="trust">The quote checker uses the same text and amendment map as the Lean model of the text’s history; separately, the Lean proof checker checks the ten-day table. One command rebuilds this page and runs every proof and check again. <a href="#check">How to check it →</a></p>
   <div class="qbox">
     <label for="qin">Is this in the Constitution?</label>
     <div class="qrow"><textarea id="qin" rows="2" placeholder="Paste words that someone says are in the Constitution"></textarea><button class="go" id="qgo" type="button">Check</button></div>
@@ -584,7 +586,7 @@ footer .credit{font:400 22px/1.4 var(--serif);color:var(--ink);max-width:40ch}
     <div class="term">
       <div class="term-top"><span class="label">shell</span><button class="copy" id="copy" type="button">Copy</button></div>
 <pre id="cmd"><span class="pr" aria-hidden="true">$ </span>git clone https://github.com/hamley241/we-the-provers.git
-<span class="pr" aria-hidden="true">$ </span>cd us-constitution-lean
+<span class="pr" aria-hidden="true">$ </span>cd we-the-provers
 <span class="pr" aria-hidden="true">$ </span>bash tools/reproduce.sh</pre>
     </div>
     <div class="nums" id="nums"></div>
