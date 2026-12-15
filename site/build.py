@@ -352,7 +352,7 @@ def main():
  <section id="v-findings" class="view" hidden></section>
  <section id="v-about" class="view" hidden></section>
 </main>
-<footer class="foot">Not official. Not legal advice. The page works offline: it makes no network request.</footer>
+<footer class="foot">Not official. Not legal advice. The page works offline: it makes no network request. Copyright © 2026 hamley241, for the original material; Apache License 2.0, given “as is” with no warranty (see LICENSE, and NOTICE for credits). The text of the Constitution is in the public domain.</footer>
 <script type="application/json" id="us-data">{blob}</script>
 <script type="module">
 /*ENGINE-BEGIN*/

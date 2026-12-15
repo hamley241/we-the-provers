@@ -64,6 +64,10 @@ nav .links{display:flex;overflow-x:auto;scrollbar-width:none;flex:0 1 auto}
 .tools h1{max-width:18ch}
 .tools .sub{font-size:18px;color:var(--soft);margin:0 0 6px;max-width:60ch}
 .tools .use{font-size:16px;margin:0 0 10px;max-width:66ch}
+.legal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px 40px}
+.legal p{margin:0 0 6px}
+.legal .label{margin:18px 0 6px}
+.links2{margin:26px 0 10px}
 .tools .trust{font-size:14px;color:var(--soft);margin:0 0 22px;max-width:66ch;border-left:3px solid var(--line,currentColor);padding-left:12px}
 .qbox{border:1px solid var(--ink);border-radius:10px;padding:16px;background:var(--bg)}
 .qbox label{font:600 15px var(--sans);display:block;margin:0 0 8px}
@@ -628,11 +632,23 @@ footer .credit{font:400 22px/1.4 var(--serif);color:var(--ink);max-width:40ch}
   </ol>
 </div></section>
 
-<footer class="band alt"><div class="in">
-  <p class="credit">The method and the Lean kernel come from <a href="https://github.com/Kuberwastaken/leanvidhan">Leanvidhan</a> by Kuber Mehta, Apache 2.0.</p>
-  <p>The text of the Constitution is a work of the United States and is in the public domain. Code, proofs and readings: Apache 2.0.</p>
-  <p id="built"></p>
-  <p>This page loads its fonts from Google Fonts. If they do not load, it uses the fonts of your system.</p>
+<footer class="band alt" id="about"><div class="in">
+  <div class="legal">
+    <div><p class="label">Copyright and license</p>
+      <p>Copyright © 2026 hamley241, for the original material in this project. The code, the Lean proofs, the readings and this site are under the <a href="https://github.com/hamley241/we-the-provers/blob/main/LICENSE">Apache License 2.0</a>. Credits for other work: <a href="https://github.com/hamley241/we-the-provers/blob/main/NOTICE">NOTICE</a> and <a href="https://github.com/hamley241/we-the-provers/blob/main/NOTICE.leanvidhan">NOTICE.leanvidhan</a>.</p></div>
+    <div><p class="label">The text of the Constitution</p>
+      <p>The text of the Constitution and its amendments is in the public domain. Our copy began with the <a href="https://github.com/JesseKPhillips/USA-Constitution">JesseKPhillips/USA-Constitution</a> repository, and we compared it word by word with other published copies (<a href="https://github.com/hamley241/we-the-provers/blob/main/docs/text-sources.md">text sources</a>).</p></div>
+    <div><p class="label">Credit</p>
+      <p class="credit">The method and parts of the design come from <a href="https://github.com/Kuberwastaken/leanvidhan">Leanvidhan</a>, copyright 2026 Kuber Mehta, Apache License 2.0. Seven of its files, among them its Lean kernel, are used without change. The fonts Newsreader, IBM Plex Sans and IBM Plex Mono are under the SIL Open Font License 1.1.</p></div>
+    <div><p class="label">Not official</p>
+      <p>An independent project. It is not connected with, or approved by, the US government, the National Archives, Congress or the Leanvidhan project. It is not an official text and not legal advice. Which words still operate is our reading. The licensed material is given “as is”, with no warranty of any kind; the license limits liability.</p></div>
+    <div><p class="label">Privacy</p>
+      <p>The project sets no cookies, uses no analytics and has no accounts. The tools run in your browser; the project does not send or keep the words that you paste. It keeps only your color theme, in your browser. The page asks Google Fonts for its fonts, and Google receives that request, with your IP address. If the fonts do not load, the page uses the fonts of your system.</p></div>
+    <div><p class="label">How it was made</p>
+      <p>An AI model (Claude) wrote the code and this page. A model from a second provider (Codex) reviewed the code and the page, and a model from a third provider (Kimi) reviewed an earlier version of the code. <a href="#check">How we checked it</a>.</p></div>
+  </div>
+  <p class="links2"><a href="https://github.com/hamley241/we-the-provers">Source on GitHub</a> · <a href="https://github.com/hamley241/we-the-provers/issues">Report a mistake</a> · <a href="https://github.com/hamley241/we-the-provers/blob/main/CITATION.cff">How to cite</a></p>
+  <p class="small" id="built"></p>
 </div></footer>
 
 <script>
