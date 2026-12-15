@@ -37,11 +37,14 @@ const n = await ev(`(()=>{
   const f=document.createElement('p');f.className='foot';f.innerHTML='We the Provers · the US Constitution in Lean · after Leanvidhan’s cloth (leanvidhan.kuber.studio) · cuts follow our supersession map, not a legal ruling';
   v.appendChild(f);document.body.appendChild(v);
   return +document.getElementById('cl-day').max+1;})()`);
+const captions = [];
 for (let i = 0; i < n; i++) {
   await ev(`(()=>{const s=document.getElementById('cl-day');s.value=${i};s.dispatchEvent(new Event('input'));
     document.getElementById('vd').textContent=document.getElementById('cl-date').textContent.replace(/^\\d+ \\w+ /,'');return 1})()`);
   await sleep(120);
   const shot = await send('Page.captureScreenshot', { format: 'png' });
   writeFileSync(`${V}/frames/f${String(i).padStart(3, '0')}.png`, Buffer.from(shot.result.data, 'base64'));
+  captions.push(await ev(`document.getElementById('cl-ev').textContent.trim()`));
 }
+writeFileSync(`${V}/frames/captions.json`, JSON.stringify(captions, null, 1));
 console.log('frames', n); ws.close(); chrome.kill();
