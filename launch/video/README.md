@@ -1,6 +1,6 @@
 # The cloth video
 
-`cloth.mp4` (1080×1350, about 23 s) plays Fig. 2 of the launch page, the Constitution cloth, from 1788 to 1992.
+`cloth.mp4` (1080×1350, about 11 s) plays Fig. 2 of the launch page, the Constitution cloth, from 1788 to 1992.
 `cloth-poster.png` is its last frame. Every number in it comes from the built page (`launch/index.html`), which
 `launch/build.py` checks against the data.
 
