@@ -1,0 +1,19 @@
+How much of the 1787 Constitution survives?
+
+Each row is one provision. Its length is its number of words.
+
+1791: the Bill of Rights.
+
+1804: the Twelfth Amendment replaces the original rules for electing a President.
+
+1865: the Thirteenth Amendment ends slavery, except as punishment for crime. 1868: the three-fifths clause is cut.
+
+1919: Prohibition.
+
+1933: Prohibition is repealed. It is the only amendment ever repealed.
+
+By 1992, ninety percent of the words of 1787 survive, under our map.
+
+But they are only fifty-eight percent of the text today.
+
+The Lean proof checker checks that every cut and repeal fits the text.

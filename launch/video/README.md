@@ -16,3 +16,17 @@ To make it again (macOS or Linux, with Chrome, Node 22+ and ffmpeg):
     python3 -I launch/video/encode.py $V                       # writes $V/cloth.mp4
 
 The video is a picture of the page, not a separate source: if the data change, make it again.
+
+## The voiced version
+
+`cloth-voice.mp4` (about 48 s) is the same frames with a narration, for places where people watch with sound
+(YouTube Shorts, Reels, LinkedIn). On X, where videos start muted, use `cloth.mp4`.
+
+The narration is an AI voice: ElevenLabs, the library voice "Valerius" (model eleven_v4), one take of
+`voice-script.txt`, saved as `voice.mp3`. `voice-words.json` keeps the start time of the words that the timing uses,
+from the same take. `voiced.py` starts each key frame when the narrator says its year, plays the audio 12% faster
+(the pitch is kept), and zooms slowly on the first frame:
+
+    python3 -I launch/video/voiced.py $V      # after record.mjs; writes $V/cloth-voice.mp4
+
+The script uses only claims that the silent video makes; a new take needs new word times in `voice-words.json`.
